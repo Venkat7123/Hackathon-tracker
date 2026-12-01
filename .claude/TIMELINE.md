@@ -78,3 +78,9 @@ Newest entries at the bottom. Each entry has four parts: **Did** (what I did), *
 - **Obstacle:** The user had asked for smaller gaps in v4, then for some gaps back.
 - **Decision:** Settle between the two: v1 had 1180px and 32px, v4 had 1560px and 24px, v5 has 1440px and 48px.
 - **Next:** More UI review, or approval. After that, real data.
+
+## 2026-12-01: Build 007, double ₹ fix
+- **Did:** Replaced the ₹ glyph icon on the fee row with a ticket-outline SVG.
+- **Obstacle:** Both the icon and `formatFee()` output a ₹, so paid fees showed "₹ ₹150".
+- **Decision:** Use an icon that isn't a currency sign, and keep ₹ only in the amount text.
+- **Next:** More UI review, or approval. After that, real data.

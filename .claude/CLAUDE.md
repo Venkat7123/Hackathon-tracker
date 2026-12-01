@@ -56,5 +56,5 @@ Next.js 16.4.6 (App Router, Turbopack, `cacheComponents: true`), React 19.3, Tai
 | `.claude/multiagent/` | shared context, design plan, agent logs | started |
 
 ## Current state
-- **Builds 001–006 are done.** UI v5 runs on sample data: compact header, 1440px layout with moderate gutters, an Interested toggle beside search, a card with the fee beside the date and the deadline banner after the tracks. Not going moves an event to the archive. Waiting for user review. Real data is on hold until the UI is approved.
+- **Builds 001–007 are done.** UI v5 runs on sample data: compact header, 1440px layout with moderate gutters, an Interested toggle beside search, a card with the fee beside the date and the deadline banner after the tracks. Not going moves an event to the archive. Waiting for user review. Real data is on hold until the UI is approved.
 - **Git:** commit with the user's global git identity. Never pass the email on the command line (a privacy hook blocks it).

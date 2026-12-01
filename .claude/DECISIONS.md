@@ -33,3 +33,4 @@ Each entry records the decision, why it was made, and what else was considered. 
 | D27 | 2026-12-01 | Git commits use the user's global git identity; the email is never passed on the command line | Privacy hook | Passing `-c user.email` |
 | D28 | 2026-12-01 | Container max 1440px with 16/32/48px side padding | User wanted some gaps back after v4 | v4 at 1560px with small padding |
 | D29 | 2026-12-01 | An "Interested" toggle button next to search (heart icon plus count) filters the Open list to events marked Interested; it stacks with filters; Open page only | User request. A quick way to see shortlisted events without a separate My list page | Restoring the My list tab |
+| D30 | 2026-12-01 | The fee row icon is a ticket outline, not a ₹ glyph | The ₹ appeared twice next to the amount | Removing ₹ from the amount text |

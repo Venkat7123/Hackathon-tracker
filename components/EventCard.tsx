@@ -47,7 +47,9 @@ function Icon({ d }: { d: string }) {
   );
 }
 const PIN = "M10 17.5s5.5-4.6 5.5-9a5.5 5.5 0 1 0-11 0c0 4.4 5.5 9 5.5 9Zm0-7a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z";
-const CAL = "M4 6.5A1.5 1.5 0 0 1 5.5 5h9A1.5 1.5 0 0 1 16 6.5v8a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 4 14.5v-8ZM4 9h12M7.5 3.5v3M12.5 3.5v3";
+// entry-ticket outline with notches; used for the fee so the ₹ sign appears only once (in the amount)
+const TICKET = "M3.5 6.5A1.5 1.5 0 0 1 5 5h10a1.5 1.5 0 0 1 1.5 1.5v1.75a1.75 1.75 0 0 0 0 3.5v1.75A1.5 1.5 0 0 1 15 15H5a1.5 1.5 0 0 1-1.5-1.5v-1.75a1.75 1.75 0 0 0 0-3.5V6.5ZM12 5.5v9";
+const CAL ="M4 6.5A1.5 1.5 0 0 1 5.5 5h9A1.5 1.5 0 0 1 16 6.5v8a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 4 14.5v-8ZM4 9h12M7.5 3.5v3M12.5 3.5v3";
 
 export function EventCard({ h, badges, today, status, onStatus, archived = false }: Props) {
   const where = placeOf(h);
@@ -87,7 +89,7 @@ export function EventCard({ h, badges, today, status, onStatus, archived = false
             <span>{when ?? "Dates not announced"}</span>
           </span>
           <span className="flex gap-2">
-            <span aria-hidden className="grid size-4 shrink-0 translate-y-[3px] place-items-center text-[14px] font-semibold leading-none text-slate">₹</span>
+            <Icon d={TICKET} />
             <span className="sr-only">Entry fee: </span>
             <span className={fee.free ? "font-semibold text-leaf" : h.fee.amount === null ? "text-slate" : undefined}>
               {fee.free ? "Free entry" : h.fee.amount === null ? "Fee not announced" : fee.text}
