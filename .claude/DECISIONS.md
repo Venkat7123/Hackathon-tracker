@@ -39,3 +39,5 @@ Each entry records the decision, why it was made, and what else was considered. 
 | D33 | 2026-12-01 | Events from the initial seed (earliest changelog entry) never get the "New" tag | Otherwise all 53 seeded events would read as New | Backdating firstSeen (dishonest) |
 | D34 | 2026-12-01 | An event with online prelims and an offline finale in a state counts as offline or hybrid in that state's tier; an online-only event with an offline final elsewhere stays online | You still have to travel for the finale, so where it's held matters | Always online |
 | D35 | 2026-12-01 | Events with no published deadline are kept if their start date is upcoming | Big fests often open registration late | Dropping them |
+| D36 | 2026-12-01 | Commit the `.claude/` docs and agents; ignore `settings.local.json`, `worktrees/` and `data/staging/*.json` | The cloud daily run and teammates need the docs and agents; per-machine files and temporary output don't belong in git | Ignoring all of `.claude/` |
+| D37 | 2026-12-01 | `.gitattributes` uses `eol=lf` | The same bytes on Windows, the cloud run and Vercel; no CRLF noise | Leaving `core.autocrlf` to decide |

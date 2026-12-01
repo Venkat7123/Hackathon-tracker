@@ -59,5 +59,5 @@ Next.js 16.4.6 (App Router, Turbopack, `cacheComponents: true`), React 19.3, Tai
 | `.claude/multiagent/` | shared context, design plan, agent logs | started |
 
 ## Current state
-- **Builds 001–008 are done.** The UI (v5) is approved, and real data is live: 53 events (17 TN, 13 online, 23 other states). Next is `UPDATE_PROMPT.md` and a dry run, then GitHub and Vercel, then `/schedule`.
-- **Git:** commit with the user's global git identity. Never pass the email on the command line (a privacy hook blocks it).
+- **Builds 001–009 are done.** The UI (v5) is approved, real data is live (53 events), and the repo can be pushed (README, LF line endings, `.claude/` docs tracked). Next: push to the user's GitHub repo, connect Vercel, write `UPDATE_PROMPT.md`, then `/schedule`.
+- **Git:** `.claude/` docs are tracked, except `settings.local.json` and `worktrees/`. `data/staging/*.json` is ignored. Commit with the user's global git identity. Never pass the email on the command line (a privacy hook blocks it).

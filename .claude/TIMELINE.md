@@ -102,3 +102,11 @@ Newest entries at the bottom. Each entry has four parts: **Did** (what I did), *
 - **Obstacle 5:** One event could not be confirmed: HackZ'26 at CEG, flagged by the online researcher.
 - **Decision 5:** Left it out under the no-guessing rule and kept it as a lead for the daily run.
 - **Next:** `UPDATE_PROMPT.md`, a dry run, GitHub and Vercel, then `/schedule`.
+
+## 2026-12-01: Build 009, git pushable
+- **Did:** Un-ignored `.claude/` docs, ignored local settings and staging output, added `.gitattributes` (LF) and `README.md`, scanned for secrets, and checked that a fresh clone installs, tests and builds.
+- **Obstacle 1:** `.gitignore` had picked up a `.claude/` line in Build 002, so most of the docs were never committed.
+- **Decision 1:** Track `.claude/` and ignore only `settings.local.json` and `worktrees/`. The cloud run needs `CLAUDE.md`, the agents and the shared context.
+- **Obstacle 2:** The `gh` CLI isn't installed, so I can't create the GitHub repo from here.
+- **Decision 2:** The user creates an empty repo on github.com, or installs gh. I add the remote and push once I have the URL.
+- **Next:** The user gives a repo URL. Push, connect Vercel, then `UPDATE_PROMPT.md` and `/schedule`.
