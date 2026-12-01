@@ -51,8 +51,12 @@ export const TYPE_LABEL: Record<Hackathon["type"], string> = {
 
 export function placeOf(h: Hackathon): string | null {
   if (h.mode === "online") return "Online";
-  const where = [h.city, h.state !== "Tamil Nadu" ? h.state : null].filter(Boolean).join(", ");
-  return [where || h.state, h.venue].filter(Boolean).join(", ") || null;
+  const where = [h.city, h.state !== "Tamil Nadu" ? h.state : null].filter(Boolean).join(", ") || h.state;
+  if (!h.venue) return where || null;
+  // Venue text often already names the city ("Shiv Nadar University, Chennai"): don't repeat it.
+  const venueHasCity = h.city ? h.venue.toLowerCase().includes(h.city.toLowerCase()) : false;
+  if (venueHasCity) return h.state && h.state !== "Tamil Nadu" && !h.venue.includes(h.state) ? `${h.venue}, ${h.state}` : h.venue;
+  return [where, h.venue].filter(Boolean).join(", ");
 }
 
 /** Latest lastVerified date in the data: "when were event details last checked". */

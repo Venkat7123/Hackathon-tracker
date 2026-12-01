@@ -110,6 +110,17 @@ describe("getBadges", () => {
     expect(kinds(getBadges(stale, noChangelog, TODAY))).not.toContain("updated");
   });
 
+  it("events from the initial seed (earliest changelog entry) are not new", () => {
+    const seeded = make({ id: "seed-hack-2026", firstSeen: TODAY, lastUpdated: TODAY });
+    const later = make({ id: "later-hack-2026", firstSeen: TODAY, lastUpdated: TODAY });
+    const changelog: ChangelogEntry[] = [
+      { date: "2026-12-01", added: ["later-hack-2026"], updated: [], closed: [], notes: null },
+      { date: "2026-11-30", added: ["seed-hack-2026"], updated: [], closed: [], notes: "Initial seed" },
+    ];
+    expect(kinds(getBadges(seeded, changelog, TODAY))).not.toContain("new");
+    expect(kinds(getBadges(later, changelog, TODAY))).toContain("new");
+  });
+
   it("new suppresses updated", () => {
     const h = make({ firstSeen: "2026-11-30", lastUpdated: "2026-12-01" });
     expect(kinds(getBadges(h, noChangelog, TODAY))).toEqual(["new"]);

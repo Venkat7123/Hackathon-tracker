@@ -82,7 +82,10 @@ export function getBadges(h: Hackathon, changelog: ChangelogEntry[], today?: Tod
     }
   }
 
-  const isNew = isRecent(h.firstSeen, t);
+  // Events from the very first import (earliest changelog entry) are the baseline, not "new".
+  const seed = changelog.reduce<ChangelogEntry | undefined>((min, c) => (!min || c.date < min.date ? c : min), undefined);
+  const fromInitialSeed = seed?.added.includes(h.id) ?? false;
+  const isNew = isRecent(h.firstSeen, t) && !fromInitialSeed;
   if (isNew) {
     badges.push({ kind: "new", label: "New" });
   } else {

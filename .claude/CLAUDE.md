@@ -30,6 +30,7 @@ Within a tier, the soonest registration deadline comes first. Past or closed eve
 | `npm run dev` | dev server at http://localhost:3000 |
 | `npm run build` | production build |
 | `npm test` | Vitest unit tests |
+| `npm run merge` | merge `data/staging/*.json` into the data (`-- --dry-run` previews, `-- --clean` deletes staging) |
 | `npm run validate` | validates `data/*.json` against `lib/schema.ts` |
 | `npm run typecheck` | `next typegen && tsc --noEmit` (route types like LayoutProps are generated) |
 
@@ -40,9 +41,11 @@ Next.js 16.4.6 (App Router, Turbopack, `cacheComponents: true`), React 19.3, Tai
 | Path | Purpose | Status |
 |---|---|---|
 | `lib/schema.ts` | Zod schema and types for `Hackathon` and `ChangelogEntry`, the single source of truth | done |
-| `data/hackathons.json` | real event data, edited by the daily run | empty, so the app shows the sample data |
+| `data/hackathons.json` | real event data, edited by the daily run | 53 events (seeded 2026-12-01) |
 | `data/mock-hackathons.json` | 17 fictional events for design work, from `scripts/gen-mock.mjs` | done |
-| `data/changelog.json` | per-run record of what was added, updated and closed | empty |
+| `data/changelog.json` | per-run record of what was added, updated and closed; the earliest entry is the initial seed, whose events never show New | 1 entry |
+| `data/staging/` | per-researcher output, merged by `npm run merge` and then cleared | empty |
+| `scripts/merge-staging.ts` | `npm run merge [-- --dry-run, --clean]`: dedupe and merge staging into the data, close passed events, append the changelog | done |
 | `lib/sort.ts`, `lib/deadline.ts`, `lib/filters.ts`, `lib/data.ts`, `lib/tracking.ts` | tiers and archive rules, badges and IST today, filters, mock-fallback data loader, localStorage tracking hook | done, tested |
 | `tests/*` | Vitest, 49 tests | done |
 | `scripts/validate.ts` | data validation CLI | done |
@@ -56,5 +59,5 @@ Next.js 16.4.6 (App Router, Turbopack, `cacheComponents: true`), React 19.3, Tai
 | `.claude/multiagent/` | shared context, design plan, agent logs | started |
 
 ## Current state
-- **Builds 001–007 are done.** UI v5 runs on sample data: compact header, 1440px layout with moderate gutters, an Interested toggle beside search, a card with the fee beside the date and the deadline banner after the tracks. Not going moves an event to the archive. Waiting for user review. Real data is on hold until the UI is approved.
+- **Builds 001–008 are done.** The UI (v5) is approved, and real data is live: 53 events (17 TN, 13 online, 23 other states). Next is `UPDATE_PROMPT.md` and a dry run, then GitHub and Vercel, then `/schedule`.
 - **Git:** commit with the user's global git identity. Never pass the email on the command line (a privacy hook blocks it).

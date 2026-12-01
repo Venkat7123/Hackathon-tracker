@@ -84,3 +84,21 @@ Newest entries at the bottom. Each entry has four parts: **Did** (what I did), *
 - **Obstacle:** Both the icon and `formatFee()` output a ₹, so paid fees showed "₹ ₹150".
 - **Decision:** Use an icon that isn't a currency sign, and keep ₹ only in the amount text.
 - **Next:** More UI review, or approval. After that, real data.
+
+## 2026-12-01: Build 008, real data seed (53 events)
+- **Did:**
+  - The user approved the UI.
+  - Ran 3 data-researcher agents in parallel (TN, online, other states), each writing its own staging file.
+  - Wrote `scripts/merge-staging.ts` and merged the 3 files into 53 events: 17 TN, 13 online and 23 other states.
+  - Validated the data, spot-checked one event against its live page, fixed the "New" tag flood and the repeated city names.
+- **Obstacle 1:** All 3 researchers writing to `data/hackathons.json` at once would collide.
+- **Decision 1:** Each writes `data/staging/<region>.json`, and a deterministic merge script combines them. The daily run reuses this.
+- **Obstacle 2:** Unstop pages render with JavaScript only, Devpost returns 403, and Hack2skill lists events through JavaScript.
+- **Decision 2:** Read Unstop through its `/amp` pages, Devfolio and Unstop through their public JSON, and Devpost through curl. Skip events that can't be verified.
+- **Obstacle 3:** The permission system blocked the agents from writing handoff notes to shared-context.md (they were limited to named files).
+- **Decision 3:** The orchestrator pasted their notes in.
+- **Obstacle 4:** Every seeded event had firstSeen set to today, so all 53 would show "New".
+- **Decision 4:** Events in the earliest changelog entry (the seed) are never "New". Added a test.
+- **Obstacle 5:** One event could not be confirmed: HackZ'26 at CEG, flagged by the online researcher.
+- **Decision 5:** Left it out under the no-guessing rule and kept it as a lead for the daily run.
+- **Next:** `UPDATE_PROMPT.md`, a dry run, GitHub and Vercel, then `/schedule`.
