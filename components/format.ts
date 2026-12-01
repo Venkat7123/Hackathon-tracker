@@ -1,0 +1,61 @@
+import type { Hackathon } from "@/lib/schema";
+
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+function parts(iso: string) {
+  const [y, m, d] = iso.split("-").map(Number);
+  return { y, m, d };
+}
+
+/** "12 Dec", "12 Dec 2027" when not the current year */
+export function formatDate(iso: string, today: string): string {
+  const { y, m, d } = parts(iso);
+  const thisYear = parts(today).y;
+  return `${d} ${MONTHS[m - 1]}${y !== thisYear ? ` ${y}` : ""}`;
+}
+
+/** "12–13 Dec", "30 Jan – 2 Feb", "14 Dec" */
+export function formatRange(start: string | null, end: string | null, today: string): string | null {
+  if (!start && !end) return null;
+  if (!start || !end || start === end) return formatDate((start ?? end)!, today);
+  const s = parts(start);
+  const e = parts(end);
+  const thisYear = parts(today).y;
+  const yearSuffix = e.y !== thisYear ? ` ${e.y}` : "";
+  if (s.y === e.y && s.m === e.m) return `${s.d}–${e.d} ${MONTHS[e.m - 1]}${yearSuffix}`;
+  if (s.y === e.y) return `${s.d} ${MONTHS[s.m - 1]} – ${e.d} ${MONTHS[e.m - 1]}${yearSuffix}`;
+  return `${formatDate(start, today)} – ${formatDate(end, "0000-01-01")}`;
+}
+
+const inr = new Intl.NumberFormat("en-IN");
+
+export function formatFee(fee: Hackathon["fee"]): { text: string; free: boolean } {
+  if (fee.amount === null) return { text: fee.notes ?? "Not announced", free: false };
+  if (fee.amount === 0) return { text: "Free", free: true };
+  const per = fee.perTeam === true ? " per team" : fee.perTeam === false ? " per person" : "";
+  return { text: `₹${inr.format(fee.amount)}${per}`, free: false };
+}
+
+export const MODE_LABEL: Record<Hackathon["mode"], string> = {
+  offline: "In person",
+  hybrid: "Hybrid",
+  online: "Online",
+};
+
+export const TYPE_LABEL: Record<Hackathon["type"], string> = {
+  hackathon: "Hackathon",
+  ideathon: "Ideathon",
+  "coding-contest": "Coding contest",
+  "design-sprint": "Design sprint",
+};
+
+export function placeOf(h: Hackathon): string | null {
+  if (h.mode === "online") return "Online";
+  const where = [h.city, h.state !== "Tamil Nadu" ? h.state : null].filter(Boolean).join(", ");
+  return [where || h.state, h.venue].filter(Boolean).join(", ") || null;
+}
+
+/** Latest lastVerified date in the data: "when were event details last checked". */
+export function latestCheck(list: { lastVerified: string }[]): string {
+  return list.reduce((max, h) => (h.lastVerified > max ? h.lastVerified : max), "1970-01-01");
+}

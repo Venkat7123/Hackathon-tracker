@@ -40,14 +40,19 @@ Next.js 16.4.6 (App Router, Turbopack, `cacheComponents: true`), React 19.3, Tai
 | Path | Purpose | Status |
 |---|---|---|
 | `lib/schema.ts` | Zod schema and types for `Hackathon` and `ChangelogEntry`, the single source of truth | done |
-| `data/hackathons.json` | event data, edited by the daily run | empty, to be seeded |
+| `data/hackathons.json` | real event data, edited by the daily run | empty, so the app shows the sample data |
+| `data/mock-hackathons.json` | 17 fictional events for design work, from `scripts/gen-mock.mjs` | done |
 | `data/changelog.json` | per-run record of what was added, updated and closed | empty |
-| `lib/sort.ts`, `lib/deadline.ts`, `lib/filters.ts`, `lib/data.ts`, `lib/tracking.ts` | logic (API in shared-context) | planned |
-| `scripts/validate.ts` | data validation CLI | planned |
-| `app/`, `components/` | UI | scaffold only |
+| `lib/sort.ts`, `lib/deadline.ts`, `lib/filters.ts`, `lib/data.ts`, `lib/tracking.ts` | tiers and archive rules, badges and IST today, filters, mock-fallback data loader, localStorage tracking hook | done, tested |
+| `tests/*` | Vitest, 49 tests | done |
+| `scripts/validate.ts` | data validation CLI | done |
+| `app/page.tsx`, `app/archived/page.tsx` | server pages that load data and render `Tracker` | done (v1) |
+| `components/Tracker.tsx` | client shell: header, list tabs, search, filters, tier sections, empty states, mobile sheet | done (v1) |
+| `components/Pass.tsx`, `Stamp.tsx`, `StatusPicker.tsx`, `FilterPanel.tsx`, `format.ts` | pass card, ink stamp, Track select, filter chips, date and fee formatting | done (v1) |
+| `app/globals.css` | design tokens (`@theme`), pass tear line, stamp animation | done (v1) |
 | `UPDATE_PROMPT.md` | instructions for the daily cloud run | planned |
 | `.claude/agents/*.md` | subagents: data-researcher, logic-builder, ui-builder | done |
 | `.claude/multiagent/` | shared context, design plan, agent logs | started |
 
 ## Current state
-- **Step 1 (scaffold) is done.** Steps 2–6 are pending; the plan is at `C:\Users\admin\.claude\plans\prompt-md-view-this-and-clever-clarke.md`.
+- **Builds 001 (scaffold) and 002 (UI design v1 on sample data) are done.** The design is waiting for user review. Real data (the data-researcher) is on hold until the design is approved. The design plan is `.claude/multiagent/design-plan.md`.

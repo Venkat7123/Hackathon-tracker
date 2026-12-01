@@ -1,26 +1,134 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Design tokens: see .claude/multiagent/design-plan.md */
+@theme {
+  --color-chalk: #f3f4ef;
+  --color-paper: #ffffff;
+  --color-ink: #1d2340;
+  --color-slate: #5b6075;
+  --color-rule: #dadcd3;
+  --color-saffron: #ff7a00;
+  --color-saffron-deep: #c25400;
+  --color-saffron-tint: #fff0e0;
+  --color-leaf: #0f8a4c;
+  --color-leaf-tint: #e3f4ea;
+  --color-signal: #d42a23;
+  --color-signal-tint: #fde9e7;
+  --color-stamp: #2747c7;
+  --color-stamp-tint: #e7ebfb;
+
+  --font-display: var(--font-bricolage), "Segoe UI", system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Segoe UI", system-ui, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background: var(--color-chalk);
+  color: var(--color-ink);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  background: var(--color-chalk);
+  color: var(--color-ink);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Visible keyboard focus everywhere */
+:where(a, button, input, select, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-stamp);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ---------- The pass: perforated tear line between body and stub ---------- */
+.pass {
+  --notch: 11px;
+  --pass-bg: var(--color-paper);
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 13.5rem;
+  background: var(--pass-bg);
+  border: 1px solid var(--color-rule);
+  border-radius: 14px;
+}
+.pass-stub {
+  position: relative;
+  border-left: 2px dashed var(--color-rule);
+  border-radius: 0 13px 13px 0;
+}
+/* the two half-circle notches punched where the tear line meets the edges */
+.pass-stub::before,
+.pass-stub::after {
+  content: "";
+  position: absolute;
+  left: calc(var(--notch) * -1 - 1px);
+  width: calc(var(--notch) * 2);
+  height: calc(var(--notch) * 2);
+  border-radius: 999px;
+  background: var(--color-chalk);
+  border: 1px solid var(--color-rule);
+}
+.pass-stub::before {
+  top: calc(var(--notch) * -1 - 1px);
+  clip-path: inset(50% 0 0 0);
+}
+.pass-stub::after {
+  bottom: calc(var(--notch) * -1 - 1px);
+  clip-path: inset(0 0 50% 0);
+}
+
+@media (max-width: 639px) {
+  .pass {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pass-stub {
+    border-left: 0;
+    border-top: 2px dashed var(--color-rule);
+    border-radius: 0 0 13px 13px;
+  }
+  .pass-stub::before,
+  .pass-stub::after {
+    top: calc(var(--notch) * -1 - 1px);
+    bottom: auto;
+  }
+  .pass-stub::before {
+    left: calc(var(--notch) * -1 - 1px);
+    clip-path: inset(0 0 0 50%);
+  }
+  .pass-stub::after {
+    left: auto;
+    right: calc(var(--notch) * -1 - 1px);
+    clip-path: inset(0 50% 0 0);
+  }
+}
+
+/* ---------- The stamp: the one orchestrated motion moment ---------- */
+.stamp {
+  transform: rotate(-7deg);
+  animation: stamp-in 220ms cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+  mix-blend-mode: multiply;
+}
+@keyframes stamp-in {
+  from {
+    opacity: 0;
+    transform: rotate(-14deg) scale(1.35);
+  }
+  to {
+    opacity: 0.92;
+    transform: rotate(-7deg) scale(1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stamp {
+    animation: none;
+    opacity: 0.92;
+  }
+}
+
+/* Mobile filter sheet */
+.sheet-backdrop {
+  background: rgb(29 35 64 / 0.35);
 }

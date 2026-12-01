@@ -33,3 +33,18 @@ Newest entries at the bottom. Each entry has four parts: **Did** (what I did), *
 - **Obstacle 4:** The project lives in OneDrive, so syncing `node_modules` can be slow.
 - **Decision 4:** Leave it for now (it's gitignored). Suggest the user exclude it from OneDrive sync if it causes trouble.
 - **Next:** Step 2. Run data-researcher, logic-builder and ui-builder in parallel. ui-builder stops at the design plan until the user approves.
+
+## 2026-12-01: Build 002, UI design v1 with sample data
+- **Did:**
+  - Wrote the design plan (pass, stub and stamp) and built the full UI on 17 sample events.
+  - logic-builder built tiers, sorting, badges, filters and tracking, with 49 tests, in parallel.
+  - Checked the build and took desktop and mobile screenshots.
+- **Obstacle 1:** The user wants the UI final before any real data.
+- **Decision 1:** Use generated sample data in `data/mock-hackathons.json`. The app falls back to it while the real file is empty, and a notice says the events aren't real. The data-researcher is on hold.
+- **Obstacle 2:** In Next 16, using `new Date()` during prerender, and any extra export from a page file, both cause errors.
+- **Decision 2:** The server renders with the data's "last checked" date, and the browser switches to the real IST date after loading. Helper exports moved to `components/format.ts`.
+- **Obstacle 3:** The frontend-design skill flagged my first ideas (cream background, all-caps labels, identical cards, monospace figures) as AI tells.
+- **Decision 3:** Changed each one. See the self-review in `design-plan.md`.
+- **Obstacle 4:** Lint rejected a setState call inside an effect.
+- **Decision 4:** Read the `#mine` hash with `useSyncExternalStore` instead.
+- **Next:** The user reviews the design. Iterate on it, then move to Build 003 with real data.
