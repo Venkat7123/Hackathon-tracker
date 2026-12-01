@@ -27,3 +27,7 @@ Each entry records the decision, why it was made, and what else was considered. 
 | D21 | 2026-12-01 | Card shows the fee: "Free entry" in green, "₹N per team/person", or "Fee not announced" | User request | Hiding the fee |
 | D22 | 2026-12-01 | Marking Not going moves an event to the Archive page's "Not going" section; changing the status brings it back | User request. The archive becomes "things I'm not doing" | Hiding Not going events entirely |
 | D23 | 2026-12-01 | Remove the My list tab; nav is Open and Archive. Status is visible as stamps on the cards | User request | Keeping the My list tab |
+| D24 | 2026-12-01 | Compact one-row header (32px title, inline tagline, slim search) | User said the header was too big | The large 54px editorial title |
+| D25 | 2026-12-01 | Container up to 1560px with 12/20/24px side padding; 4 columns at 2xl | User asked for smaller side gaps | 1180px max width |
+| D26 | 2026-12-01 | Card order: name, where, date plus fee on one line, tracks, deadline banner (pinned to the bottom), actions | User request; pinning lines the banners up across a row | Deadline banner above the tracks |
+| D27 | 2026-12-01 | Git commits use the user's global git identity; the email is never passed on the command line | Privacy hook | Passing `-c user.email` |

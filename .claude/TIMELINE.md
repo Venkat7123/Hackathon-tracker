@@ -64,3 +64,11 @@ Newest entries at the bottom. Each entry has four parts: **Did** (what I did), *
 - **Obstacle 2:** The bash heredoc broke on quoting when I ran an inline Python edit.
 - **Decision 2:** Edit scripts now go in scratchpad files and run with `python -I`.
 - **Next:** Further UI feedback from the user, or approval. After that, Build 005 brings in real data.
+
+## 2026-12-01: Build 005, UI v4 (compact header, wider layout, card reorder)
+- **Did:** Shrank the header to one row, widened the page and cut the side gutters, put the fee beside the date, moved the deadline banner below the tracks and pinned it to the bottom of the card, and scaled the section headings down to match.
+- **Obstacle 1:** "Register banner next to tracks" could mean either after the tracks or side by side with them.
+- **Decision 1:** Put it directly after the tracks, pinned to the bottom so the banners line up across cards. Side by side would be cramped in a card about 470px wide. Flagged this to the user.
+- **Obstacle 2:** A privacy hook blocked commits that put the user's email into the git command line.
+- **Decision 2:** Commit with the user's existing global git identity instead of passing `-c user.email`.
+- **Next:** More UI review, or approval. After that, real data (Build 006).

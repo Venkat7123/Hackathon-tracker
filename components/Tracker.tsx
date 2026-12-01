@@ -84,18 +84,16 @@ export function Tracker({ hackathons, changelog, dataDate, page }: Props) {
   const chipCount = activeCount - (filters.query.trim() ? 1 : 0);
 
   return (
-    <div className="mx-auto max-w-[1180px] px-4 pb-24 sm:px-6 lg:px-8">
-      <header className="pt-8 sm:pt-12">
-        <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-5">
-          <div>
+    <div className="mx-auto max-w-[1560px] px-3 pb-20 sm:px-5 lg:px-6">
+      <header className="pt-4 sm:pt-5">
+        <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
+          <div className="flex min-w-0 flex-wrap items-baseline gap-x-4 gap-y-0.5">
             <Link href="/" className="inline-block">
-              <h1 className="font-display text-[2.6rem] font-extrabold leading-[0.95] tracking-[-0.025em] [font-variation-settings:'wdth'_85,'opsz'_96] sm:text-[3.4rem]">
+              <h1 className="font-display text-[1.75rem] font-extrabold leading-none tracking-[-0.02em] [font-variation-settings:'wdth'_85,'opsz'_72] sm:text-[2rem]">
                 Hackathon Tracker
               </h1>
             </Link>
-            <p className="mt-2 max-w-[52ch] text-[16px] text-slate">
-              Hackathons, ideathons and coding contests across India. Tamil Nadu first, then online, then the rest of the country.
-            </p>
+            <p className="text-[14px] text-slate">Across India. Tamil Nadu first, then online, then other states.</p>
           </div>
           <nav aria-label="Lists" className="flex flex-wrap gap-1">
             {navItem("/", "Open", active.length, !onArchive)}
@@ -103,10 +101,10 @@ export function Tracker({ hackathons, changelog, dataDate, page }: Props) {
           </nav>
         </div>
 
-        <div className="mt-7 flex gap-2">
+        <div className="mt-3.5 flex gap-2">
           <label className="relative min-w-0 flex-1">
             <span className="sr-only">Search events</span>
-            <svg aria-hidden viewBox="0 0 20 20" className="pointer-events-none absolute left-4 top-1/2 size-5 -translate-y-1/2 text-slate">
+            <svg aria-hidden viewBox="0 0 20 20" className="pointer-events-none absolute left-3.5 top-1/2 size-[18px] -translate-y-1/2 text-slate">
               <circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" strokeWidth="1.8" />
               <path d="m13 13 4 4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
             </svg>
@@ -114,8 +112,8 @@ export function Tracker({ hackathons, changelog, dataDate, page }: Props) {
               type="search"
               value={filters.query}
               onChange={(e) => setFilters({ ...filters, query: e.target.value })}
-              placeholder="Search name, college, city or track"
-              className="w-full min-w-0 rounded-xl border border-rule bg-paper py-3.5 pl-12 pr-4 text-[16px] placeholder:text-slate/80 hover:border-ink/30"
+              placeholder="Search hackathons, colleges, cities, tracks"
+              className="w-full min-w-0 rounded-xl border border-rule bg-paper py-2.5 pl-11 pr-4 text-[15px] placeholder:text-slate/80 hover:border-ink/30"
             />
           </label>
           <button
@@ -151,10 +149,10 @@ export function Tracker({ hackathons, changelog, dataDate, page }: Props) {
             />
           </div>
         )}
-        <p className="tabular mt-2.5 text-[13px] text-slate">Event details last checked {formatDate(dataDate, today)}.</p>
+        <p className="tabular mt-2 text-[12px] text-slate">Event details last checked {formatDate(dataDate, today)}.</p>
       </header>
 
-      <div className="mt-10">
+      <div className="mt-7">
         <main>
           {shownCount === 0 ? (
             baseCount === 0 ? (
@@ -170,27 +168,27 @@ export function Tracker({ hackathons, changelog, dataDate, page }: Props) {
               />
             )
           ) : onArchive ? (
-            <div className="space-y-14">
+            <div className="space-y-11">
               {shownNotGoing.length > 0 && (
                 <section aria-labelledby="not-going">
                   <SectionHead id="not-going" title="Not going" note="Still open, but you chose to skip these. Change Track to bring one back." count={shownNotGoing.length} />
-                  <ul className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">{shownNotGoing.map((h) => renderCard(h, false))}</ul>
+                  <ul className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">{shownNotGoing.map((h) => renderCard(h, false))}</ul>
                 </section>
               )}
               {shownPast.length > 0 && (
                 <section aria-labelledby="past-title">
                   <SectionHead id="past-title" title="Past and closed" note="Registration is over for all of these." count={shownPast.length} />
-                  <ul className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">{shownPast.map((h) => renderCard(h, true))}</ul>
+                  <ul className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">{shownPast.map((h) => renderCard(h, true))}</ul>
                 </section>
               )}
             </div>
           ) : (
-            <div className="space-y-14">
+            <div className="space-y-11">
               {groups.map((g) =>
                 g.items.length === 0 ? null : (
                   <section key={g.tier} aria-labelledby={`tier-${g.tier}`}>
                     <SectionHead id={`tier-${g.tier}`} title={g.title} note={g.note} count={g.items.length} marker={{ n: g.tier, cls: g.marker }} />
-                    <ul className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">{g.items.map((h) => renderCard(h, false))}</ul>
+                    <ul className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">{g.items.map((h) => renderCard(h, false))}</ul>
                   </section>
                 ),
               )}
@@ -207,12 +205,12 @@ function SectionHead({ id, title, note, count, marker }: { id: string; title: st
   return (
     <div className="flex items-start gap-3.5 border-b border-ink/80 pb-3">
       {marker && (
-        <span aria-hidden className={`tabular mt-0.5 grid size-9 shrink-0 place-items-center rounded-lg font-display text-[1.2rem] font-extrabold ${marker.cls}`}>
+        <span aria-hidden className={`tabular mt-0.5 grid size-8 shrink-0 place-items-center rounded-lg font-display text-[1.05rem] font-extrabold ${marker.cls}`}>
           {marker.n}
         </span>
       )}
       <div className="min-w-0 flex-1">
-        <h2 id={id} className="font-display text-[1.95rem] font-bold leading-[1.05] tracking-[-0.015em] [font-variation-settings:'wdth'_90,'opsz'_60]">
+        <h2 id={id} className="font-display text-[1.6rem] font-bold leading-[1.05] tracking-[-0.015em] [font-variation-settings:'wdth'_90,'opsz'_60]">
           {title}
         </h2>
         <p className="mt-1 text-[15px] text-slate">{note}</p>

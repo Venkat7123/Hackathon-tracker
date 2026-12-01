@@ -80,24 +80,21 @@ export function EventCard({ h, badges, today, status, onStatus, archived = false
           <span className="sr-only">Where: </span>
           <span className="min-w-0">{where ?? "Venue not announced"}</span>
         </li>
-        <li className="flex gap-2">
-          <Icon d={CAL} />
-          <span className="sr-only">Event dates: </span>
-          <span>{when ?? "Dates not announced"}</span>
-        </li>
-        <li className="flex gap-2">
-          <span aria-hidden className="grid size-4 shrink-0 translate-y-[3px] place-items-center text-[14px] font-semibold leading-none text-slate">₹</span>
-          <span className="sr-only">Entry fee: </span>
-          <span className={fee.free ? "font-semibold text-leaf" : h.fee.amount === null ? "text-slate" : undefined}>
-            {fee.free ? "Free entry" : h.fee.amount === null ? "Fee not announced" : fee.text}
+        <li className="flex flex-wrap gap-x-6 gap-y-1.5">
+          <span className="flex gap-2">
+            <Icon d={CAL} />
+            <span className="sr-only">Event dates: </span>
+            <span>{when ?? "Dates not announced"}</span>
+          </span>
+          <span className="flex gap-2">
+            <span aria-hidden className="grid size-4 shrink-0 translate-y-[3px] place-items-center text-[14px] font-semibold leading-none text-slate">₹</span>
+            <span className="sr-only">Entry fee: </span>
+            <span className={fee.free ? "font-semibold text-leaf" : h.fee.amount === null ? "text-slate" : undefined}>
+              {fee.free ? "Free entry" : h.fee.amount === null ? "Fee not announced" : fee.text}
+            </span>
           </span>
         </li>
       </ul>
-
-      <p className={`tabular mt-4 flex items-baseline justify-between gap-3 rounded-lg px-3 py-2 text-[14px] font-semibold ${TONE[dl.tone]}`}>
-        <span>{dl.main}</span>
-        {dl.side && <span className="shrink-0 font-display text-[1.05rem] font-extrabold [font-variation-settings:'wdth'_85]">{dl.side}</span>}
-      </p>
 
       {h.themes.length > 0 && (
         <div className="mt-4">
@@ -112,7 +109,14 @@ export function EventCard({ h, badges, today, status, onStatus, archived = false
         </div>
       )}
 
-      <div className="mt-auto flex items-center gap-2 pt-5">
+      <div className="mt-auto pt-4">
+        <p className={`tabular flex items-baseline justify-between gap-3 rounded-lg px-3 py-2 text-[14px] font-semibold ${TONE[dl.tone]}`}>
+          <span>{dl.main}</span>
+          {dl.side && <span className="shrink-0 font-display text-[1.05rem] font-extrabold [font-variation-settings:'wdth'_85]">{dl.side}</span>}
+        </p>
+      </div>
+
+      <div className="flex items-center gap-2 pt-3">
         {!archived && (
           <a
             href={h.registrationUrl}
