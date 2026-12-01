@@ -38,13 +38,5 @@ npm run dev        # http://localhost:3000
 ## Deploy
 Import the GitHub repo on [Vercel](https://vercel.com/new). It needs no settings: the framework preset is Next.js and the build command is `npm run build`.
 
-## Project docs
-Everything about how this was built is in `.claude/`:
-- `CLAUDE.md`: codebase map
-- `TIMELINE.md`, `DECISIONS.md`
-- `builds/`: one report per build
-- `multiagent/`: shared agent context, design plan and agent logs
-- `agents/`: subagent definitions
-
 ## Stack
 Next.js 16 (App Router), React 19, Tailwind CSS 4, TypeScript, Zod, Vitest.

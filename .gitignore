@@ -41,9 +41,8 @@ yarn-error.log*
 next-env.d.ts
 
 
-# claude code: commit the project docs/agents, but not per-machine settings
-.claude/settings.local.json
-.claude/worktrees/
+# claude code project docs, agents and logs stay local (not on GitHub)
+.claude/
 
 # staging output from researchers (merged by `npm run merge`)
 /data/staging/*.json
