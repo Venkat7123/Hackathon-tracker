@@ -48,3 +48,11 @@ Newest entries at the bottom. Each entry has four parts: **Did** (what I did), *
 - **Obstacle 4:** Lint rejected a setState call inside an effect.
 - **Decision 4:** Read the `#mine` hash with `useSyncExternalStore` instead.
 - **Next:** The user reviews the design. Iterate on it, then move to Build 003 with real data.
+
+## 2026-12-01: Build 003, UI v2 (new card, collapsible filters)
+- **Did:** Replaced the ticket-style pass with a simple grid card (name, where, dates, deadline bar, tracks, Register/Track). Moved filters into a collapsible panel under the search bar. Removed the sidebar and the phone sheet.
+- **Obstacle 1:** The user said the ticket card "is not good", and wanted to see only 5 fields.
+- **Decision 1:** Keep the colours, fonts and stamp, which they liked. Show exactly the 5 fields they asked for, plus the Register and Track actions, because tracking is a core feature.
+- **Obstacle 2:** Plain headless Chrome screenshots can't show tracked state or an open panel.
+- **Decision 2:** Wrote a small CDP driver in the scratchpad that seeds localStorage and clicks Filters before taking the screenshot.
+- **Next:** The user reviews v2. Once the UI is approved, Build 004 brings in real data from the data-researcher.

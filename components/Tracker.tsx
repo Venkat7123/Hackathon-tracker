@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
+import { useId, useMemo, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import type { ChangelogEntry, Hackathon } from "@/lib/schema";
 import { getBadges, todayIST } from "@/lib/deadline";
@@ -9,7 +9,7 @@ import { getTier, isArchived, sortHackathons, type Tier } from "@/lib/sort";
 import { useTracking } from "@/lib/tracking";
 import { FilterPanel } from "./FilterPanel";
 import { formatDate } from "./format";
-import { Pass } from "./Pass";
+import { EventCard } from "./EventCard";
 
 type View = "open" | "mine" | "archived";
 
@@ -47,14 +47,8 @@ export function Tracker({ hackathons, changelog, isMock, dataDate, page }: Props
   const hashMine = useSyncExternalStore(subscribeHash, () => window.location.hash === "#mine", () => false);
   const [chosen, setView] = useState<View | null>(null);
   const view: View = page === "archived" ? "archived" : (chosen ?? (hashMine ? "mine" : "open"));
-  const [sheetOpen, setSheetOpen] = useState(false);
-
-  useEffect(() => {
-    if (!sheetOpen) return;
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setSheetOpen(false);
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [sheetOpen]);
+  const [filtersOpen, setFiltersOpen] = useState(false);
+  const filtersId = useId();
 
   const active = useMemo(() => hackathons.filter((h) => !isArchived(h, today)), [hackathons, today]);
   const archived = useMemo(
@@ -74,9 +68,9 @@ export function Tracker({ hackathons, changelog, isMock, dataDate, page }: Props
   }, [shown, today]);
   const pastInMine = view === "mine" ? shown.filter((h) => isArchived(h, today)) : [];
 
-  const renderPass = (h: Hackathon, isPast: boolean) => (
+  const renderCard = (h: Hackathon, isPast: boolean) => (
     <li key={h.id}>
-      <Pass
+      <EventCard
         h={h}
         today={today}
         badges={getBadges(h, changelog, today)}
@@ -127,9 +121,7 @@ export function Tracker({ hackathons, changelog, isMock, dataDate, page }: Props
     );
   };
 
-  const filterPanel = (
-    <FilterPanel filters={filters} onChange={setFilters} states={states} activeCount={activeCount - (filters.query.trim() ? 1 : 0)} onClear={() => setFilters({ ...EMPTY_FILTERS, query: filters.query })} />
-  );
+  const chipCount = activeCount - (filters.query.trim() ? 1 : 0);
 
   const nothing = view === "mine" && trackedCount === 0;
 
@@ -171,27 +163,47 @@ export function Tracker({ hackathons, changelog, isMock, dataDate, page }: Props
               type="search"
               value={filters.query}
               onChange={(e) => setFilters({ ...filters, query: e.target.value })}
-              placeholder="Search by name, college, city or theme"
+              placeholder="Search name, college, city or track"
               className="w-full min-w-0 rounded-xl border border-rule bg-paper py-3.5 pl-12 pr-4 text-[16px] placeholder:text-slate/80 hover:border-ink/30"
             />
           </label>
           <button
             type="button"
-            onClick={() => setSheetOpen(true)}
-            className="rounded-xl border border-rule bg-paper px-4 text-[15px] font-medium lg:hidden"
-            aria-haspopup="dialog"
+            onClick={() => setFiltersOpen((o) => !o)}
+            aria-expanded={filtersOpen}
+            aria-controls={filtersId}
+            className={`inline-flex items-center gap-2 rounded-xl border px-4 text-[15px] font-medium transition-colors ${
+              filtersOpen ? "border-ink bg-ink text-paper" : "border-rule bg-paper text-ink hover:border-ink/40"
+            }`}
           >
-            Filters{activeCount - (filters.query.trim() ? 1 : 0) > 0 ? ` (${activeCount - (filters.query.trim() ? 1 : 0)})` : ""}
+            <svg aria-hidden viewBox="0 0 20 20" className="size-4">
+              <path d="M3 5h14M6 10h8M8.5 15h3" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+            </svg>
+            Filters
+            {chipCount > 0 && (
+              <span className={`tabular grid min-w-5 place-items-center rounded-full px-1.5 text-[12px] font-semibold ${filtersOpen ? "bg-saffron text-ink" : "bg-ink text-paper"}`}>
+                {chipCount}
+              </span>
+            )}
           </button>
         </div>
+        {filtersOpen && (
+          <div id={filtersId} className="mt-3 rounded-2xl border border-rule bg-paper p-5 sm:p-6">
+            <FilterPanel
+              filters={filters}
+              onChange={setFilters}
+              states={states}
+              activeCount={chipCount}
+              onClear={() => setFilters({ ...EMPTY_FILTERS, query: filters.query })}
+              resultCount={shown.length}
+              onDone={() => setFiltersOpen(false)}
+            />
+          </div>
+        )}
         <p className="tabular mt-2.5 text-[13px] text-slate">Event details last checked {formatDate(dataDate, today)}.</p>
       </header>
 
-      <div className="mt-8 grid gap-10 lg:grid-cols-[15.5rem_minmax(0,1fr)]">
-        <aside className="hidden lg:block">
-          <div className="sticky top-6">{filterPanel}</div>
-        </aside>
-
+      <div className="mt-10">
         <main>
           {nothing ? (
             <Empty
@@ -208,7 +220,7 @@ export function Tracker({ hackathons, changelog, isMock, dataDate, page }: Props
           ) : view === "archived" ? (
             <section aria-labelledby="past-title">
               <SectionHead id="past-title" title="Past and closed events" note="Kept for reference. Registration is over for all of these." count={shown.length} />
-              <ul className="mt-5 space-y-5">{shown.map((h) => renderPass(h, true))}</ul>
+              <ul className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">{shown.map((h) => renderCard(h, true))}</ul>
             </section>
           ) : (
             <div className="space-y-14">
@@ -216,14 +228,14 @@ export function Tracker({ hackathons, changelog, isMock, dataDate, page }: Props
                 g.items.length === 0 ? null : (
                   <section key={g.tier} aria-labelledby={`tier-${g.tier}`}>
                     <SectionHead id={`tier-${g.tier}`} title={g.title} note={g.note} count={g.items.length} marker={{ n: g.tier, cls: g.marker }} />
-                    <ul className="mt-5 space-y-5">{g.items.map((h) => renderPass(h, false))}</ul>
+                    <ul className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">{g.items.map((h) => renderCard(h, false))}</ul>
                   </section>
                 ),
               )}
               {pastInMine.length > 0 && (
                 <section aria-labelledby="mine-past">
                   <SectionHead id="mine-past" title="Already over" note="Events on your list that have closed or ended." count={pastInMine.length} />
-                  <ul className="mt-5 space-y-5">{pastInMine.map((h) => renderPass(h, true))}</ul>
+                  <ul className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">{pastInMine.map((h) => renderCard(h, true))}</ul>
                 </section>
               )}
             </div>
@@ -231,17 +243,6 @@ export function Tracker({ hackathons, changelog, isMock, dataDate, page }: Props
         </main>
       </div>
 
-      {sheetOpen && (
-        <div className="fixed inset-0 z-50 lg:hidden" role="dialog" aria-modal="true" aria-label="Filters">
-          <button type="button" aria-label="Close filters" className="sheet-backdrop absolute inset-0" onClick={() => setSheetOpen(false)} />
-          <div className="absolute inset-x-0 bottom-0 max-h-[85dvh] overflow-y-auto rounded-t-2xl bg-paper px-5 pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))] pt-5">
-            {filterPanel}
-            <button type="button" onClick={() => setSheetOpen(false)} className="mt-6 w-full rounded-lg bg-ink py-3 text-[15px] font-semibold text-paper">
-              Show {shown.length} events
-            </button>
-          </div>
-        </div>
-      )}
     </div>
   );
 }

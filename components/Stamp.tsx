@@ -14,9 +14,9 @@ export function Stamp({ status }: { status: TrackStatus }) {
     <div
       key={status}
       aria-hidden
-      className={`stamp pointer-events-none absolute right-4 top-4 rounded-md border-[2.5px] border-current p-[3px] sm:right-6 sm:top-5 ${TONE[status]}`}
+      className={`stamp pointer-events-none absolute right-4 top-4 rounded-md border-2 border-current p-[2px] ${TONE[status]}`}
     >
-      <div className="rounded-[3px] border border-current px-2.5 py-1 font-display text-[15px] font-extrabold uppercase tracking-[0.08em] [font-variation-settings:'wdth'_80]">
+      <div className="rounded-[3px] border border-current px-2 py-0.5 font-display text-[13px] font-extrabold uppercase tracking-[0.08em] [font-variation-settings:'wdth'_80]">
         {STATUS_LABEL[status]}
       </div>
     </div>

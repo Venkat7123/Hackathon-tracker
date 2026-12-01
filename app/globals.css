@@ -43,68 +43,6 @@ body {
   border-radius: 4px;
 }
 
-/* ---------- The pass: perforated tear line between body and stub ---------- */
-.pass {
-  --notch: 11px;
-  --pass-bg: var(--color-paper);
-  position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 13.5rem;
-  background: var(--pass-bg);
-  border: 1px solid var(--color-rule);
-  border-radius: 14px;
-}
-.pass-stub {
-  position: relative;
-  border-left: 2px dashed var(--color-rule);
-  border-radius: 0 13px 13px 0;
-}
-/* the two half-circle notches punched where the tear line meets the edges */
-.pass-stub::before,
-.pass-stub::after {
-  content: "";
-  position: absolute;
-  left: calc(var(--notch) * -1 - 1px);
-  width: calc(var(--notch) * 2);
-  height: calc(var(--notch) * 2);
-  border-radius: 999px;
-  background: var(--color-chalk);
-  border: 1px solid var(--color-rule);
-}
-.pass-stub::before {
-  top: calc(var(--notch) * -1 - 1px);
-  clip-path: inset(50% 0 0 0);
-}
-.pass-stub::after {
-  bottom: calc(var(--notch) * -1 - 1px);
-  clip-path: inset(0 0 50% 0);
-}
-
-@media (max-width: 639px) {
-  .pass {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .pass-stub {
-    border-left: 0;
-    border-top: 2px dashed var(--color-rule);
-    border-radius: 0 0 13px 13px;
-  }
-  .pass-stub::before,
-  .pass-stub::after {
-    top: calc(var(--notch) * -1 - 1px);
-    bottom: auto;
-  }
-  .pass-stub::before {
-    left: calc(var(--notch) * -1 - 1px);
-    clip-path: inset(0 0 0 50%);
-  }
-  .pass-stub::after {
-    left: auto;
-    right: calc(var(--notch) * -1 - 1px);
-    clip-path: inset(0 50% 0 0);
-  }
-}
-
 /* ---------- The stamp: the one orchestrated motion moment ---------- */
 .stamp {
   transform: rotate(-7deg);
@@ -126,9 +64,4 @@ body {
     animation: none;
     opacity: 0.92;
   }
-}
-
-/* Mobile filter sheet */
-.sheet-backdrop {
-  background: rgb(29 35 64 / 0.35);
 }

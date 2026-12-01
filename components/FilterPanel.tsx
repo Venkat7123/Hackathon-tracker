@@ -10,6 +10,8 @@ type Props = {
   states: string[];
   activeCount: number;
   onClear: () => void;
+  resultCount: number;
+  onDone: () => void;
 };
 
 function toggle<T>(list: T[], v: T): T[] {
@@ -26,7 +28,7 @@ const DEADLINES: [string, number | null][] = [
 
 function Group({ title, children }: { title: string; children: React.ReactNode }) {
   return (
-    <fieldset className="border-t border-rule pt-4">
+    <fieldset>
       <legend className="float-left mb-2.5 w-full text-[14px] font-semibold">{title}</legend>
       <div className="clear-both flex flex-wrap gap-1.5">{children}</div>
     </fieldset>
@@ -47,17 +49,10 @@ function Chip({ checked, onChange, children, type = "checkbox", name }: { checke
   );
 }
 
-export function FilterPanel({ filters: f, onChange, states, activeCount, onClear }: Props) {
+export function FilterPanel({ filters: f, onChange, states, activeCount, onClear, resultCount, onDone }: Props) {
   return (
-    <div className="space-y-4">
-      <div className="flex items-baseline justify-between">
-        <h2 className="font-display text-[1.25rem] font-bold">Filters</h2>
-        {activeCount > 0 && (
-          <button type="button" onClick={onClear} className="text-[14px] text-stamp underline underline-offset-2">
-            Clear {activeCount}
-          </button>
-        )}
-      </div>
+    <div>
+      <div className="grid gap-x-8 gap-y-6 md:grid-cols-2 xl:grid-cols-3">
 
       <Group title="Mode">
         {(Object.keys(MODE_LABEL) as Mode[]).map((m) => (
@@ -100,6 +95,22 @@ export function FilterPanel({ filters: f, onChange, states, activeCount, onClear
           ))}
         </Group>
       )}
+      </div>
+      <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-rule pt-4">
+        <p className="tabular text-[14px] text-slate">
+          {resultCount} {resultCount === 1 ? "event matches" : "events match"}
+        </p>
+        <div className="flex items-center gap-4">
+          {activeCount > 0 && (
+            <button type="button" onClick={onClear} className="text-[14px] font-medium text-stamp underline underline-offset-2">
+              Clear filters
+            </button>
+          )}
+          <button type="button" onClick={onDone} className="rounded-lg bg-ink px-4 py-2 text-[14px] font-semibold text-paper">
+            Done
+          </button>
+        </div>
+      </div>
     </div>
   );
 }

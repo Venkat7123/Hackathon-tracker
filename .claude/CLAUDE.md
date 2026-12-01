@@ -47,12 +47,13 @@ Next.js 16.4.6 (App Router, Turbopack, `cacheComponents: true`), React 19.3, Tai
 | `tests/*` | Vitest, 49 tests | done |
 | `scripts/validate.ts` | data validation CLI | done |
 | `app/page.tsx`, `app/archived/page.tsx` | server pages that load data and render `Tracker` | done (v1) |
-| `components/Tracker.tsx` | client shell: header, list tabs, search, filters, tier sections, empty states, mobile sheet | done (v1) |
-| `components/Pass.tsx`, `Stamp.tsx`, `StatusPicker.tsx`, `FilterPanel.tsx`, `format.ts` | pass card, ink stamp, Track select, filter chips, date and fee formatting | done (v1) |
-| `app/globals.css` | design tokens (`@theme`), pass tear line, stamp animation | done (v1) |
+| `components/Tracker.tsx` | client shell: header, list tabs, search with Filters toggle, tier sections in a card grid, empty states | done (v2) |
+| `components/EventCard.tsx` | event card v2: name, where, dates, deadline bar, tracks, Register/Track, stamp | done (v2) |
+| `components/Stamp.tsx`, `StatusPicker.tsx`, `FilterPanel.tsx`, `format.ts` | ink stamp, Track select, collapsible filter panel, date and fee formatting | done (v2) |
+| `app/globals.css` | design tokens (`@theme`), focus ring, stamp animation | done (v2) |
 | `UPDATE_PROMPT.md` | instructions for the daily cloud run | planned |
 | `.claude/agents/*.md` | subagents: data-researcher, logic-builder, ui-builder | done |
 | `.claude/multiagent/` | shared context, design plan, agent logs | started |
 
 ## Current state
-- **Builds 001 (scaffold) and 002 (UI design v1 on sample data) are done.** The design is waiting for user review. Real data (the data-researcher) is on hold until the design is approved. The design plan is `.claude/multiagent/design-plan.md`.
+- **Builds 001–003 are done.** UI v2 (simple card plus collapsible filters) runs on sample data and is waiting for user review. Real data is on hold until the UI is approved. The design plan is `.claude/multiagent/design-plan.md`, with a v2 revision at the bottom.

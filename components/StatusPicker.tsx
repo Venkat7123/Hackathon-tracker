@@ -25,7 +25,7 @@ export function StatusPicker({ id, name, value, onChange }: Props) {
         id={`track-${id}`}
         value={value ?? ""}
         onChange={(e) => onChange((e.target.value || null) as TrackStatus | null)}
-        className="w-full cursor-pointer appearance-none rounded-lg border border-ink/15 bg-paper py-2.5 pl-4 pr-9 text-[15px] font-medium text-ink hover:border-ink/40"
+        className="w-full cursor-pointer appearance-none rounded-lg border border-ink/15 bg-paper py-2 pl-4 pr-9 text-[15px] font-medium text-ink hover:border-ink/40"
       >
         <option value="">{value ? "Stop tracking" : "Track"}</option>
         {(Object.keys(STATUS_LABEL) as TrackStatus[]).map((s) => (
