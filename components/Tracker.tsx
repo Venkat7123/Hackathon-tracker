@@ -88,7 +88,7 @@ export function Tracker({ hackathons, changelog, dataDate, page }: Props) {
   const chipCount = activeCount - (filters.query.trim() ? 1 : 0);
 
   return (
-    <div className="mx-auto max-w-[1440px] px-4 pb-20 sm:px-8 lg:px-12">
+    <div className="mx-auto max-w-[1440px] pb-20 pl-4 pr-6 sm:pl-8 sm:pr-12 lg:pl-12 lg:pr-20">
       <header className="pt-4 sm:pt-5">
         <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
           <div className="flex min-w-0 flex-wrap items-baseline gap-x-4 gap-y-0.5">
