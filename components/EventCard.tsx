@@ -4,7 +4,7 @@ import type { Hackathon } from "@/lib/schema";
 import type { Badge } from "@/lib/deadline";
 import { daysUntil } from "@/lib/deadline";
 import type { TrackStatus } from "@/lib/tracking";
-import { formatDate, formatRange, placeOf } from "./format";
+import { formatDate, formatFee, formatRange, placeOf } from "./format";
 import { StatusPicker } from "./StatusPicker";
 import { Stamp } from "./Stamp";
 
@@ -53,6 +53,7 @@ export function EventCard({ h, badges, today, status, onStatus, archived = false
   const where = placeOf(h);
   const when = formatRange(h.startDate, h.endDate, today);
   const dl = deadlineInfo(h, today, archived);
+  const fee = formatFee(h.fee);
   const fresh = badges.find((b) => b.kind === "new" || b.kind === "updated");
 
   return (
@@ -83,6 +84,13 @@ export function EventCard({ h, badges, today, status, onStatus, archived = false
           <Icon d={CAL} />
           <span className="sr-only">Event dates: </span>
           <span>{when ?? "Dates not announced"}</span>
+        </li>
+        <li className="flex gap-2">
+          <span aria-hidden className="grid size-4 shrink-0 translate-y-[3px] place-items-center text-[14px] font-semibold leading-none text-slate">₹</span>
+          <span className="sr-only">Entry fee: </span>
+          <span className={fee.free ? "font-semibold text-leaf" : h.fee.amount === null ? "text-slate" : undefined}>
+            {fee.free ? "Free entry" : h.fee.amount === null ? "Fee not announced" : fee.text}
+          </span>
         </li>
       </ul>
 

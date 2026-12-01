@@ -11,12 +11,9 @@ import { FilterPanel } from "./FilterPanel";
 import { formatDate } from "./format";
 import { EventCard } from "./EventCard";
 
-type View = "open" | "mine" | "archived";
-
 type Props = {
   hackathons: Hackathon[];
   changelog: ChangelogEntry[];
-  isMock: boolean;
   /** latest lastVerified in the data; used as "today" for the server render */
   dataDate: string;
   page: "home" | "archived";
@@ -29,44 +26,34 @@ const TIERS: { tier: Tier; title: string; note: string; marker: string }[] = [
 ];
 
 const noopSubscribe = () => () => {};
-const subscribeHash = (cb: () => void) => {
-  window.addEventListener("hashchange", cb);
-  return () => window.removeEventListener("hashchange", cb);
-};
 
 function countActive(f: Filters) {
   return (f.query.trim() ? 1 : 0) + f.modes.length + f.types.length + (f.fee !== "any" ? 1 : 0) + f.states.length + (f.deadlineWithinDays !== null ? 1 : 0);
 }
 
-export function Tracker({ hackathons, changelog, isMock, dataDate, page }: Props) {
+export function Tracker({ hackathons, changelog, dataDate, page }: Props) {
   // Server render uses the data date; the browser switches to the real IST date after hydration.
   const today = useSyncExternalStore(noopSubscribe, () => todayIST(), () => dataDate);
   const { statuses, setStatus, ready } = useTracking();
   const [filters, setFilters] = useState<Filters>(EMPTY_FILTERS);
-  // "My list" is addressable as /#mine so the archive page can link back to it.
-  const hashMine = useSyncExternalStore(subscribeHash, () => window.location.hash === "#mine", () => false);
-  const [chosen, setView] = useState<View | null>(null);
-  const view: View = page === "archived" ? "archived" : (chosen ?? (hashMine ? "mine" : "open"));
   const [filtersOpen, setFiltersOpen] = useState(false);
   const filtersId = useId();
 
-  const active = useMemo(() => hackathons.filter((h) => !isArchived(h, today)), [hackathons, today]);
-  const archived = useMemo(
-    () => hackathons.filter((h) => isArchived(h, today)).sort((a, b) => (b.endDate ?? "").localeCompare(a.endDate ?? "")),
-    [hackathons, today],
-  );
-  const trackedCount = ready ? hackathons.filter((h) => statuses[h.id]).length : 0;
+  // "Not going" moves an event to the archive, even while its registration is still open.
+  const skipped = (h: Hackathon) => ready && statuses[h.id] === "not-going";
+  const active = hackathons.filter((h) => !isArchived(h, today) && !skipped(h));
+  const notGoing = hackathons.filter((h) => !isArchived(h, today) && skipped(h));
+  const past = hackathons.filter((h) => isArchived(h, today)).sort((a, b) => (b.endDate ?? "").localeCompare(a.endDate ?? ""));
   const states = useMemo(() => [...new Set(hackathons.map((h) => h.state).filter((s): s is string => !!s))].sort(), [hackathons]);
 
-  const base = view === "archived" ? archived : view === "mine" ? hackathons.filter((h) => statuses[h.id]) : active;
-  const shown = applyFilters(base, filters, today);
+  const onArchive = page === "archived";
+  const shownActive = sortHackathons(applyFilters(active, filters, today));
+  const shownNotGoing = sortHackathons(applyFilters(notGoing, filters, today));
+  const shownPast = applyFilters(past, filters, today);
+  const shownCount = onArchive ? shownNotGoing.length + shownPast.length : shownActive.length;
+  const baseCount = onArchive ? notGoing.length + past.length : active.length;
   const activeCount = countActive(filters);
-
-  const groups = useMemo(() => {
-    const live = sortHackathons(shown.filter((h) => !isArchived(h, today)));
-    return TIERS.map((t) => ({ ...t, items: live.filter((h) => getTier(h) === t.tier) }));
-  }, [shown, today]);
-  const pastInMine = view === "mine" ? shown.filter((h) => isArchived(h, today)) : [];
+  const groups = TIERS.map((t) => ({ ...t, items: shownActive.filter((h) => getTier(h) === t.tier) }));
 
   const renderCard = (h: Hackathon, isPast: boolean) => (
     <li key={h.id}>
@@ -81,58 +68,23 @@ export function Tracker({ hackathons, changelog, isMock, dataDate, page }: Props
     </li>
   );
 
-  const navItem = (key: View, label: string, count: number) => {
-    const current = view === key;
-    const cls = `inline-flex items-baseline gap-1.5 rounded-full px-3.5 py-1.5 text-[15px] font-medium transition-colors ${
-      current ? "bg-ink text-paper" : "text-ink hover:bg-ink/[0.06]"
-    }`;
-    const inner = (
-      <>
-        {label}
-        <span className={`tabular text-[13px] ${current ? "text-paper/70" : "text-slate"}`}>{count}</span>
-      </>
-    );
-    if (key === "archived") {
-      return page === "archived" ? (
-        <span className={cls} aria-current="page">{inner}</span>
-      ) : (
-        <Link href="/archived" className={cls}>{inner}</Link>
-      );
-    }
-    if (page === "archived") {
-      return (
-        <Link href={key === "mine" ? "/#mine" : "/"} className={cls}>
-          {inner}
-        </Link>
-      );
-    }
-    return (
-      <button
-        type="button"
-        aria-pressed={current}
-        className={cls}
-        onClick={() => {
-          setView(key);
-          history.replaceState(null, "", key === "mine" ? "#mine" : location.pathname);
-        }}
-      >
-        {inner}
-      </button>
-    );
-  };
+  const navItem = (href: string, label: string, count: number, current: boolean) => (
+    <Link
+      href={href}
+      aria-current={current ? "page" : undefined}
+      className={`inline-flex items-baseline gap-1.5 rounded-full px-3.5 py-1.5 text-[15px] font-medium transition-colors ${
+        current ? "bg-ink text-paper" : "text-ink hover:bg-ink/[0.06]"
+      }`}
+    >
+      {label}
+      <span className={`tabular text-[13px] ${current ? "text-paper/70" : "text-slate"}`}>{count}</span>
+    </Link>
+  );
 
   const chipCount = activeCount - (filters.query.trim() ? 1 : 0);
 
-  const nothing = view === "mine" && trackedCount === 0;
-
   return (
     <div className="mx-auto max-w-[1180px] px-4 pb-24 sm:px-6 lg:px-8">
-      {isMock && (
-        <p className="mt-3 rounded-lg bg-saffron-tint px-4 py-2 text-[14px] text-saffron-deep">
-          You are looking at sample events for the design review. None of these are real yet.
-        </p>
-      )}
-
       <header className="pt-8 sm:pt-12">
         <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-5">
           <div>
@@ -146,9 +98,8 @@ export function Tracker({ hackathons, changelog, isMock, dataDate, page }: Props
             </p>
           </div>
           <nav aria-label="Lists" className="flex flex-wrap gap-1">
-            {navItem("open", "Open", active.length)}
-            {navItem("mine", "My list", trackedCount)}
-            {navItem("archived", "Archive", archived.length)}
+            {navItem("/", "Open", active.length, !onArchive)}
+            {navItem("/archived", "Archive", notGoing.length + past.length, onArchive)}
           </nav>
         </div>
 
@@ -195,7 +146,7 @@ export function Tracker({ hackathons, changelog, isMock, dataDate, page }: Props
               states={states}
               activeCount={chipCount}
               onClear={() => setFilters({ ...EMPTY_FILTERS, query: filters.query })}
-              resultCount={shown.length}
+              resultCount={shownCount}
               onDone={() => setFiltersOpen(false)}
             />
           </div>
@@ -205,23 +156,34 @@ export function Tracker({ hackathons, changelog, isMock, dataDate, page }: Props
 
       <div className="mt-10">
         <main>
-          {nothing ? (
-            <Empty
-              title="Your list is empty"
-              body="Use Track on any event to save it here with a status like Interested or Registered. Your list stays in this browser."
-              action={{ label: "See open events", onClick: () => setView("open") }}
-            />
-          ) : shown.length === 0 ? (
-            <Empty
-              title="Nothing matches these filters"
-              body={`Clear the filters to see all ${base.length} ${view === "archived" ? "past" : "open"} events.`}
-              action={{ label: "Clear filters", onClick: () => setFilters(EMPTY_FILTERS) }}
-            />
-          ) : view === "archived" ? (
-            <section aria-labelledby="past-title">
-              <SectionHead id="past-title" title="Past and closed events" note="Kept for reference. Registration is over for all of these." count={shown.length} />
-              <ul className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">{shown.map((h) => renderCard(h, true))}</ul>
-            </section>
+          {shownCount === 0 ? (
+            baseCount === 0 ? (
+              <Empty
+                title={onArchive ? "Nothing in the archive yet" : "No open events right now"}
+                body={onArchive ? "Events you mark as Not going, and events whose registration has closed, show up here." : "Check back tomorrow. The list is updated every morning."}
+              />
+            ) : (
+              <Empty
+                title="Nothing matches these filters"
+                body={`Clear the filters to see all ${baseCount} events.`}
+                action={{ label: "Clear filters", onClick: () => setFilters(EMPTY_FILTERS) }}
+              />
+            )
+          ) : onArchive ? (
+            <div className="space-y-14">
+              {shownNotGoing.length > 0 && (
+                <section aria-labelledby="not-going">
+                  <SectionHead id="not-going" title="Not going" note="Still open, but you chose to skip these. Change Track to bring one back." count={shownNotGoing.length} />
+                  <ul className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">{shownNotGoing.map((h) => renderCard(h, false))}</ul>
+                </section>
+              )}
+              {shownPast.length > 0 && (
+                <section aria-labelledby="past-title">
+                  <SectionHead id="past-title" title="Past and closed" note="Registration is over for all of these." count={shownPast.length} />
+                  <ul className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">{shownPast.map((h) => renderCard(h, true))}</ul>
+                </section>
+              )}
+            </div>
           ) : (
             <div className="space-y-14">
               {groups.map((g) =>
@@ -231,12 +193,6 @@ export function Tracker({ hackathons, changelog, isMock, dataDate, page }: Props
                     <ul className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">{g.items.map((h) => renderCard(h, false))}</ul>
                   </section>
                 ),
-              )}
-              {pastInMine.length > 0 && (
-                <section aria-labelledby="mine-past">
-                  <SectionHead id="mine-past" title="Already over" note="Events on your list that have closed or ended." count={pastInMine.length} />
-                  <ul className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">{pastInMine.map((h) => renderCard(h, true))}</ul>
-                </section>
               )}
             </div>
           )}
@@ -268,14 +224,16 @@ function SectionHead({ id, title, note, count, marker }: { id: string; title: st
   );
 }
 
-function Empty({ title, body, action }: { title: string; body: string; action: { label: string; onClick: () => void } }) {
+function Empty({ title, body, action }: { title: string; body: string; action?: { label: string; onClick: () => void } }) {
   return (
     <div className="rounded-2xl border-2 border-dashed border-rule px-6 py-14 text-center">
       <h2 className="font-display text-[1.6rem] font-bold">{title}</h2>
       <p className="mx-auto mt-2 max-w-[46ch] text-[15px] text-slate">{body}</p>
-      <button type="button" onClick={action.onClick} className="mt-5 rounded-lg bg-ink px-5 py-2.5 text-[15px] font-semibold text-paper">
-        {action.label}
-      </button>
+      {action && (
+        <button type="button" onClick={action.onClick} className="mt-5 rounded-lg bg-ink px-5 py-2.5 text-[15px] font-semibold text-paper">
+          {action.label}
+        </button>
+      )}
     </div>
   );
 }

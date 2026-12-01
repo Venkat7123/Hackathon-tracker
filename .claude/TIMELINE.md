@@ -56,3 +56,11 @@ Newest entries at the bottom. Each entry has four parts: **Did** (what I did), *
 - **Obstacle 2:** Plain headless Chrome screenshots can't show tracked state or an open panel.
 - **Decision 2:** Wrote a small CDP driver in the scratchpad that seeds localStorage and clicks Filters before taking the screenshot.
 - **Next:** The user reviews v2. Once the UI is approved, Build 004 brings in real data from the data-researcher.
+
+## 2026-12-01: Build 004, UI v3 (fee, Not going to archive, no My list, no notice)
+- **Did:** Removed the sample-data notice. Added a fee row to the card. Not going now moves an event to a "Not going" section on the Archive page. Removed the My list tab.
+- **Obstacle 1:** If a Not going event goes to the archive, there needs to be a way to undo it.
+- **Decision 1:** The archive has a separate "Not going" section where Register and Track still work. Changing Track sends the event back to Open.
+- **Obstacle 2:** The bash heredoc broke on quoting when I ran an inline Python edit.
+- **Decision 2:** Edit scripts now go in scratchpad files and run with `python -I`.
+- **Next:** Further UI feedback from the user, or approval. After that, Build 005 brings in real data.

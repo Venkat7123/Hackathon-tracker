@@ -23,3 +23,7 @@ Each entry records the decision, why it was made, and what else was considered. 
 | D17 | 2026-12-01 | Card v2: a plain grid card showing only the name, where, event dates, registration deadline bar and tracks, with Register/Track actions and the stamp | User disliked the ticket style and asked for those fields only | Keeping the pass, or a table/list rows |
 | D18 | 2026-12-01 | Filters go in a collapsible panel under the search bar, closed by default, the same on phone and desktop | User request | Sticky sidebar and phone bottom sheet (v1) |
 | D19 | 2026-12-01 | "Tracks" on the card comes from the existing `themes` field, with no schema change | Same meaning, and it avoids a migration | Adding a new `tracks` field |
+| D20 | 2026-12-01 | Remove the sample-data notice | User request. The mock fallback stays in code until real data arrives | Keeping the notice |
+| D21 | 2026-12-01 | Card shows the fee: "Free entry" in green, "₹N per team/person", or "Fee not announced" | User request | Hiding the fee |
+| D22 | 2026-12-01 | Marking Not going moves an event to the Archive page's "Not going" section; changing the status brings it back | User request. The archive becomes "things I'm not doing" | Hiding Not going events entirely |
+| D23 | 2026-12-01 | Remove the My list tab; nav is Open and Archive. Status is visible as stamps on the cards | User request | Keeping the My list tab |

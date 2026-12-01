@@ -1,10 +1,10 @@
-import { getAllHackathons, getChangelog, isUsingMockData } from "@/lib/data";
+import { getAllHackathons, getChangelog } from "@/lib/data";
 import { Tracker } from "@/components/Tracker";
 import { latestCheck } from "@/components/format";
 
 export default function Home() {
   const hackathons = getAllHackathons();
   return (
-    <Tracker hackathons={hackathons} changelog={getChangelog()} isMock={isUsingMockData()} dataDate={latestCheck(hackathons)} page="home" />
+    <Tracker hackathons={hackathons} changelog={getChangelog()} dataDate={latestCheck(hackathons)} page="home" />
   );
 }
