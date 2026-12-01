@@ -40,4 +40,10 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-.claude/
+
+# claude code: commit the project docs/agents, but not per-machine settings
+.claude/settings.local.json
+.claude/worktrees/
+
+# staging output from researchers (merged by `npm run merge`)
+/data/staging/*.json
