@@ -1,0 +1,35 @@
+# Timeline
+
+Newest entries at the bottom. Each entry has four parts: **Did** (what I did), **Obstacle** (what got in the way), **Decision** (what I chose), **Next** (what comes after).
+
+---
+
+## 2026-12-01: Planning
+- **Did:** Read PROMPT.md. The project was empty. Agreed the requirements with the user: a Next.js app, a Claude cloud scheduled task for the daily run, personal status plus deadline-badge tracking, and the three-tier sort (TN offline/hybrid, then online, then other states). Scope covers the platforms, TN colleges, government and corporate events, ideathons and coding contests.
+- **Obstacle:** The user asked whether running Claude in the cloud costs money.
+- **Decision:** Use a Claude Code cloud scheduled task. It runs on the user's Pro/Max plan usage with no separate bill. Vercel's Hobby plan and GitHub are free. A GitHub Action with an API key was rejected because it bills per token.
+- **Next:** Wait for the user's second round of requirements.
+
+## 2026-12-01: Second round of requirements
+- **Did:** Added the new requirements: the frontend-design skill, a light theme with good fonts, CLAUDE.md, a build report per build, this timeline, multiple agents with shared context and logs.
+- **Obstacle 1:** The frontend-design plugin is in the marketplace folder but not enabled in this session, so it isn't available to load as a skill.
+- **Decision 1:** Read its `SKILL.md` directly and follow it. The user can run `/plugin install frontend-design@claude-plugins-official` to enable it properly.
+- **Obstacle 2:** The skill names a cream background, ALL-CAPS labels, middle dots and "→" buttons as AI tells, and my first mockup used them.
+- **Decision 2:** Keep the warm, light, saffron direction the user picked and drop those tells.
+- **Obstacle 3:** Claude Code treats `.claude/agents/*.md` as subagent definitions.
+- **Decision 3:** Put the shared context and logs in `.claude/multiagent/` and put real subagent definitions in `.claude/agents/`.
+
+## 2026-12-01: Build 001, scaffold
+- **Did:**
+  - Scaffolded Next.js with `create-next-app@latest`, which gave 16.4.6, React 19.3 and Tailwind 4.3. Added Zod, Vitest and tsx.
+  - Ran `git init` on `main`.
+  - Wrote `lib/schema.ts`, the empty data files, npm scripts, the `.claude/` docs, the shared context and the three agent definitions.
+- **Obstacle 1:** `create-next-app` won't scaffold into a non-empty folder.
+- **Decision 1:** Scaffolded in the scratchpad and copied the files in, leaving out its `.git` and sample SVGs.
+- **Obstacle 2:** Next 16 ships breaking changes: `AGENTS.md` warns that its APIs differ, and `cacheComponents` is on by default.
+- **Decision 2:** Agents must read `node_modules/next/dist/docs` before using Next APIs.
+- **Obstacle 3:** The planned `output: 'export'` adds limits and isn't needed on Vercel.
+- **Decision 3:** Use a native Vercel build.
+- **Obstacle 4:** The project lives in OneDrive, so syncing `node_modules` can be slow.
+- **Decision 4:** Leave it for now (it's gitignored). Suggest the user exclude it from OneDrive sync if it causes trouble.
+- **Next:** Step 2. Run data-researcher, logic-builder and ui-builder in parallel. ui-builder stops at the design plan until the user approves.
