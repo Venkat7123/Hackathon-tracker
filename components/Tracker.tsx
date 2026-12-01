@@ -37,6 +37,7 @@ export function Tracker({ hackathons, changelog, dataDate, page }: Props) {
   const { statuses, setStatus, ready } = useTracking();
   const [filters, setFilters] = useState<Filters>(EMPTY_FILTERS);
   const [filtersOpen, setFiltersOpen] = useState(false);
+  const [onlyInterested, setOnlyInterested] = useState(false);
   const filtersId = useId();
 
   // "Not going" moves an event to the archive, even while its registration is still open.
@@ -47,7 +48,10 @@ export function Tracker({ hackathons, changelog, dataDate, page }: Props) {
   const states = useMemo(() => [...new Set(hackathons.map((h) => h.state).filter((s): s is string => !!s))].sort(), [hackathons]);
 
   const onArchive = page === "archived";
-  const shownActive = sortHackathons(applyFilters(active, filters, today));
+  const isInterested = (h: Hackathon) => ready && statuses[h.id] === "interested";
+  const interestedCount = active.filter(isInterested).length;
+  const showInterested = onlyInterested && !onArchive;
+  const shownActive = sortHackathons(applyFilters(showInterested ? active.filter(isInterested) : active, filters, today));
   const shownNotGoing = sortHackathons(applyFilters(notGoing, filters, today));
   const shownPast = applyFilters(past, filters, today);
   const shownCount = onArchive ? shownNotGoing.length + shownPast.length : shownActive.length;
@@ -84,7 +88,7 @@ export function Tracker({ hackathons, changelog, dataDate, page }: Props) {
   const chipCount = activeCount - (filters.query.trim() ? 1 : 0);
 
   return (
-    <div className="mx-auto max-w-[1560px] px-3 pb-20 sm:px-5 lg:px-6">
+    <div className="mx-auto max-w-[1440px] px-4 pb-20 sm:px-8 lg:px-12">
       <header className="pt-4 sm:pt-5">
         <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
           <div className="flex min-w-0 flex-wrap items-baseline gap-x-4 gap-y-0.5">
@@ -116,12 +120,34 @@ export function Tracker({ hackathons, changelog, dataDate, page }: Props) {
               className="w-full min-w-0 rounded-xl border border-rule bg-paper py-2.5 pl-11 pr-4 text-[15px] placeholder:text-slate/80 hover:border-ink/30"
             />
           </label>
+          {!onArchive && (
+            <button
+              type="button"
+              onClick={() => setOnlyInterested((v) => !v)}
+              aria-pressed={showInterested}
+              className={`inline-flex shrink-0 items-center gap-2 rounded-xl border px-3.5 text-[15px] font-medium transition-colors sm:px-4 ${
+                showInterested ? "border-saffron-deep bg-saffron-tint text-saffron-deep" : "border-rule bg-paper text-ink hover:border-ink/40"
+              }`}
+            >
+              <svg aria-hidden viewBox="0 0 20 20" className="size-4">
+                <path
+                  d="M10 16.5s-6-3.6-6-8A3.5 3.5 0 0 1 10 6a3.5 3.5 0 0 1 6 2.5c0 4.4-6 8-6 8Z"
+                  fill={showInterested ? "currentColor" : "none"}
+                  stroke="currentColor"
+                  strokeWidth="1.6"
+                  strokeLinejoin="round"
+                />
+              </svg>
+              <span className="hidden sm:inline">Interested</span>
+              <span className="tabular text-[13px] opacity-75">{interestedCount}</span>
+            </button>
+          )}
           <button
             type="button"
             onClick={() => setFiltersOpen((o) => !o)}
             aria-expanded={filtersOpen}
             aria-controls={filtersId}
-            className={`inline-flex items-center gap-2 rounded-xl border px-4 text-[15px] font-medium transition-colors ${
+            className={`inline-flex shrink-0 items-center gap-2 rounded-xl border px-4 text-[15px] font-medium transition-colors ${
               filtersOpen ? "border-ink bg-ink text-paper" : "border-rule bg-paper text-ink hover:border-ink/40"
             }`}
           >
@@ -154,7 +180,13 @@ export function Tracker({ hackathons, changelog, dataDate, page }: Props) {
 
       <div className="mt-7">
         <main>
-          {shownCount === 0 ? (
+          {showInterested && interestedCount === 0 ? (
+            <Empty
+              title="No interested events yet"
+              body="Choose Interested in Track on any event and it will show up here."
+              action={{ label: "Show all events", onClick: () => setOnlyInterested(false) }}
+            />
+          ) : shownCount === 0 ? (
             baseCount === 0 ? (
               <Empty
                 title={onArchive ? "Nothing in the archive yet" : "No open events right now"}

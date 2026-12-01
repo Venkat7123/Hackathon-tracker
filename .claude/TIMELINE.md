@@ -72,3 +72,9 @@ Newest entries at the bottom. Each entry has four parts: **Did** (what I did), *
 - **Obstacle 2:** A privacy hook blocked commits that put the user's email into the git command line.
 - **Decision 2:** Commit with the user's existing global git identity instead of passing `-c user.email`.
 - **Next:** More UI review, or approval. After that, real data (Build 006).
+
+## 2026-12-01: Build 006, UI v5 (side gaps back, Interested button)
+- **Did:** Restored moderate side gutters (max 1440px wide, 16/32/48px padding). Added an Interested toggle next to the search box that narrows the Open list to events marked Interested.
+- **Obstacle:** The user had asked for smaller gaps in v4, then for some gaps back.
+- **Decision:** Settle between the two: v1 had 1180px and 32px, v4 had 1560px and 24px, v5 has 1440px and 48px.
+- **Next:** More UI review, or approval. After that, real data.

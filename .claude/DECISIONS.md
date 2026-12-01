@@ -31,3 +31,5 @@ Each entry records the decision, why it was made, and what else was considered. 
 | D25 | 2026-12-01 | Container up to 1560px with 12/20/24px side padding; 4 columns at 2xl | User asked for smaller side gaps | 1180px max width |
 | D26 | 2026-12-01 | Card order: name, where, date plus fee on one line, tracks, deadline banner (pinned to the bottom), actions | User request; pinning lines the banners up across a row | Deadline banner above the tracks |
 | D27 | 2026-12-01 | Git commits use the user's global git identity; the email is never passed on the command line | Privacy hook | Passing `-c user.email` |
+| D28 | 2026-12-01 | Container max 1440px with 16/32/48px side padding | User wanted some gaps back after v4 | v4 at 1560px with small padding |
+| D29 | 2026-12-01 | An "Interested" toggle button next to search (heart icon plus count) filters the Open list to events marked Interested; it stacks with filters; Open page only | User request. A quick way to see shortlisted events without a separate My list page | Restoring the My list tab |

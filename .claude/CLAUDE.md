@@ -47,7 +47,7 @@ Next.js 16.4.6 (App Router, Turbopack, `cacheComponents: true`), React 19.3, Tai
 | `tests/*` | Vitest, 49 tests | done |
 | `scripts/validate.ts` | data validation CLI | done |
 | `app/page.tsx`, `app/archived/page.tsx` | server pages that load data and render `Tracker` | done (v1) |
-| `components/Tracker.tsx` | client shell: header, Open/Archive nav, search with Filters toggle, tier sections in a card grid; archive splits into Not going and Past and closed | done (v3) |
+| `components/Tracker.tsx` | client shell: compact header, Open/Archive nav, search plus Interested toggle plus Filters toggle, tier sections in a card grid; archive splits into Not going and Past and closed | done (v5) |
 | `components/EventCard.tsx` | event card: name, where, date plus fee on one line, tracks, deadline bar (pinned to the bottom), Register/Track, stamp | done (v4) |
 | `components/Stamp.tsx`, `StatusPicker.tsx`, `FilterPanel.tsx`, `format.ts` | ink stamp, Track select, collapsible filter panel, date and fee formatting | done (v2) |
 | `app/globals.css` | design tokens (`@theme`), focus ring, stamp animation | done (v2) |
@@ -56,5 +56,5 @@ Next.js 16.4.6 (App Router, Turbopack, `cacheComponents: true`), React 19.3, Tai
 | `.claude/multiagent/` | shared context, design plan, agent logs | started |
 
 ## Current state
-- **Builds 001–005 are done.** UI v4 runs on sample data: compact header, wide layout, and a card with the fee beside the date and the deadline banner after the tracks. Not going moves an event to the archive, and there is no My list. Waiting for user review. Real data is on hold until the UI is approved.
+- **Builds 001–006 are done.** UI v5 runs on sample data: compact header, 1440px layout with moderate gutters, an Interested toggle beside search, a card with the fee beside the date and the deadline banner after the tracks. Not going moves an event to the archive. Waiting for user review. Real data is on hold until the UI is approved.
 - **Git:** commit with the user's global git identity. Never pass the email on the command line (a privacy hook blocks it).
