@@ -59,5 +59,12 @@
     "updated": [],
     "closed": [],
     "notes": "Initial seed: 53 events from 3 parallel researchers (tn, online, rest)"
+  },
+  {
+    "date": "2026-12-02",
+    "added": [],
+    "updated": [],
+    "closed": [],
+    "notes": "0 staging file(s) merged. Research skipped: session network policy blocked event sites (unstop.com, devfolio.co, devpost.com, hackindia.org, organiser sites), so no events could be verified."
   }
 ]
