@@ -63,3 +63,47 @@ export function placeOf(h: Hackathon): string | null {
 export function latestCheck(list: { lastVerified: string }[]): string {
   return list.reduce((max, h) => (h.lastVerified > max ? h.lastVerified : max), "1970-01-01");
 }
+
+/** Platforms we search. `host` is the platform's domain, used to pick the right link. */
+const PLATFORMS: Record<string, { name: string; host: string }> = {
+  unstop: { name: "Unstop", host: "unstop.com" },
+  devfolio: { name: "Devfolio", host: "devfolio.co" },
+  devpost: { name: "Devpost", host: "devpost.com" },
+  hackerearth: { name: "HackerEarth", host: "hackerearth.com" },
+  hack2skill: { name: "Hack2skill", host: "hack2skill.com" },
+  mlh: { name: "MLH", host: "mlh.io" },
+  reskill: { name: "Reskill", host: "reskill.com" },
+  gdg: { name: "GDG Community", host: "gdg.community.dev" },
+};
+
+function hostOf(url: string): string | null {
+  try {
+    return new URL(url).hostname.replace(/^www\./, "").toLowerCase();
+  } catch {
+    return null;
+  }
+}
+
+function onHost(url: string, host: string): boolean {
+  const h = hostOf(url);
+  return h !== null && (h === host || h.endsWith(`.${host}`));
+}
+
+/**
+ * Where the event was found, for the "Found on …" line.
+ * label: platform name (Unstop, Devfolio…) or, for organiser sites, the site's domain.
+ * href:  the page on that platform. `alsoChecked` names another site whose page filled in details.
+ */
+export function sourceOf(h: Pick<Hackathon, "source" | "sourceUrl" | "registrationUrl">): {
+  label: string;
+  href: string;
+  alsoChecked: string | null;
+} {
+  const p = PLATFORMS[h.source.toLowerCase()];
+  if (p) {
+    if (onHost(h.sourceUrl, p.host)) return { label: p.name, href: h.sourceUrl, alsoChecked: null };
+    if (onHost(h.registrationUrl, p.host)) return { label: p.name, href: h.registrationUrl, alsoChecked: hostOf(h.sourceUrl) };
+    return { label: p.name, href: h.sourceUrl, alsoChecked: null };
+  }
+  return { label: hostOf(h.sourceUrl) ?? h.source, href: h.sourceUrl, alsoChecked: null };
+}

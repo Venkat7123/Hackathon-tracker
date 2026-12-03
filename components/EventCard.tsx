@@ -4,7 +4,7 @@ import type { Hackathon } from "@/lib/schema";
 import type { Badge } from "@/lib/deadline";
 import { daysUntil } from "@/lib/deadline";
 import type { TrackStatus } from "@/lib/tracking";
-import { formatDate, formatFee, formatRange, placeOf } from "./format";
+import { formatDate, formatFee, formatRange, placeOf, sourceOf } from "./format";
 import { StatusPicker } from "./StatusPicker";
 import { Stamp } from "./Stamp";
 
@@ -56,6 +56,7 @@ export function EventCard({ h, badges, today, status, onStatus, archived = false
   const when = formatRange(h.startDate, h.endDate, today);
   const dl = deadlineInfo(h, today, archived);
   const fee = formatFee(h.fee);
+  const src = sourceOf(h);
   const fresh = badges.find((b) => b.kind === "new" || b.kind === "updated");
 
   return (
@@ -112,6 +113,14 @@ export function EventCard({ h, badges, today, status, onStatus, archived = false
       )}
 
       <div className="mt-auto pt-4">
+        <p className="mb-2 text-[13px] text-slate">
+          Found on{" "}
+          <a href={src.href} target="_blank" rel="noopener noreferrer" className="font-semibold text-ink underline decoration-rule underline-offset-2 hover:decoration-ink">
+            {src.label}
+            <span className="sr-only"> (opens in a new tab)</span>
+          </a>
+          {src.alsoChecked && <span> · details also checked on {src.alsoChecked}</span>}
+        </p>
         <p className={`tabular flex items-baseline justify-between gap-3 rounded-lg px-3 py-2 text-[14px] font-semibold ${TONE[dl.tone]}`}>
           <span>{dl.main}</span>
           {dl.side && <span className="shrink-0 font-display text-[1.05rem] font-extrabold [font-variation-settings:'wdth'_85]">{dl.side}</span>}

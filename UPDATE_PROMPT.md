@@ -71,7 +71,7 @@ Each file is a JSON array of complete `Hackathon` records. Never write to `data/
   - If only finalists pay, record the finalist fee and explain it in `notes`.
   - `perTeam` is true, false or null.
 - **themes:** the event's tracks, as short strings. Use `[]` if there are none.
-- **source:** one of `unstop`, `devfolio`, `hackerearth`, `hack2skill`, `devpost`, `mlh`, `reskill`, `college`, `govt`, `corporate`, `other`.
+- **source:** one of `unstop`, `devfolio`, `hackerearth`, `hack2skill`, `devpost`, `mlh`, `reskill`, `gdg` (events on gdg.community.dev), `college`, `govt`, `corporate`, `other`.
 - **Dates and status on new records:** set `firstSeen`, `lastUpdated` and `lastVerified` to `TODAY`, and `status` to `"open"`. The merge script keeps `firstSeen` for existing events.
 - **Cancellations:** if an event is cancelled, send its full record with `status: "cancelled"`.
 
