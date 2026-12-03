@@ -786,6 +786,45 @@
     "status": "open"
   },
   {
+    "id": "gdg-coimbatore-aithon26-2026",
+    "name": "Aithon26",
+    "organizer": "The Good Folks Club with GDG Coimbatore",
+    "type": "hackathon",
+    "mode": "offline",
+    "state": "Tamil Nadu",
+    "city": "Coimbatore",
+    "venue": "Dr. SNS Rajalakshmi College of Arts and Science",
+    "fee": {
+      "amount": 999,
+      "currency": "INR",
+      "perTeam": false,
+      "notes": "₹999 per person, non-refundable; 50 seats"
+    },
+    "teamSize": "1–5",
+    "eligibility": "Anyone who builds: students, working professionals, designers and founders",
+    "registrationDeadline": null,
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-05",
+    "prizes": "₹10,000 cash prize for the winner",
+    "themes": [
+      "Q-commerce",
+      "AI agents",
+      "Payments",
+      "Hyperlocal",
+      "Voice AI",
+      "Inventory",
+      "Loyalty",
+      "Delivery"
+    ],
+    "registrationUrl": "https://www.thegoodfolks.club/aithon26#register",
+    "sourceUrl": "https://gdg.community.dev/events/details/google-gdg-coimbatore-presents-aithon26-pre-event/",
+    "source": "gdg",
+    "firstSeen": "2026-12-03",
+    "lastUpdated": "2026-12-03",
+    "lastVerified": "2026-12-03",
+    "status": "open"
+  },
+  {
     "id": "gdg-iiit-kalyani-winter-of-code-6-2027",
     "name": "Winter of Code 6.0",
     "organizer": "Google Developer Groups on Campus, IIIT Kalyani",
