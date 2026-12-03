@@ -66,5 +66,16 @@
     "updated": [],
     "closed": [],
     "notes": "0 staging file(s) merged. Research skipped: session network policy blocked event sites (unstop.com, devfolio.co, devpost.com, hackindia.org, organiser sites), so no events could be verified."
+  },
+  {
+    "date": "2026-12-03",
+    "added": [],
+    "updated": [],
+    "closed": [
+      "hackhere-trivora-2026",
+      "iit-madras-shaastra-programming-contest-2027",
+      "iitm-cystar-protocol-zero-2026"
+    ],
+    "notes": "3 staging file(s) merged"
   }
 ]
