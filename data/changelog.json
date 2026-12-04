@@ -144,5 +144,61 @@
       "iitm-cystar-protocol-zero-2026"
     ],
     "notes": "3 staging file(s) merged"
+  },
+  {
+    "date": "2026-12-04",
+    "added": [
+      "ofed-agent-engineering-hackathon-2026",
+      "gradient-learnings-winter-data-science-hackathon-2027",
+      "hax-baby-clone-hackathon-2027",
+      "paniit-odisha-energy-innovation-challenge-2027",
+      "code-variant-protocol-03-2026",
+      "acttrident-ai-hackathon-2026",
+      "interactup-nexus-national-hackathon-2026",
+      "cyberhx-nullorigin-ctf-2027",
+      "hoollow-bad-ideas-only-2026",
+      "mnm-adaptics-open-innovation-hackathon-2026",
+      "invoqe-parallax-hackathon-2026",
+      "karma-enterprises-rack-it-up-2026",
+      "skill2career-futurex-ideathon-2026",
+      "campuscode-openverse-26-2026",
+      "hackfinity27-2026",
+      "kiro-kiroween-2026",
+      "qnx-global-hackathon-2026",
+      "cognizant-open-agentic-web-challenge-2027",
+      "cloud9-jetbrains-skys-the-limit-hackathon-2026",
+      "twilio-voice-ai-hackathon-2027",
+      "reddit-game-of-the-day-hackathon-2026",
+      "neo4j-relate-hackathon-2026",
+      "odoo-gitam-visakhapatnam-hackathon-2027",
+      "odoo-jg-university-hackathon-2027",
+      "odoo-jbit-dehradun-hackathon-2027",
+      "hack-nexus-2027",
+      "echo-engineers-echoverse-2026",
+      "echo-engineers-ai-vibeathon-1-2026",
+      "vit-pune-webverse-2026",
+      "ju-it-mogoj-dholai-2026",
+      "ju-it-data-nilaam-2026",
+      "iitr-esummit-dataforge-2027",
+      "alglorythm-algo-of-delhi-2026",
+      "iitk-techkriti-code-n-compete-2027",
+      "ait-pune-code-red-2027",
+      "ait-pune-she-code-2027",
+      "ict-mumbai-codathon-14-2026",
+      "hits-protothon-2k26-2027",
+      "ceg-tech-forum-design-hacks-2027",
+      "iitm-shaastra-embedded-programming-challenge-2027"
+    ],
+    "updated": [
+      "cu-isea-codefort-2027",
+      "quad-promptwars-patna-2026",
+      "ibs-hyderabad-hack-for-good-2026",
+      "iitm-shaastra-code-conquest-2027",
+      "gdg-coimbatore-aithon26-2026"
+    ],
+    "closed": [
+      "iitm-shaastra-neurohack-2027"
+    ],
+    "notes": "3 staging file(s) merged"
   }
 ]
