@@ -268,5 +268,47 @@
       "quad-promptwars-patna-2026"
     ],
     "notes": "3 staging file(s) merged"
+  },
+  {
+    "date": "2026-12-06",
+    "added": [
+      "cosmino-cosmothon-2026",
+      "kairos-creative-kalpa-2026",
+      "wecodecoders-codeofduty-hackathon-2026",
+      "collzap-college-fest-26-hackathon-2026",
+      "glbitm-android-ignition-2026",
+      "ips-academy-nexathon-2026",
+      "bharat-academix-global-innovatex-2027",
+      "pvpit-prompt-war-syntax-squad-2026",
+      "iitb-forge-ship-codathon-1-2027",
+      "zyrelyx-global-ai-hackathon-2026",
+      "devpost-learn-ar-with-specs-2026",
+      "cs4all-build-4-all-2026",
+      "iimk-kochi-stack-botfolio-2027",
+      "kjsse-team-vision-realms-2-2027",
+      "rait-acm-codesummit-3-2027",
+      "scet-surat-scetathon-2-2027",
+      "jisce-coding-club-convergence-1-2027",
+      "sliet-internwell-coderave-2-2027",
+      "tiet-acm-eclipse-7-2027",
+      "sati-coding-club-devnexus-2027",
+      "gdgoc-ggits-promptwars-2026",
+      "ieee-sscs-vitc-hacknorth-polar-edition-2026",
+      "loyola-college-strathack-2027"
+    ],
+    "updated": [
+      "cu-isea-codefort-2027",
+      "dit-pune-incursion-2027",
+      "spec-promptwars-hyderabad-2026"
+    ],
+    "closed": [
+      "acttrident-ai-hackathon-2026",
+      "ai-academia-agentx-2026",
+      "bmsit-circuitx-2026",
+      "excel-mec-hack-for-tomorrow-2026",
+      "ibs-hyderabad-hack-for-good-2026",
+      "vit-chennai-doomforge-2026"
+    ],
+    "notes": "3 staging file(s) merged"
   }
 ]
