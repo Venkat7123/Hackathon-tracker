@@ -7,6 +7,7 @@ import { getBadges, todayIST } from "@/lib/deadline";
 import { applyFilters, EMPTY_FILTERS, type Filters } from "@/lib/filters";
 import { getTier, isArchived, sortHackathons, type Tier } from "@/lib/sort";
 import { useTracking } from "@/lib/tracking";
+import { AccountMenu } from "./AccountMenu";
 import { FilterPanel } from "./FilterPanel";
 import { formatDate } from "./format";
 import { EventCard } from "./EventCard";
@@ -34,7 +35,7 @@ function countActive(f: Filters) {
 export function Tracker({ hackathons, changelog, dataDate, page }: Props) {
   // Server render uses the data date; the browser switches to the real IST date after hydration.
   const today = useSyncExternalStore(noopSubscribe, () => todayIST(), () => dataDate);
-  const { statuses, setStatus, ready } = useTracking();
+  const { statuses, entries, me, error, setStatus, ready } = useTracking();
   const [filters, setFilters] = useState<Filters>(EMPTY_FILTERS);
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [onlyInterested, setOnlyInterested] = useState(false);
@@ -66,6 +67,7 @@ export function Tracker({ hackathons, changelog, dataDate, page }: Props) {
         today={today}
         badges={getBadges(h, changelog, today)}
         status={ready ? statuses[h.id] : undefined}
+        entry={ready ? entries[h.id] : undefined}
         onStatus={(s) => setStatus(h.id, s)}
         archived={isPast}
       />
@@ -99,10 +101,13 @@ export function Tracker({ hackathons, changelog, dataDate, page }: Props) {
             </Link>
             <p className="text-[14px] text-slate">Across India. Tamil Nadu first, then online, then other states.</p>
           </div>
-          <nav aria-label="Lists" className="flex flex-wrap gap-1">
-            {navItem("/", "Open", active.length, !onArchive)}
-            {navItem("/archived", "Archive", notGoing.length + past.length, onArchive)}
-          </nav>
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+            <nav aria-label="Lists" className="flex flex-wrap gap-1">
+              {navItem("/", "Open", active.length, !onArchive)}
+              {navItem("/archived", "Archive", notGoing.length + past.length, onArchive)}
+            </nav>
+            <AccountMenu me={me} />
+          </div>
         </div>
 
         <div className="mt-3.5 flex gap-2">
@@ -176,6 +181,11 @@ export function Tracker({ hackathons, changelog, dataDate, page }: Props) {
           </div>
         )}
         <p className="tabular mt-2 text-[12px] text-slate">Event details last checked {formatDate(dataDate, today)}.</p>
+        {error && (
+          <p role="status" className="mt-2 rounded-lg bg-signal-tint px-3 py-2 text-[14px] font-medium text-signal">
+            {error}
+          </p>
+        )}
       </header>
 
       <div className="mt-7">
@@ -183,7 +193,7 @@ export function Tracker({ hackathons, changelog, dataDate, page }: Props) {
           {showInterested && interestedCount === 0 ? (
             <Empty
               title="No interested events yet"
-              body="Choose Interested in Track on any event and it will show up here."
+              body="Choose Interested in Track on any event and it will show up here for everyone on this account."
               action={{ label: "Show all events", onClick: () => setOnlyInterested(false) }}
             />
           ) : shownCount === 0 ? (

@@ -46,3 +46,6 @@ next-env.d.ts
 
 # staging output from researchers (merged by `npm run merge`)
 /data/staging/*.json
+
+.vercel
+.env*

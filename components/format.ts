@@ -107,3 +107,17 @@ export function sourceOf(h: Pick<Hackathon, "source" | "sourceUrl" | "registrati
   }
   return { label: hostOf(h.sourceUrl) ?? h.source, href: h.sourceUrl, alsoChecked: null };
 }
+
+/** "just now", "5m ago", "3h ago", "2d ago", or a date like "4 Dec" after a week. */
+export function timeAgo(iso: string, now: number = Date.now()): string {
+  const t = Date.parse(iso);
+  if (Number.isNaN(t)) return "";
+  const mins = Math.floor((now - t) / 60_000);
+  if (mins < 1) return "just now";
+  if (mins < 60) return `${mins}m ago`;
+  const hours = Math.floor(mins / 60);
+  if (hours < 24) return `${hours}h ago`;
+  const days = Math.floor(hours / 24);
+  if (days < 7) return `${days}d ago`;
+  return new Date(t).toLocaleDateString("en-IN", { day: "numeric", month: "short", timeZone: "Asia/Kolkata" });
+}

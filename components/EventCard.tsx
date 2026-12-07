@@ -3,9 +3,9 @@
 import type { Hackathon } from "@/lib/schema";
 import type { Badge } from "@/lib/deadline";
 import { daysUntil } from "@/lib/deadline";
-import type { TrackStatus } from "@/lib/tracking";
-import { formatDate, formatFee, formatRange, placeOf, sourceOf } from "./format";
-import { StatusPicker } from "./StatusPicker";
+import type { TeamEntry, TrackStatus } from "@/lib/tracking";
+import { formatDate, formatFee, formatRange, placeOf, sourceOf, timeAgo } from "./format";
+import { StatusPicker, STATUS_LABEL } from "./StatusPicker";
 import { Stamp } from "./Stamp";
 
 type Props = {
@@ -13,6 +13,8 @@ type Props = {
   badges: Badge[];
   today: string;
   status: TrackStatus | undefined;
+  /** when the status was set */
+  entry?: TeamEntry;
   onStatus: (s: TrackStatus | null) => void;
   archived?: boolean;
 };
@@ -51,7 +53,7 @@ const PIN = "M10 17.5s5.5-4.6 5.5-9a5.5 5.5 0 1 0-11 0c0 4.4 5.5 9 5.5 9Zm0-7a2 
 const TICKET = "M3.5 6.5A1.5 1.5 0 0 1 5 5h10a1.5 1.5 0 0 1 1.5 1.5v1.75a1.75 1.75 0 0 0 0 3.5v1.75A1.5 1.5 0 0 1 15 15H5a1.5 1.5 0 0 1-1.5-1.5v-1.75a1.75 1.75 0 0 0 0-3.5V6.5ZM12 5.5v9";
 const CAL ="M4 6.5A1.5 1.5 0 0 1 5.5 5h9A1.5 1.5 0 0 1 16 6.5v8a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 4 14.5v-8ZM4 9h12M7.5 3.5v3M12.5 3.5v3";
 
-export function EventCard({ h, badges, today, status, onStatus, archived = false }: Props) {
+export function EventCard({ h, badges, today, status, entry, onStatus, archived = false }: Props) {
   const where = placeOf(h);
   const when = formatRange(h.startDate, h.endDate, today);
   const dl = deadlineInfo(h, today, archived);
@@ -140,6 +142,12 @@ export function EventCard({ h, badges, today, status, onStatus, archived = false
         )}
         <StatusPicker id={h.id} name={h.name} value={status} onChange={onStatus} />
       </div>
+
+      {status && entry && timeAgo(entry.at) && (
+        <p className="tabular mt-2 text-[12px] text-slate">
+          Marked {STATUS_LABEL[status]} {timeAgo(entry.at)}
+        </p>
+      )}
 
       {status && <Stamp status={status} />}
     </article>

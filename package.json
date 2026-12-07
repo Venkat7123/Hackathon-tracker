@@ -10,9 +10,11 @@
     "test": "vitest run",
     "validate": "tsx scripts/validate.ts",
     "typecheck": "next typegen && tsc --noEmit",
-    "merge": "tsx scripts/merge-staging.ts"
+    "merge": "tsx scripts/merge-staging.ts",
+    "users": "tsx --env-file=.env.local scripts/users.ts"
   },
   "dependencies": {
+    "@upstash/redis": "^1.41.1",
     "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0",
