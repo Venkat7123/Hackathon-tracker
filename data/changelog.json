@@ -310,5 +310,41 @@
       "vit-chennai-doomforge-2026"
     ],
     "notes": "3 staging file(s) merged"
+  },
+  {
+    "date": "2026-12-07",
+    "added": [
+      "droidecks-vytron-26-hackathon-2026",
+      "code-a-nova-project-zero-2027",
+      "buildverse-versehack-1-2026",
+      "beunwrapd-beyond-limits-2027",
+      "rabinja-squad-rabinjathon-prime-1-2026",
+      "bidaya-arcticathon-2027",
+      "cite-slayy-slay-hacks-2026",
+      "iimk-kochi-founders-club-garage-2027",
+      "mhssce-acm-webathon-3-2027",
+      "aitd-kanpur-promptwars-x-aith-2026",
+      "iitm-shaastra-verilog-verse-2027",
+      "iitm-shaastra-ctf-2027",
+      "iitm-solinas-protoquest-2027",
+      "veltech-visai-2027"
+    ],
+    "updated": [
+      "hackyard-adaption-dataset-challenge-2026",
+      "wecodecoders-codeofduty-hackathon-2026",
+      "zyrelyx-global-ai-hackathon-2026",
+      "cu-isea-codefort-2027",
+      "igdtuw-protege-dunesday-2027",
+      "ju-it-data-nilaam-2026",
+      "gndec-bidar-spectrum-1-2026",
+      "mlrit-zenith-2k26-2026",
+      "vit-chennai-defy-2027"
+    ],
+    "closed": [
+      "edulinkup-elucode-9-2026",
+      "gdgoc-rjit-promptwars-hackdare-2026",
+      "glbitm-android-ignition-2026"
+    ],
+    "notes": "3 staging file(s) merged"
   }
 ]
