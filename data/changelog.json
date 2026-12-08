@@ -346,5 +346,56 @@
       "glbitm-android-ignition-2026"
     ],
     "notes": "3 staging file(s) merged"
+  },
+  {
+    "date": "2026-12-08",
+    "added": [
+      "buildx-meetandhack-hackathon-2026",
+      "proton-solutions-ai-agent-development-enhancement-hackathon-2026",
+      "code-hive-codehive-open-tournament-2026",
+      "gronex-engineering-cup-2-2026",
+      "psit-kanpur-nurn-2026",
+      "together-we-solve-aethos-day-zero-2027",
+      "lpu-promptwars-macbease-2026",
+      "nie-ieee-ipl-25-2026",
+      "patronux-thunder-code-season-01-2026",
+      "ml-empowerment-foundation-build-challenge-4-2026",
+      "rvitm-bug-squash-2026",
+      "iimb-csitm-prompted-2026",
+      "aicni-goa-ai-hackathon-2027",
+      "gim-cognition-bitathon-2027",
+      "jai-hind-dcc-cyberstrike-2026",
+      "iiit-bhubaneswar-craft-n-code-maharashtra-2027",
+      "mitwpu-avinya-vishwanova-2-2027",
+      "wce-acm-hackathon-2027",
+      "swastik-community-india-got-spot-1-2027",
+      "jims-rohini-prastuti-ideathon-2027",
+      "iiit-bhubaneswar-code-kombat-2027",
+      "pict-techfiesta-27-2027",
+      "svpcet-csi-technex-hackathon-2026",
+      "svpcet-acm-apex-ctf-2026",
+      "nitt-pragyan-ingenium-2027"
+    ],
+    "updated": [
+      "anna-university-gemini-ai-hackathon-2026",
+      "droidecks-vytron-26-hackathon-2026",
+      "iiit-allahabad-opencode-2026",
+      "invoqe-parallax-hackathon-2026",
+      "karma-enterprises-rack-it-up-2026",
+      "lnct-hackxcraft-2026",
+      "vit-pune-webverse-2026",
+      "panimalar-dataxscape-2-2027"
+    ],
+    "closed": [
+      "bharat-academix-global-innovatex-2027",
+      "blackpanda-labs-ctf-2026",
+      "buildx-tryhackingme-hackathon-2026",
+      "cu-isea-codefort-2027",
+      "devpost-learn-ar-with-specs-2026",
+      "google-deck-the-pixels-2026",
+      "igdtuw-tech4hack-hackrush-2026",
+      "wecodecoders-codeencoders-india-2026"
+    ],
+    "notes": "3 staging file(s) merged"
   }
 ]
