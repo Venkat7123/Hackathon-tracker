@@ -397,5 +397,62 @@
       "wecodecoders-codeencoders-india-2026"
     ],
     "notes": "3 staging file(s) merged"
+  },
+  {
+    "date": "2026-12-09",
+    "added": [
+      "ey-techathon-7-2027",
+      "hackwithpune-chaiandcode-hackathon-2027",
+      "revat-crypto-fund-tauras-2026",
+      "decodep-hackday-2-2026",
+      "skillinf-app-design-challenge-2026",
+      "axis-itm-hackathon-codechallenges-2026",
+      "ait-pune-css-battle-2027",
+      "ait-pune-crackhunt-2027",
+      "mulearn-mbccet-hackrise-26-2027",
+      "ai-skills-lab-kiet-hackthefashion-global-26-2026",
+      "hackerrank-orchestrate-december-2026",
+      "aicd-global-hackathon-2027",
+      "hack4hack-chainshift-2026",
+      "starfield-labs-dark-factory-hackathon-2026",
+      "starfield-labs-ultimate-ai-game-hackathon-2027",
+      "kitbreeze-all-india-ai-tech-hackathon-2027",
+      "ycess-yai-singapore-youth-ai-hackathon-2027",
+      "nitc-rcai-ai-hackathon-2027",
+      "evalentx-iit-tirupati-converge-2027",
+      "bmsce-ieee-hacker-town-2026",
+      "workelate-build-hired-sprint-2-2026",
+      "iim-indore-tems-hackwise-iris-2027",
+      "trcac-devclub-hackcrypt-2-2027",
+      "ait-pune-bypass-ctf-2027",
+      "muj-cosmos-orbitx-2027",
+      "bit-patna-technika-hackathon-2027",
+      "aaga-upskill-code-ai-7-2026",
+      "esec-nhi2e-2026"
+    ],
+    "updated": [
+      "droidecks-vytron-26-hackathon-2026",
+      "webwiz-nit-rourkela-hackodisha-6-2026",
+      "kccemsr-singularity-2-2027",
+      "nit-rourkela-algoutsav-2027",
+      "riet-jaipur-enigma-2-2026",
+      "svpcet-acm-apex-ctf-2026",
+      "hack-nexus-2027",
+      "amal-college-haxfinity-2027",
+      "rvitm-bug-squash-2026",
+      "rvitm-code-battle-2026",
+      "vit-pune-webverse-2026",
+      "iitm-shaastra-embedded-programming-challenge-2027",
+      "ksrct-kite-winter-innovation-expedition-2026",
+      "ieee-sscs-vitc-hacknorth-polar-edition-2026"
+    ],
+    "closed": [
+      "gdgoc-nmiet-promptwars-abc-vibe-coding-2026",
+      "jsmyn-labs-promptwaves-2026",
+      "nie-ieee-ipl-25-2026",
+      "pvpit-prompt-war-syntax-squad-2026",
+      "reddit-game-of-the-day-hackathon-2026"
+    ],
+    "notes": "3 staging file(s) merged"
   }
 ]
