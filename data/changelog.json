@@ -454,5 +454,48 @@
       "reddit-game-of-the-day-hackathon-2026"
     ],
     "notes": "3 staging file(s) merged"
+  },
+  {
+    "date": "2026-12-10",
+    "added": [
+      "klymb-ai-hackathon-2026",
+      "justcode-justcodeit-hackathon-2026",
+      "ofed-30-day-ai-agent-challenge-2026",
+      "iitm-road-safety-hackathon-2027",
+      "galuxium-nexus-v3-2027",
+      "vitb-hackathon-2026",
+      "avantika-university-ragnathon-2027",
+      "iitj-prometeo-code-wars-2027",
+      "sece-thiran-codeathon-2027",
+      "sece-iceberg-hackfest-2026",
+      "sece-thiran-chip-forge-2027",
+      "sece-thiran-ai-agentathon-2027",
+      "sece-thiran-cloudathon-2027",
+      "sece-thiran-ciphera-ctf-2027",
+      "sece-thiran-embedathon-2027",
+      "sece-thiran-simulathon-2027",
+      "easwari-microhack-27-2027",
+      "srmist-aero-inter-domain-hackathon-2027"
+    ],
+    "updated": [
+      "droidecks-vytron-26-hackathon-2026",
+      "aec-iconnect-2027",
+      "rait-acm-codesummit-3-2027",
+      "odoo-gitam-visakhapatnam-hackathon-2027",
+      "hackhere-ooty-hacks-2026"
+    ],
+    "closed": [
+      "iitm-shaastra-cpp-2027",
+      "iitm-shaastra-embedded-programming-challenge-2027",
+      "ips-academy-nexathon-2026",
+      "karma-enterprises-rack-it-up-2026",
+      "ksrct-kite-winter-innovation-expedition-2026",
+      "lpu-promptwars-macbease-2026",
+      "mnit-jaipur-genisys-2027",
+      "patronux-thunder-code-season-01-2026",
+      "proton-solutions-agentic-ai-hackathon-2026",
+      "svpcet-acm-apex-ctf-2026"
+    ],
+    "notes": "3 staging file(s) merged"
   }
 ]

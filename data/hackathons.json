@@ -157,7 +157,7 @@
     },
     "teamSize": "1–3",
     "eligibility": null,
-    "registrationDeadline": "2026-12-09",
+    "registrationDeadline": "2026-12-24",
     "startDate": "2027-01-08",
     "endDate": "2027-01-08",
     "prizes": "₹18,000 (₹10,000 / ₹5,000 / ₹3,000)",
@@ -170,8 +170,8 @@
     "sourceUrl": "https://unstop.com/competitions/iconnect-2027-student-innovation-business-solutions-challenge-asansol-engineering-college-aec-west-bengal-1816509",
     "source": "unstop",
     "firstSeen": "2026-12-05",
-    "lastUpdated": "2026-12-05",
-    "lastVerified": "2026-12-05",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
     "status": "open"
   },
   {
@@ -847,6 +847,36 @@
     "firstSeen": "2026-12-01",
     "lastUpdated": "2026-12-01",
     "lastVerified": "2026-12-01",
+    "status": "open"
+  },
+  {
+    "id": "avantika-university-ragnathon-2027",
+    "name": "RAGNATHON – Hackathon",
+    "organizer": "VBT, Avantika University (MIT India), Ujjain",
+    "type": "hackathon",
+    "mode": "hybrid",
+    "state": "Madhya Pradesh",
+    "city": "Ujjain",
+    "venue": "Avantika University, Vishwanathpuram, Lekoda, Ujjain",
+    "fee": {
+      "amount": 1000,
+      "currency": "INR",
+      "perTeam": true,
+      "notes": "₹1,000 per team. 8-hour offline development round at Avantika University on 8 Jan 2027 (online participation process to be communicated by organisers); results and prizes on 9 Jan 2027"
+    },
+    "teamSize": "2–4",
+    "eligibility": "Open to UG/PG students across disciplines",
+    "registrationDeadline": "2027-01-02",
+    "startDate": "2027-01-08",
+    "endDate": "2027-01-09",
+    "prizes": "₹1,35,000 pool (cash prizes and AI cloud credits)",
+    "themes": [],
+    "registrationUrl": "https://unstop.com/hackathons/ragnathon-hackathon-vision-beyond-tommorow-avantika-university-1833928",
+    "sourceUrl": "https://unstop.com/hackathons/ragnathon-hackathon-vision-beyond-tommorow-avantika-university-1833928",
+    "source": "unstop",
+    "firstSeen": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
     "status": "open"
   },
   {
@@ -2154,7 +2184,7 @@
     },
     "teamSize": "2–4",
     "eligibility": "College students across India (UG/PG engineering and management); fully online, final jury round via online presentation",
-    "registrationDeadline": "2026-12-09",
+    "registrationDeadline": "2026-12-10",
     "startDate": null,
     "endDate": null,
     "prizes": "₹1,00,000 pool: ₹50,000 / ₹30,000 / ₹15,000 + 5 special prizes of ₹1,000; internship offers",
@@ -2170,8 +2200,8 @@
     "sourceUrl": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
     "source": "unstop",
     "firstSeen": "2026-12-07",
-    "lastUpdated": "2026-12-09",
-    "lastVerified": "2026-12-09",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
     "status": "open"
   },
   {
@@ -2207,6 +2237,42 @@
     "lastUpdated": "2026-12-03",
     "lastVerified": "2026-12-03",
     "status": "closed"
+  },
+  {
+    "id": "easwari-microhack-27-2027",
+    "name": "MICROHACK'27",
+    "organizer": "MICROCHIP – Centre for Edge and Embedded Intelligence, SRM Easwari Engineering College",
+    "type": "hackathon",
+    "mode": "offline",
+    "state": "Tamil Nadu",
+    "city": "Chennai",
+    "venue": "Geetham Auditorium, Easwari Engineering College, Chennai",
+    "fee": {
+      "amount": 0,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Free. 36-hour national-level hackathon; winners announced 27 Feb 2027. Found on Internshala; official registration link not shown publicly."
+    },
+    "teamSize": "2–4",
+    "eligibility": "College and university students across India",
+    "registrationDeadline": "2027-01-23",
+    "startDate": "2027-02-25",
+    "endDate": null,
+    "prizes": "Microchip development kits and prizes for winners",
+    "themes": [
+      "Industry 5.0",
+      "Automotive Systems",
+      "Intelligent Healthcare",
+      "Embedded Systems",
+      "Edge AI"
+    ],
+    "registrationUrl": "https://internshala.com/competitions/microhack-27-national-hackathon/",
+    "sourceUrl": "https://internshala.com/competitions/microhack-27-national-hackathon/",
+    "source": "other",
+    "firstSeen": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
+    "status": "open"
   },
   {
     "id": "echo-engineers-ai-vibeathon-1-2026",
@@ -2603,6 +2669,41 @@
     "firstSeen": "2026-12-05",
     "lastUpdated": "2026-12-05",
     "lastVerified": "2026-12-05",
+    "status": "open"
+  },
+  {
+    "id": "galuxium-nexus-v3-2027",
+    "name": "Galuxium Nexus V3: The Global AI, Autonomous Systems & Venture SaaS Championship",
+    "organizer": "Galuxium",
+    "type": "hackathon",
+    "mode": "online",
+    "state": null,
+    "city": null,
+    "venue": null,
+    "fee": {
+      "amount": null,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "No fee mentioned; Unstop listing not marked paid"
+    },
+    "teamSize": "1–3",
+    "eligibility": "Open to all (Unstop). Round 1 venture blueprint/architecture; Round 2 production MVP build for shortlisted teams; round dates not stated",
+    "registrationDeadline": "2027-07-30",
+    "startDate": null,
+    "endDate": null,
+    "prizes": "₹7,50,000 / ₹4,50,000 / ₹3,00,000 (1st–3rd)",
+    "themes": [
+      "Autonomous AI & Multi-Agent Systems",
+      "Creator & Media Infrastructure",
+      "Enterprise SaaS & FinTech Automation",
+      "Developer Velocity & Cloud Infrastructure"
+    ],
+    "registrationUrl": "https://unstop.com/hackathons/galuxium-nexus-v3-the-global-ai-autonomous-systems-venture-saas-championship-galuxium-1800395",
+    "sourceUrl": "https://unstop.com/hackathons/galuxium-nexus-v3-the-global-ai-autonomous-systems-venture-saas-championship-galuxium-1800395",
+    "source": "unstop",
+    "firstSeen": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
     "status": "open"
   },
   {
@@ -3404,7 +3505,7 @@
     "mode": "offline",
     "state": "Tamil Nadu",
     "city": "Ooty",
-    "venue": "Muhammadiya Shaadi Hall, Ooty",
+    "venue": "Vokkaliga Gowda Hall, Ooty",
     "fee": {
       "amount": 1000,
       "currency": "INR",
@@ -3413,7 +3514,7 @@
     },
     "teamSize": "1–4",
     "eligibility": "UG and PG students; cross-college teams allowed",
-    "registrationDeadline": "2026-12-17",
+    "registrationDeadline": "2026-12-16",
     "startDate": "2026-12-18",
     "endDate": "2026-12-19",
     "prizes": "₹50,000 listed; internships and PPOs for top 3",
@@ -3427,8 +3528,8 @@
     "sourceUrl": "https://unstop.com/hackathons/ooty-hacks-hackhere-1768100",
     "source": "unstop",
     "firstSeen": "2026-12-01",
-    "lastUpdated": "2026-12-01",
-    "lastVerified": "2026-12-01",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
     "status": "open"
   },
   {
@@ -4673,6 +4774,38 @@
     "status": "open"
   },
   {
+    "id": "iitj-prometeo-code-wars-2027",
+    "name": "Code Wars (Prometeo 2027)",
+    "organizer": "Prometeo, IIT Jodhpur",
+    "type": "coding-contest",
+    "mode": "offline",
+    "state": "Rajasthan",
+    "city": "Jodhpur",
+    "venue": "IIT Jodhpur",
+    "fee": {
+      "amount": null,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Online round on Codeforces; top 20 teams advance to the on-site offline round at IIT Jodhpur (dates not announced)"
+    },
+    "teamSize": "1–3",
+    "eligibility": "All team members must be from the same college/institute; Codeforces account required",
+    "registrationDeadline": "2027-01-15",
+    "startDate": null,
+    "endDate": null,
+    "prizes": null,
+    "themes": [
+      "Competitive Programming"
+    ],
+    "registrationUrl": "https://unstop.com/hackathons/code-wars-prometeo-70-indian-institute-of-technology-iit-jodhpur-1852167",
+    "sourceUrl": "https://unstop.com/hackathons/code-wars-prometeo-70-indian-institute-of-technology-iit-jodhpur-1852167",
+    "source": "unstop",
+    "firstSeen": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
+    "status": "open"
+  },
+  {
     "id": "iitk-techkriti-code-n-compete-2027",
     "name": "Code N Compete (Techkriti '27)",
     "organizer": "Techkriti, IIT Kanpur",
@@ -4738,6 +4871,40 @@
     "status": "closed"
   },
   {
+    "id": "iitm-road-safety-hackathon-2027",
+    "name": "Road Safety Innovation Challenge and Hackathon 2027",
+    "organizer": "IIT Madras (Unstop listing; PanIIT Odisha Summit 2027)",
+    "type": "hackathon",
+    "mode": "online",
+    "state": null,
+    "city": null,
+    "venue": null,
+    "fee": {
+      "amount": null,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "No fee mentioned; Unstop listing not marked paid"
+    },
+    "teamSize": "2–4",
+    "eligibility": "Open to students, startups, companies, professionals and researchers. Online submission 9–20 Dec 2026; shortlisting 28 Dec; final pitch 9 Jan 2027 (format/venue not stated); winners felicitated at PanIIT Odisha Summit 2027, Bhubaneswar",
+    "registrationDeadline": "2026-12-20",
+    "startDate": "2026-12-09",
+    "endDate": "2027-01-09",
+    "prizes": "₹6,00,000 pool: ₹2,00,000 per theme (₹1,00,000 / ₹60,000 / ₹40,000)",
+    "themes": [
+      "Safer Speeds on Rural Roads and Highways",
+      "Protecting Two-Wheeler Riders and Pedestrians",
+      "Emergency Care That Survives Crashes"
+    ],
+    "registrationUrl": "https://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2027-iit-madras-1849206",
+    "sourceUrl": "https://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2027-iit-madras-1849206",
+    "source": "unstop",
+    "firstSeen": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
+    "status": "open"
+  },
+  {
     "id": "iitm-shaastra-code-conquest-2027",
     "name": "Code Conquest (Shaastra 2027)",
     "organizer": "IIT Madras (Shaastra 2027)",
@@ -4800,9 +4967,9 @@
     "sourceUrl": "https://unstop.com/hackathons/cpp-competitive-programming-potpourri-shaastra-2027-iit-madras-1782995",
     "source": "unstop",
     "firstSeen": "2026-12-01",
-    "lastUpdated": "2026-12-03",
+    "lastUpdated": "2026-12-10",
     "lastVerified": "2026-12-03",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "iitm-shaastra-ctf-2027",
@@ -4873,9 +5040,9 @@
     "sourceUrl": "https://unstop.com/competitions/embedded-programming-challenge-iit-madras-1784557",
     "source": "unstop",
     "firstSeen": "2026-12-04",
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "lastVerified": "2026-12-09",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "iitm-shaastra-neurohack-2027",
@@ -5224,9 +5391,9 @@
     "sourceUrl": "https://unstop.com/hackathons/nexathon-school-of-computers-ips-academy-indore-1795775",
     "source": "unstop",
     "firstSeen": "2026-12-06",
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-10",
     "lastVerified": "2026-12-06",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "jai-hind-dcc-cyberstrike-2026",
@@ -5480,6 +5647,36 @@
     "status": "open"
   },
   {
+    "id": "justcode-justcodeit-hackathon-2026",
+    "name": "JustCodeIt Hackathon",
+    "organizer": "JustCode",
+    "type": "hackathon",
+    "mode": "online",
+    "state": null,
+    "city": null,
+    "venue": null,
+    "fee": {
+      "amount": 0,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Free, completely online (stated in Unstop description)"
+    },
+    "teamSize": "1–4",
+    "eligibility": "UG/PG students (engineering, arts, commerce, sciences). Round 1 idea PDF 26–28 Dec; Round 2 build 29–31 Dec 2026",
+    "registrationDeadline": "2026-12-24",
+    "startDate": "2026-12-26",
+    "endDate": "2026-12-31",
+    "prizes": "₹1,00,000 prize and paid internship opportunities for top three teams",
+    "themes": [],
+    "registrationUrl": "https://unstop.com/hackathons/justcodeit-hackathon-justcode-1850966",
+    "sourceUrl": "https://unstop.com/hackathons/justcodeit-hackathon-justcode-1850966",
+    "source": "unstop",
+    "firstSeen": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
+    "status": "open"
+  },
+  {
     "id": "kahe-hacksprint-3-2027",
     "name": "HackSprint 3.0",
     "organizer": "Dept. of CSE and Metaverse Students Association, Karpagam Academy of Higher Education (KAHE)",
@@ -5582,9 +5779,9 @@
     "sourceUrl": "https://unstop.com/hackathons/rack-it-up-2026-48-hour-online-hackathon-by-rackem-karma-enterprises-1777639",
     "source": "unstop",
     "firstSeen": "2026-12-04",
-    "lastUpdated": "2026-12-08",
+    "lastUpdated": "2026-12-10",
     "lastVerified": "2026-12-08",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "karunya-aurelion-2-2027",
@@ -5868,6 +6065,39 @@
     "status": "open"
   },
   {
+    "id": "klymb-ai-hackathon-2026",
+    "name": "Klymb AI Hackathon 2026: One Hackathon, Two Ways to Build",
+    "organizer": "Klymb AI",
+    "type": "hackathon",
+    "mode": "online",
+    "state": null,
+    "city": null,
+    "venue": null,
+    "fee": {
+      "amount": 0,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Free (stated in Unstop description)"
+    },
+    "teamSize": "1–3",
+    "eligibility": "College students of any year and branch, and working professionals; inter-college teams allowed; fully online 48-hour build (kickoff 18 Dec 8 PM IST, submissions close 20 Dec 8 PM IST)",
+    "registrationDeadline": "2026-12-18",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-20",
+    "prizes": "Prizes worth up to ₹1,00,000; Xpectrum AI credits",
+    "themes": [
+      "Vibe Coding",
+      "AI Workflows (Xpectrum)"
+    ],
+    "registrationUrl": "https://unstop.com/hackathons/klymb-ai-hackathon-2026-one-hackathon-two-ways-to-build-klymb-ai-1851398",
+    "sourceUrl": "https://unstop.com/hackathons/klymb-ai-hackathon-2026-one-hackathon-two-ways-to-build-klymb-ai-1851398",
+    "source": "unstop",
+    "firstSeen": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
+    "status": "open"
+  },
+  {
     "id": "kpriet-hacknexus-2027",
     "name": "HackNexus'27",
     "organizer": "Dept. of AI & Data Science and ACM Student Chapter, KPR Institute of Engineering and Technology (KPRIET)",
@@ -5934,9 +6164,9 @@
     "sourceUrl": "https://unstop.com/hackathons/kite-winter-innovation-expedition-national-level-innovation-challenge-ks-rangasamy-college-of-technology-ksrc-1820425",
     "source": "unstop",
     "firstSeen": "2026-12-01",
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "lastVerified": "2026-12-09",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "learnix-labs-buildfest-2026",
@@ -6064,9 +6294,9 @@
     "sourceUrl": "https://unstop.com/hackathons/promptwar-hack2skill-lovely-professional-university-lpu-punjab-1848639",
     "source": "unstop",
     "firstSeen": "2026-12-08",
-    "lastUpdated": "2026-12-08",
+    "lastUpdated": "2026-12-10",
     "lastVerified": "2026-12-08",
-    "status": "open"
+    "status": "ended"
   },
   {
     "id": "mastermind-research-hacknexus-2026",
@@ -6491,9 +6721,9 @@
     "sourceUrl": "https://unstop.com/hackathons/genisys-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1833609",
     "source": "unstop",
     "firstSeen": "2026-12-03",
-    "lastUpdated": "2026-12-03",
+    "lastUpdated": "2026-12-10",
     "lastVerified": "2026-12-03",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "mnm-adaptics-open-innovation-hackathon-2026",
@@ -6900,7 +7130,7 @@
       "amount": 0,
       "currency": "INR",
       "perTeam": null,
-      "notes": "Free. 8-hour virtual round, then 24-hour final at the GITAM campus. Registration (ticket) sales end 17 Jan 2027, 11:45 PM IST per the official page; its timeline section still shows 2026 dates (template error). An Internshala listing gives different dates (deadline 20 Dec 2026, final 30–31 Jan 2027); the official Odoo page is used here."
+      "notes": "Free. 8-hour virtual round on 23 Jan 2027 (results 29 Jan), then 24-hour final at the GITAM campus. Registration (ticket) sales end 17 Jan 2027, 11:45 PM IST per the official page. An Internshala listing gives older dates (deadline 20 Dec 2026, final 30–31 Jan 2027); the official Odoo page is used here."
     },
     "teamSize": "1–4",
     "eligibility": "Tech students, freshers and coding enthusiasts aged 18+; teams can be cross-institutional",
@@ -6913,8 +7143,8 @@
     "sourceUrl": "https://hackathon.odoo.com/event/odoo-x-gitam-visakhapatnam-hackathon-27-43/register",
     "source": "corporate",
     "firstSeen": "2026-12-04",
-    "lastUpdated": "2026-12-05",
-    "lastVerified": "2026-12-05",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
     "status": "open"
   },
   {
@@ -6975,6 +7205,39 @@
     "firstSeen": "2026-12-04",
     "lastUpdated": "2026-12-04",
     "lastVerified": "2026-12-04",
+    "status": "open"
+  },
+  {
+    "id": "ofed-30-day-ai-agent-challenge-2026",
+    "name": "30-Day AI Agent Challenge – Build a Working AI Agent, Get It Verified",
+    "organizer": "OfEd Professionals (OfPeople Foundation)",
+    "type": "hackathon",
+    "mode": "online",
+    "state": null,
+    "city": null,
+    "venue": null,
+    "fee": {
+      "amount": 0,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Free to join (stated in Unstop description)"
+    },
+    "teamSize": "1",
+    "eligibility": "Graduates, freshers, job seekers and working professionals with 0–5 years of experience, any field. Rolling: 30 days from your registration date to submit",
+    "registrationDeadline": "2027-01-06",
+    "startDate": null,
+    "endDate": null,
+    "prizes": null,
+    "themes": [
+      "No-code (n8n)",
+      "Python"
+    ],
+    "registrationUrl": "https://unstop.com/hackathons/30-day-ai-agent-challenge-build-a-working-ai-agent-get-it-verified-ofed-professionals-ofpeople-foundation-1850452",
+    "sourceUrl": "https://unstop.com/hackathons/30-day-ai-agent-challenge-build-a-working-ai-agent-get-it-verified-ofed-professionals-ofpeople-foundation-1850452",
+    "source": "unstop",
+    "firstSeen": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
     "status": "open"
   },
   {
@@ -7178,9 +7441,9 @@
     "sourceUrl": "https://thunder-code-season.devfolio.co/",
     "source": "devfolio",
     "firstSeen": "2026-12-08",
-    "lastUpdated": "2026-12-08",
+    "lastUpdated": "2026-12-10",
     "lastVerified": "2026-12-08",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "pict-techfiesta-27-2027",
@@ -7242,9 +7505,9 @@
     "sourceUrl": "https://unstop.com/hackathons/agentic-ai-hackathon-2026-proton-solutions-1828890",
     "source": "unstop",
     "firstSeen": "2026-12-05",
-    "lastUpdated": "2026-12-05",
+    "lastUpdated": "2026-12-10",
     "lastVerified": "2026-12-05",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "proton-solutions-ai-agent-development-enhancement-hackathon-2026",
@@ -7600,11 +7863,11 @@
       "amount": 0,
       "currency": "INR",
       "perTeam": false,
-      "notes": "Free registration on Unstop"
+      "notes": "Free registration on Unstop. Round 1 (90-min qualifier) online on 28 Dec 2026; finale offline on 2 Jan 2027"
     },
     "teamSize": "1 (individual)",
     "eligibility": "College students across India",
-    "registrationDeadline": "2026-12-16",
+    "registrationDeadline": "2026-12-26",
     "startDate": "2027-01-02",
     "endDate": "2027-01-02",
     "prizes": "₹50,000+ pool (Winner ₹25,000)",
@@ -7616,8 +7879,8 @@
     "sourceUrl": "https://unstop.com/hackathons/codesummit-30-national-level-coding-competition-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1844897",
     "source": "unstop",
     "firstSeen": "2026-12-06",
-    "lastUpdated": "2026-12-06",
-    "lastVerified": "2026-12-06",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
     "status": "open"
   },
   {
@@ -7977,6 +8240,277 @@
     "status": "open"
   },
   {
+    "id": "sece-iceberg-hackfest-2026",
+    "name": "ICEBERG HACKFEST'26",
+    "organizer": "Dept. of Mechanical Engineering, Sri Eshwar College of Engineering (SECE), with Caresoft Global",
+    "type": "hackathon",
+    "mode": "offline",
+    "state": "Tamil Nadu",
+    "city": "Coimbatore",
+    "venue": "Sri Eshwar College of Engineering, Coimbatore",
+    "fee": {
+      "amount": 0,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Listed as free on Unstop. Registration closes 10 Dec 2026, 8:00 PM IST; problem statements released 11 Dec; final submission and jury evaluation 15 Dec; product demonstration and awards 16 Dec."
+    },
+    "teamSize": "3–4",
+    "eligibility": "UG engineering students (all departments)",
+    "registrationDeadline": "2026-12-10",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-16",
+    "prizes": null,
+    "themes": [
+      "Automotive Product Benchmarking",
+      "Reverse Engineering and CAD Reconstruction",
+      "Product Redesign and Design Optimisation",
+      "Lightweight Engineering and Cost Reduction",
+      "Electric Vehicle Systems",
+      "AI-Driven Engineering",
+      "Smart Mobility and Autonomous Systems",
+      "Sustainable Product Design and Manufacturing"
+    ],
+    "registrationUrl": "https://unstop.com/competitions/iceberg-hackfest26-iceberg-hackfest-sri-eshwar-college-of-engineering-sece-1851212",
+    "sourceUrl": "https://unstop.com/competitions/iceberg-hackfest26-iceberg-hackfest-sri-eshwar-college-of-engineering-sece-1851212",
+    "source": "unstop",
+    "firstSeen": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
+    "status": "open"
+  },
+  {
+    "id": "sece-thiran-ai-agentathon-2027",
+    "name": "AI Agentathon 2027 (Thiran 2027)",
+    "organizer": "Dept. of AI & Data Science, Sri Eshwar College of Engineering (SECE)",
+    "type": "hackathon",
+    "mode": "offline",
+    "state": "Tamil Nadu",
+    "city": "Coimbatore",
+    "venue": "Sri Eshwar College of Engineering, Coimbatore",
+    "fee": {
+      "amount": 400,
+      "currency": "INR",
+      "perTeam": false,
+      "notes": "₹400 per person via the Ticket9 portal. Problem statements open 18 Dec 2026 (four software, two hardware); registration and ideation close 18 Jan 2027; single-round on-campus finale with live jury judging."
+    },
+    "teamSize": "3–5",
+    "eligibility": null,
+    "registrationDeadline": "2027-01-18",
+    "startDate": "2027-01-28",
+    "endDate": "2027-01-28",
+    "prizes": "₹35,000 pool (₹20,000 / ₹10,000 / ₹5,000)",
+    "themes": [
+      "AI Agents"
+    ],
+    "registrationUrl": "https://agentathon-27.vercel.app/",
+    "sourceUrl": "https://agentathon-27.vercel.app/",
+    "source": "college",
+    "firstSeen": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
+    "status": "open"
+  },
+  {
+    "id": "sece-thiran-chip-forge-2027",
+    "name": "Chip Forge (Thiran 2027)",
+    "organizer": "Dept. of ECE and VLSI, Sri Eshwar College of Engineering (SECE)",
+    "type": "design-sprint",
+    "mode": "offline",
+    "state": "Tamil Nadu",
+    "city": "Coimbatore",
+    "venue": "Sri Eshwar College of Engineering, Coimbatore",
+    "fee": {
+      "amount": 400,
+      "currency": "INR",
+      "perTeam": false,
+      "notes": "₹400 Thiran one-day pass per participant (lunch included). One-day digital VLSI design hackathon (9:00 AM–4:30 PM) using Cadence/Synopsys tools; team PPT due 26 Jan 2027. Registration closes when seats fill; no on-spot entries."
+    },
+    "teamSize": "1–4",
+    "eligibility": "B.Tech and M.Tech students",
+    "registrationDeadline": "2027-01-26",
+    "startDate": "2027-01-28",
+    "endDate": "2027-01-28",
+    "prizes": "₹35,000 pool (₹20,000 / ₹10,000 / ₹5,000); special recognition awards",
+    "themes": [
+      "Digital VLSI Design",
+      "RTL-to-GDS"
+    ],
+    "registrationUrl": "https://chip-forge-sece.netlify.app/",
+    "sourceUrl": "https://chip-forge-sece.netlify.app/",
+    "source": "college",
+    "firstSeen": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
+    "status": "open"
+  },
+  {
+    "id": "sece-thiran-ciphera-ctf-2027",
+    "name": "Ciphera CTF – 24 Hours CTF (Thiran 2027)",
+    "organizer": "Depts. of CSE and Cyber Security, Sri Eshwar College of Engineering (SECE)",
+    "type": "coding-contest",
+    "mode": "offline",
+    "state": "Tamil Nadu",
+    "city": "Coimbatore",
+    "venue": "Sri Eshwar College of Engineering, Coimbatore",
+    "fee": {
+      "amount": 400,
+      "currency": "INR",
+      "perTeam": false,
+      "notes": "₹400 one-day pass (veg/non-veg lunch included). 24-hour CTF from 9:00 AM on 28 Jan to 9:00 AM on 29 Jan 2027. Registration deadline not stated."
+    },
+    "teamSize": "2–4",
+    "eligibility": "Cross-department and inter-college teams allowed",
+    "registrationDeadline": null,
+    "startDate": "2027-01-28",
+    "endDate": "2027-01-29",
+    "prizes": "₹35,000 pool (₹20,000 / ₹10,000 / ₹5,000)",
+    "themes": [
+      "Cybersecurity",
+      "Capture the Flag"
+    ],
+    "registrationUrl": "https://ciphera-ctf.vercel.app/",
+    "sourceUrl": "https://ciphera-ctf.vercel.app/",
+    "source": "college",
+    "firstSeen": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
+    "status": "open"
+  },
+  {
+    "id": "sece-thiran-cloudathon-2027",
+    "name": "Cloudathon (Thiran 2027)",
+    "organizer": "Depts. of CSBS and IT, Sri Eshwar College of Engineering (SECE)",
+    "type": "hackathon",
+    "mode": "offline",
+    "state": "Tamil Nadu",
+    "city": "Coimbatore",
+    "venue": "Sri Eshwar College of Engineering, Coimbatore",
+    "fee": {
+      "amount": null,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Teams submit details on the event portal and every member buys a Thiran event ticket on Ticket9 (amount not stated). Round 1 deadline 31 Dec 2026; 8-hour finale on 28 Jan 2027."
+    },
+    "teamSize": "5–6",
+    "eligibility": "Engineering students",
+    "registrationDeadline": "2026-12-31",
+    "startDate": "2027-01-28",
+    "endDate": "2027-01-28",
+    "prizes": "₹35,000 pool (₹20,000 / ₹10,000 / ₹5,000)",
+    "themes": [
+      "Cloud Computing",
+      "DevOps"
+    ],
+    "registrationUrl": "https://cloudathon-thiran.vercel.app/",
+    "sourceUrl": "https://cloudathon-thiran.vercel.app/",
+    "source": "college",
+    "firstSeen": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
+    "status": "open"
+  },
+  {
+    "id": "sece-thiran-codeathon-2027",
+    "name": "CODEATHON '27 – Innovate. Build. Transform. (Thiran 2027)",
+    "organizer": "Dept. of Computer and Communication Engineering (CCE), Sri Eshwar College of Engineering (SECE)",
+    "type": "hackathon",
+    "mode": "hybrid",
+    "state": "Tamil Nadu",
+    "city": "Coimbatore",
+    "venue": "Sri Eshwar College of Engineering, Coimbatore",
+    "fee": {
+      "amount": null,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Unstop listing shows 'Free', but the event site asks every team member to buy a Thiran 2027 event ticket on Ticket9 (amount not stated there). Round 1 online project submission 2–6 Jan 2027; shortlisted teams attend an 8-hour offline final on 28 Jan 2027 at SECE."
+    },
+    "teamSize": "4–6",
+    "eligibility": "Engineering students (UG); cross-college teams subject to organiser approval",
+    "registrationDeadline": "2027-01-02",
+    "startDate": "2027-01-28",
+    "endDate": "2027-01-28",
+    "prizes": "₹35,000 pool (₹20,000 / ₹10,000 / ₹5,000) plus trophies and certificates",
+    "themes": [
+      "AI & Intelligent Automation",
+      "Blockchain, Cybersecurity & FinTech",
+      "Smart Solutions & Sustainable Technology"
+    ],
+    "registrationUrl": "https://unstop.com/hackathons/codeathon-27-innovate-build-transform-sri-eshwar-college-of-engineering-sece-1852523",
+    "sourceUrl": "https://unstop.com/hackathons/codeathon-27-innovate-build-transform-sri-eshwar-college-of-engineering-sece-1852523",
+    "source": "unstop",
+    "firstSeen": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
+    "status": "open"
+  },
+  {
+    "id": "sece-thiran-embedathon-2027",
+    "name": "Embedathon (Thiran 2027)",
+    "organizer": "Dept. of EEE, Sri Eshwar College of Engineering (SECE)",
+    "type": "hackathon",
+    "mode": "offline",
+    "state": "Tamil Nadu",
+    "city": "Coimbatore",
+    "venue": "Sri Eshwar College of Engineering, Coimbatore",
+    "fee": {
+      "amount": null,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Round 2 needs a Thiran event pass bought on Ticket9 (amount not stated). Embedded-systems hardware hackathon, 28 Jan 2027, 9:30 AM–4:30 PM. Registration deadline not stated."
+    },
+    "teamSize": null,
+    "eligibility": null,
+    "registrationDeadline": null,
+    "startDate": "2027-01-28",
+    "endDate": "2027-01-28",
+    "prizes": "₹35,000 pool (₹20,000 / ₹10,000 / ₹5,000)",
+    "themes": [
+      "Embedded Systems",
+      "Hardware"
+    ],
+    "registrationUrl": "https://embedathon-sece.vercel.app/",
+    "sourceUrl": "https://embedathon-sece.vercel.app/",
+    "source": "college",
+    "firstSeen": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
+    "status": "open"
+  },
+  {
+    "id": "sece-thiran-simulathon-2027",
+    "name": "Simulathon 2027 (Thiran 2027)",
+    "organizer": "Dept. of Mechanical Engineering, Sri Eshwar College of Engineering (SECE)",
+    "type": "hackathon",
+    "mode": "offline",
+    "state": "Tamil Nadu",
+    "city": "Coimbatore",
+    "venue": "Sri Eshwar College of Engineering, Coimbatore",
+    "fee": {
+      "amount": null,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Three stages: online engineering olympiad MCQ (individual), online ideation and design submission, then on-campus CAD modelling and simulation round on 28 Jan 2027. Fee and registration deadline not stated."
+    },
+    "teamSize": null,
+    "eligibility": "Engineering students",
+    "registrationDeadline": null,
+    "startDate": "2027-01-28",
+    "endDate": "2027-01-28",
+    "prizes": "₹35,000 pool (₹20,000 / ₹10,000 / ₹5,000)",
+    "themes": [
+      "Mechanical Design",
+      "CAD",
+      "Engineering Simulation"
+    ],
+    "registrationUrl": "https://thirn-simulathon-sece-9veu.vercel.app/",
+    "sourceUrl": "https://thirn-simulathon-sece-9veu.vercel.app/",
+    "source": "college",
+    "firstSeen": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
+    "status": "open"
+  },
+  {
     "id": "sieeds-univion-chronos-de-novo-2027",
     "name": "UNIVION: CHRONOS DE NOVO",
     "organizer": "SIEEDS Foundation",
@@ -8292,6 +8826,44 @@
     "status": "open"
   },
   {
+    "id": "srmist-aero-inter-domain-hackathon-2027",
+    "name": "Inter-Domain Hackathon 2027",
+    "organizer": "Dept. of Aerospace Engineering, SRM Institute of Science and Technology (SRMIST)",
+    "type": "hackathon",
+    "mode": "offline",
+    "state": "Tamil Nadu",
+    "city": "Kattankulathur",
+    "venue": "G.D. Naidu Hall, SRMIST, Kattankulathur",
+    "fee": {
+      "amount": 0,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Free (per Internshala listing). Theme 'Ideas | Code | Solutions'; 11 domains. Official registration link not shown publicly."
+    },
+    "teamSize": null,
+    "eligibility": "Students from all disciplines",
+    "registrationDeadline": "2026-12-15",
+    "startDate": "2027-01-08",
+    "endDate": "2027-01-08",
+    "prizes": "Cash prizes (amount not stated)",
+    "themes": [
+      "Aerospace",
+      "Artificial Intelligence",
+      "Cybersecurity",
+      "Software Development",
+      "Robotics",
+      "Healthcare Technology",
+      "Sustainability"
+    ],
+    "registrationUrl": "https://internshala.com/competitions/inter-domain-hackathon-2027/",
+    "sourceUrl": "https://internshala.com/competitions/inter-domain-hackathon-2027/",
+    "source": "other",
+    "firstSeen": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
+    "status": "open"
+  },
+  {
     "id": "stampers-snow-code-2026",
     "name": "Snow Code",
     "organizer": "STAMPERS",
@@ -8446,9 +9018,9 @@
     "sourceUrl": "https://unstop.com/hackathons/apex-ctf-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820854",
     "source": "unstop",
     "firstSeen": "2026-12-08",
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "lastVerified": "2026-12-09",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "svpcet-agentic-arena-2026",
@@ -9253,6 +9825,36 @@
     "firstSeen": "2026-12-01",
     "lastUpdated": "2026-12-01",
     "lastVerified": "2026-12-01",
+    "status": "open"
+  },
+  {
+    "id": "vitb-hackathon-2026",
+    "name": "Hackathon at Vishnu Institute of Technology, Bhimavaram",
+    "organizer": "Vishnu Institute of Technology (VITB), Bhimavaram",
+    "type": "hackathon",
+    "mode": "offline",
+    "state": "Andhra Pradesh",
+    "city": "Bhimavaram",
+    "venue": "Vishnu Institute of Technology (VITB), Bhimavaram",
+    "fee": {
+      "amount": null,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": null
+    },
+    "teamSize": "3–5",
+    "eligibility": "B.Tech undergraduate students from all engineering branches; inter-college teams allowed",
+    "registrationDeadline": "2026-12-11",
+    "startDate": null,
+    "endDate": null,
+    "prizes": null,
+    "themes": [],
+    "registrationUrl": "https://unstop.com/hackathons/hackathon-vishnu-institute-of-technology-vit-kovvada-andhra-pradesh-1851976",
+    "sourceUrl": "https://unstop.com/hackathons/hackathon-vishnu-institute-of-technology-vit-kovvada-andhra-pradesh-1851976",
+    "source": "unstop",
+    "firstSeen": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "lastVerified": "2026-12-10",
     "status": "open"
   },
   {
