@@ -497,5 +497,55 @@
       "svpcet-acm-apex-ctf-2026"
     ],
     "notes": "3 staging file(s) merged"
+  },
+  {
+    "date": "2026-12-11",
+    "added": [
+      "ibm-user-group-jalandhar-devsprint-2027",
+      "bridgeye-build-with-nova-2-2026",
+      "iitj-prometeo-big-o-battle-2027",
+      "mishuk-labs-aarambh-hr-hackathon-2027",
+      "cosmicraft-labs-ai-agent-hackathon-2026",
+      "ryze-ryze-hacks-2026",
+      "genhacks-open-2026",
+      "iitj-prometeo-hackaday-2027",
+      "iitj-prometeo-ideathon-2027",
+      "iitj-prometeo-mlcodefest-2027",
+      "vijaybhoomi-neural-nexus-2027",
+      "zcoer-idc-think-wave-2026",
+      "ju-it-hack-sangram-2026",
+      "riwa-creatives-hack-uttar-pradesh-2026",
+      "devnovate-hack-with-hyderabad-4-2026",
+      "lvc-solutions-lvc-hackathon-2027",
+      "abesit-hacknovate-8-2027",
+      "iem-nnex-nexverse-2027",
+      "limca-lokmanya-techfest-hackathon-2027",
+      "mit-india-national-level-hackathon-2027",
+      "siet-veltraxx-2-2026"
+    ],
+    "updated": [
+      "revat-crypto-fund-tauras-2026",
+      "scet-nagpur-central-india-hackathon-4-2027",
+      "iitm-shaastra-verilog-verse-2027"
+    ],
+    "closed": [
+      "aaga-upskill-code-ai-7-2026",
+      "bit-mesra-ctf-cicada-2026",
+      "bmsce-ieee-hacker-town-2026",
+      "bvdu-hacknova-27-2027",
+      "droidecks-vytron-26-hackathon-2026",
+      "edvinci-ai-hackathon-2026",
+      "hoollow-bad-ideas-only-2026",
+      "iitm-shaastra-code-conquest-2027",
+      "ju-it-hojohborolo-2026",
+      "ju-it-mogoj-dholai-2026",
+      "kipps-ai-developer-hackathon-season-2-2026",
+      "navutkarsh-leo-hackathon-2026",
+      "nitc-rcai-ai-hackathon-2027",
+      "parul-tech-expo-2027",
+      "sece-iceberg-hackfest-2026",
+      "stampers-snow-code-2026"
+    ],
+    "notes": "3 staging file(s) merged"
   }
 ]
