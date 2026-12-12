@@ -547,5 +547,50 @@
       "stampers-snow-code-2026"
     ],
     "notes": "3 staging file(s) merged"
+  },
+  {
+    "date": "2026-12-12",
+    "added": [
+      "pepper-build-spice-01-2027",
+      "ibs-hyderabad-dry-run-dsa-challenge-2026",
+      "xr-bootcamp-pico-space-program-2027",
+      "mygov-moa-agri-innovate-2026",
+      "kbn-college-codespark-india-2027",
+      "gdgoc-rvce-sherlockd-ctf-2027",
+      "cmr-university-devquest-2027",
+      "nit-rourkela-hacknitr-8-2027",
+      "cgcu-agentforge-2027",
+      "weschool-we4tech-6-5-2027",
+      "ait-pune-project-jupyter-2027",
+      "bvcoe-pune-metro-minds-2027",
+      "kce-robodrones-2026",
+      "siet-outer-gazers-game-dev-hackathon-2026",
+      "sairam-ieee-tems-monolith-sprintathon-2026"
+    ],
+    "updated": [
+      "fcrit-overclock-2027",
+      "igdtuw-protege-dunesday-2027",
+      "rait-ctf-2-2027",
+      "svpcet-csi-technex-hackathon-2026",
+      "workelate-build-hired-sprint-2-2026",
+      "zcoer-idc-think-wave-2026",
+      "aaga-upskill-code-ai-7-2026"
+    ],
+    "closed": [
+      "acciojob-india-ai-open-2026",
+      "code-hive-codehive-open-tournament-2026",
+      "decodep-hackday-2-2026",
+      "iitm-shaastra-reverse-coding-x-2027",
+      "iitm-shaastra-verilog-verse-2027",
+      "ju-it-data-nilaam-2026",
+      "neo4j-relate-hackathon-2026",
+      "nerdconf-merry-shipmas-bengaluru-2026",
+      "svpcet-hack-the-hardware-2026",
+      "trishulx-hackday-dec-2026",
+      "vit-chennai-unscripted-2026",
+      "vitb-hackathon-2026",
+      "webwiz-nit-rourkela-hackodisha-6-2026"
+    ],
+    "notes": "3 staging file(s) merged"
   }
 ]
