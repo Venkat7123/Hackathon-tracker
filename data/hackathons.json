@@ -681,10 +681,10 @@
     "city": "Pune",
     "venue": "Army Institute of Technology, Pune",
     "fee": {
-      "amount": null,
+      "amount": 0,
       "currency": "INR",
       "perTeam": null,
-      "notes": null
+      "notes": "Free registration per Unstop listing"
     },
     "teamSize": "3–5",
     "eligibility": "UG and PG students",
@@ -703,8 +703,8 @@
     "sourceUrl": "https://unstop.com/hackathons/smart-mobility-innovation-challenge-2026-army-institute-of-technology-pune-1836830",
     "source": "unstop",
     "firstSeen": "2026-12-03",
-    "lastUpdated": "2026-12-03",
-    "lastVerified": "2026-12-03",
+    "lastUpdated": "2026-12-14",
+    "lastVerified": "2026-12-14",
     "status": "open"
   },
   {
@@ -2469,6 +2469,38 @@
     "status": "closed"
   },
   {
+    "id": "devharbour-asia-hackathon-2027",
+    "name": "ASIA Hackathon 2027",
+    "organizer": "DevHarbour",
+    "type": "hackathon",
+    "mode": "online",
+    "state": null,
+    "city": null,
+    "venue": null,
+    "fee": {
+      "amount": 0,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Stated as a totally free online hackathon. Unstop deadline 12:00 AM IST on 3 Jan 2027; problem statements released on the event day"
+    },
+    "teamSize": "1",
+    "eligibility": "Students, developers and tech enthusiasts; individual participation only",
+    "registrationDeadline": "2027-01-02",
+    "startDate": "2027-01-03",
+    "endDate": "2027-01-03",
+    "prizes": "₹6,000 / ₹4,000 / ₹2,000 cash plus gadgets; free .xyz domains (350); special awards",
+    "themes": [
+      "Open (problem statements on event day)"
+    ],
+    "registrationUrl": "https://unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609",
+    "sourceUrl": "https://unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609",
+    "source": "unstop",
+    "firstSeen": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "lastVerified": "2026-12-14",
+    "status": "open"
+  },
+  {
     "id": "devnovate-hack-with-hyderabad-4-2026",
     "name": "Hack With Hyderabad 4.0",
     "organizer": "Devnovate, presented by Hack With India",
@@ -2868,6 +2900,40 @@
     "lastUpdated": "2026-12-11",
     "lastVerified": "2026-12-03",
     "status": "closed"
+  },
+  {
+    "id": "elite-coders-winter-of-code-2026",
+    "name": "Elite Coders Winter of Code (ECWoC)",
+    "organizer": "Elite Coders",
+    "type": "hackathon",
+    "mode": "online",
+    "state": null,
+    "city": null,
+    "venue": null,
+    "fee": {
+      "amount": null,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Open-source contribution event; join as Project Admin or Contributor. Deadline Dec 31, 5:00 PM EST"
+    },
+    "teamSize": null,
+    "eligibility": "Students only, above age of majority; all countries except standard Devpost exceptions",
+    "registrationDeadline": "2026-12-31",
+    "startDate": "2026-11-29",
+    "endDate": "2026-12-31",
+    "prizes": "3 non-cash prizes (Devpost)",
+    "themes": [
+      "Open Source",
+      "Beginner Friendly",
+      "Open Ended"
+    ],
+    "registrationUrl": "https://ecwoc.devpost.com/",
+    "sourceUrl": "https://ecwoc.devpost.com/",
+    "source": "devpost",
+    "firstSeen": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "lastVerified": "2026-12-14",
+    "status": "open"
   },
   {
     "id": "esec-nhi2e-2026",
@@ -3351,10 +3417,10 @@
     "city": "Bengaluru",
     "venue": "R.V. College of Engineering, Bengaluru",
     "fee": {
-      "amount": 0,
+      "amount": 400,
       "currency": "INR",
-      "perTeam": null,
-      "notes": "Online qualifier on 20 Dec 2026 (10 AM–10 PM IST); top 50 teams go to the offline finale"
+      "perTeam": true,
+      "notes": "Free to register; teams qualifying for the offline finale pay ₹400. Online qualifier on 20 Dec 2026 (10 AM–10 PM IST); top 50 teams go to the offline finale"
     },
     "teamSize": "1–3",
     "eligibility": "Anyone interested in cybersecurity and CTFs; inter-college teams allowed",
@@ -3374,8 +3440,8 @@
     "sourceUrl": "https://unstop.com/hackathons/sherlockd-a-detective-themed-capture-the-flag-challenge-rv-college-of-engineering-rvce-bangalore-1847407",
     "source": "unstop",
     "firstSeen": "2026-12-12",
-    "lastUpdated": "2026-12-12",
-    "lastVerified": "2026-12-12",
+    "lastUpdated": "2026-12-14",
+    "lastVerified": "2026-12-14",
     "status": "open"
   },
   {
@@ -3509,9 +3575,9 @@
     "sourceUrl": "https://unstop.com/hackathons/ghanex-end-of-year-buildathon-2026-ghanextech-1836017",
     "source": "unstop",
     "firstSeen": "2026-12-05",
-    "lastUpdated": "2026-12-05",
+    "lastUpdated": "2026-12-14",
     "lastVerified": "2026-12-05",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "gim-cognition-bitathon-2027",
@@ -3904,6 +3970,42 @@
     "status": "open"
   },
   {
+    "id": "hack-on-line-2027",
+    "name": "Hack On-Line 2027",
+    "organizer": "Hack On-Line",
+    "type": "hackathon",
+    "mode": "online",
+    "state": null,
+    "city": null,
+    "venue": null,
+    "fee": {
+      "amount": 0,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Free entry"
+    },
+    "teamSize": "1–5",
+    "eligibility": "Students, professionals and independent developers worldwide",
+    "registrationDeadline": "2027-01-30",
+    "startDate": "2027-02-27",
+    "endDate": "2027-02-28",
+    "prizes": "Cash prize pool up to ₹15,000",
+    "themes": [
+      "Agriculture",
+      "Healthcare",
+      "Space",
+      "Crypto & Privacy",
+      "Clean & Green Tech"
+    ],
+    "registrationUrl": "https://unstop.com/hackathons/hack-on-line-hack-on-line-1859718",
+    "sourceUrl": "https://hackon-line.co.in/",
+    "source": "unstop",
+    "firstSeen": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "lastVerified": "2026-12-14",
+    "status": "open"
+  },
+  {
     "id": "hack4hack-chainshift-2026",
     "name": "ChainShift 2026 Web3 Hackathon",
     "organizer": "Hack4Hack",
@@ -4284,6 +4386,44 @@
     "status": "open"
   },
   {
+    "id": "hackspire-ai-dev-winter-of-creativity-2026",
+    "name": "Dev Winter of Creativity",
+    "organizer": "Hackspire AI",
+    "type": "hackathon",
+    "mode": "online",
+    "state": null,
+    "city": null,
+    "venue": null,
+    "fee": {
+      "amount": null,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Deadline Dec 14, 5:00 PM EST (15 Dec, 3:30 AM IST)"
+    },
+    "teamSize": null,
+    "eligibility": "Students only, above age of majority; all countries except standard Devpost exceptions",
+    "registrationDeadline": "2026-12-14",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-14",
+    "prizes": "7 non-cash prizes (Devpost)",
+    "themes": [
+      "AI & ML",
+      "Software Development",
+      "FinTech",
+      "Healthcare",
+      "Education",
+      "Cybersecurity",
+      "Robotics & IoT"
+    ],
+    "registrationUrl": "https://devwoc.devpost.com/",
+    "sourceUrl": "https://devwoc.devpost.com/",
+    "source": "devpost",
+    "firstSeen": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "lastVerified": "2026-12-14",
+    "status": "open"
+  },
+  {
     "id": "hackwithpune-chaiandcode-hackathon-2027",
     "name": "ChaiAndCode Hackathon",
     "organizer": "HackWithPune",
@@ -4606,9 +4746,9 @@
     "sourceUrl": "https://unstop.com/hackathons/dry-run-dsa-challenge-ibs-hyderabad-1829921",
     "source": "unstop",
     "firstSeen": "2026-12-12",
-    "lastUpdated": "2026-12-12",
+    "lastUpdated": "2026-12-14",
     "lastVerified": "2026-12-12",
-    "status": "open"
+    "status": "ended"
   },
   {
     "id": "ibs-hyderabad-hack-for-good-2026",
@@ -4852,7 +4992,7 @@
     "city": "New Delhi",
     "venue": "IGDTUW, Kashmere Gate",
     "fee": {
-      "amount": null,
+      "amount": 0,
       "currency": "INR",
       "perTeam": null,
       "notes": "Prototype + PPT submitted online (18–31 Dec); shortlisted teams present at the in-person grand finale"
@@ -4871,8 +5011,8 @@
     "sourceUrl": "https://unstop.com/hackathons/dunesday-igdtuw-delhi-1843390",
     "source": "unstop",
     "firstSeen": "2026-12-05",
-    "lastUpdated": "2026-12-12",
-    "lastVerified": "2026-12-12",
+    "lastUpdated": "2026-12-14",
+    "lastVerified": "2026-12-14",
     "status": "open"
   },
   {
@@ -6086,6 +6226,42 @@
     "status": "open"
   },
   {
+    "id": "innovation-hacks-agentra-2k26-2027",
+    "name": "AGENTRA 2K26 – Global Agentic AI Hackathon",
+    "organizer": "Innovation Hacks Global Ecosystem Pvt. Ltd.",
+    "type": "hackathon",
+    "mode": "online",
+    "state": null,
+    "city": null,
+    "venue": null,
+    "fee": {
+      "amount": null,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": null
+    },
+    "teamSize": null,
+    "eligibility": "Students only, above age of majority; all countries except standard Devpost exceptions",
+    "registrationDeadline": "2027-02-12",
+    "startDate": "2026-12-04",
+    "endDate": "2027-02-12",
+    "prizes": "3 non-cash prizes (Devpost)",
+    "themes": [
+      "Agentic AI & Autonomous Systems",
+      "Multi-Agent Collaboration",
+      "AI-Powered Business Automation",
+      "AI for Social Impact",
+      "Open Innovation"
+    ],
+    "registrationUrl": "https://agentra-2k26.devpost.com/",
+    "sourceUrl": "https://agentra-2k26.devpost.com/",
+    "source": "devpost",
+    "firstSeen": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "lastVerified": "2026-12-14",
+    "status": "open"
+  },
+  {
     "id": "interactup-nexus-national-hackathon-2026",
     "name": "InteractUp Nexus National Hackathon",
     "organizer": "InteractUp",
@@ -6257,9 +6433,9 @@
     "sourceUrl": "https://unstop.com/hackathons/dcc-hackathon-2026-cyberstrike-root-probe-jai-hind-college-mumbai-maharashtra-1840666",
     "source": "unstop",
     "firstSeen": "2026-12-08",
-    "lastUpdated": "2026-12-08",
+    "lastUpdated": "2026-12-14",
     "lastVerified": "2026-12-08",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "jain-university-inceptrix-3-0-2027",
@@ -7630,6 +7806,43 @@
     "status": "open"
   },
   {
+    "id": "mits-gwalior-acm-codenite-2027",
+    "name": "ACM CodeNite 2027",
+    "organizer": "ACM Student Chapter, Madhav Institute of Technology and Science (MITS-DU), Gwalior",
+    "type": "hackathon",
+    "mode": "offline",
+    "state": "Madhya Pradesh",
+    "city": "Gwalior",
+    "venue": "MITS campus, Gwalior",
+    "fee": {
+      "amount": 0,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Round 1 online PPT submission (14 Dec 2026–3 Jan 2027, 11:59 PM IST); top 40 teams attend the 12-hour offline finale"
+    },
+    "teamSize": "3–4",
+    "eligibility": "UG and PG students of any discipline enrolled in a recognised Indian college or university",
+    "registrationDeadline": "2027-01-02",
+    "startDate": "2027-01-17",
+    "endDate": "2027-01-17",
+    "prizes": "Prizes worth ₹50,000+ (cash up to ₹15,000 for winners)",
+    "themes": [
+      "Agriculture & Food",
+      "AI, Cybersecurity & Digital Trust",
+      "Smart Cities, Mobility & Retail",
+      "MSME, Manufacturing & Finance",
+      "Health, Community & Livelihoods",
+      "Open Innovation"
+    ],
+    "registrationUrl": "https://unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645",
+    "sourceUrl": "https://unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645",
+    "source": "unstop",
+    "firstSeen": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "lastVerified": "2026-12-14",
+    "status": "open"
+  },
+  {
     "id": "mitwpu-avinya-vishwanova-2-2027",
     "name": "VishwaNova 2.0",
     "organizer": "AViNYA, Dr. Vishwanath Karad MIT World Peace University, Pune",
@@ -8539,7 +8752,7 @@
   },
   {
     "id": "ofed-agent-engineering-hackathon-2026",
-    "name": "OfEd Agent Engineering Hackathon 2026: Data, Evals & Optimisation",
+    "name": "OfEd Agent Engineering Hackathon 2027: Data, Evals & Optimisation",
     "organizer": "OfEd (OfPeople Foundation)",
     "type": "hackathon",
     "mode": "online",
@@ -8550,13 +8763,13 @@
       "amount": 0,
       "currency": "INR",
       "perTeam": null,
-      "notes": "Free, fully online (per Unstop listing)"
+      "notes": "Free, fully online (per Unstop listing). Rescheduled: Round 1 idea submission until 18 Jan 2027 (Unstop deadline 12:00 AM IST 18 Jan); kickoff on YouTube Live 11 Jan; 48-hour build 22 Jan 6 PM to 24 Jan 6 PM; online finale 27 Jan"
     },
     "teamSize": "1–4",
     "eligibility": "College students across India (UG, PG and freshers, any branch). Each team names one faculty mentor from their college.",
-    "registrationDeadline": "2026-12-15",
-    "startDate": "2026-12-13",
-    "endDate": "2026-12-22",
+    "registrationDeadline": "2027-01-17",
+    "startDate": "2027-01-22",
+    "endDate": "2027-01-27",
     "prizes": "₹25,000 total: ₹10,000 / ₹6,000 / ₹4,000, plus ₹2,500 each for best Tamil/Indic-language agent and best social-impact agent",
     "themes": [
       "Campus Helpdesk Agent",
@@ -8570,8 +8783,8 @@
     "sourceUrl": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412",
     "source": "unstop",
     "firstSeen": "2026-12-04",
-    "lastUpdated": "2026-12-04",
-    "lastVerified": "2026-12-04",
+    "lastUpdated": "2026-12-14",
+    "lastVerified": "2026-12-14",
     "status": "open"
   },
   {
@@ -8835,6 +9048,41 @@
     "firstSeen": "2026-12-08",
     "lastUpdated": "2026-12-08",
     "lastVerified": "2026-12-08",
+    "status": "open"
+  },
+  {
+    "id": "pragati-university-ebhigna-bug2gold-2027",
+    "name": "EBHIGNA 2K27 Bug2Gold",
+    "organizer": "Pragati University",
+    "type": "coding-contest",
+    "mode": "online",
+    "state": null,
+    "city": null,
+    "venue": null,
+    "fee": {
+      "amount": null,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Unstop lists no registration fee; an additional Google Form registration is mandatory. Unstop deadline 12:00 AM IST on 25 Dec"
+    },
+    "teamSize": "1",
+    "eligibility": "Undergraduate engineering students",
+    "registrationDeadline": "2026-12-24",
+    "startDate": "2027-01-08",
+    "endDate": "2027-01-08",
+    "prizes": null,
+    "themes": [
+      "Debugging",
+      "C",
+      "Java",
+      "Python"
+    ],
+    "registrationUrl": "https://unstop.com/hackathons/ebhigna-2k27-bug2gold-pragati-university-1856112",
+    "sourceUrl": "https://unstop.com/hackathons/ebhigna-2k27-bug2gold-pragati-university-1856112",
+    "source": "unstop",
+    "firstSeen": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "lastVerified": "2026-12-14",
     "status": "open"
   },
   {
@@ -10593,6 +10841,42 @@
     "firstSeen": "2026-12-03",
     "lastUpdated": "2026-12-03",
     "lastVerified": "2026-12-03",
+    "status": "open"
+  },
+  {
+    "id": "svhec-hacktron-2026",
+    "name": "Hacktron 2026",
+    "organizer": "Shree Venkateshwara Hi-Tech Engineering College",
+    "type": "hackathon",
+    "mode": "online",
+    "state": null,
+    "city": null,
+    "venue": null,
+    "fee": {
+      "amount": 199,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Unstop shows a ₹199 registration payment; per-team vs per-person not stated"
+    },
+    "teamSize": "1–4",
+    "eligibility": "Open to all (students, developers, innovators); listed as a global hackathon",
+    "registrationDeadline": "2026-12-20",
+    "startDate": "2027-01-01",
+    "endDate": "2027-02-06",
+    "prizes": "₹1,75,000 pool: ₹1,00,000 / ₹50,000 / ₹25,000",
+    "themes": [
+      "CIVICNEX – AI civic infrastructure",
+      "MEDISYNC – rural healthcare",
+      "AGRINOVA – smart agriculture",
+      "CYBERSHIELD X – digital trust",
+      "RESQNET – disaster response"
+    ],
+    "registrationUrl": "https://unstop.com/hackathons/hacktron-2026-shree-venkateshwara-hi-tech-engineering-college-1860794",
+    "sourceUrl": "https://unstop.com/hackathons/hacktron-2026-shree-venkateshwara-hi-tech-engineering-college-1860794",
+    "source": "unstop",
+    "firstSeen": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "lastVerified": "2026-12-14",
     "status": "open"
   },
   {

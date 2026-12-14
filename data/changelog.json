@@ -637,5 +637,30 @@
       "wfeo-sustainable-transport-hackathon-2027"
     ],
     "notes": "3 staging file(s) merged"
+  },
+  {
+    "date": "2026-12-14",
+    "added": [
+      "svhec-hacktron-2026",
+      "devharbour-asia-hackathon-2027",
+      "hack-on-line-2027",
+      "pragati-university-ebhigna-bug2gold-2027",
+      "innovation-hacks-agentra-2k26-2027",
+      "elite-coders-winter-of-code-2026",
+      "hackspire-ai-dev-winter-of-creativity-2026",
+      "mits-gwalior-acm-codenite-2027"
+    ],
+    "updated": [
+      "ofed-agent-engineering-hackathon-2026",
+      "ait-pune-smart-mobility-challenge-2026",
+      "igdtuw-protege-dunesday-2027",
+      "gdgoc-rvce-sherlockd-ctf-2027"
+    ],
+    "closed": [
+      "ghanextech-end-of-year-buildathon-2026",
+      "ibs-hyderabad-dry-run-dsa-challenge-2026",
+      "jai-hind-dcc-cyberstrike-2026"
+    ],
+    "notes": "3 staging file(s) merged"
   }
 ]
