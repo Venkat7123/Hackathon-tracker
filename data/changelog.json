@@ -662,5 +662,36 @@
       "jai-hind-dcc-cyberstrike-2026"
     ],
     "notes": "3 staging file(s) merged"
+  },
+  {
+    "date": "2026-12-15",
+    "added": [
+      "iiita-opencode-script-wars-2026",
+      "iiita-opencode-code-guerra-2027",
+      "bharat-academix-hacknova-2027",
+      "devengers-hack-devengers-3-2027",
+      "nitk-ieee-robotrix-2026",
+      "syntax-hacks-team-syntax-hacks-2026",
+      "teens-in-ai-global-challenge-2027",
+      "branchout-hackout-2027",
+      "accessednpo-accessed-hacks-2026",
+      "hack-united-united-hacks-v8-2027"
+    ],
+    "updated": [
+      "revat-crypto-fund-tauras-2026",
+      "vit-chennai-defy-2027",
+      "vit-vellore-makeathon-2027"
+    ],
+    "closed": [
+      "comemor-contributor-challenge-2026",
+      "geca-vyom-2027",
+      "hackfinity27-2026",
+      "hackspire-ai-dev-winter-of-creativity-2026",
+      "learnix-labs-buildfest-2026",
+      "parsewave-starlight-arena-2026",
+      "svpcet-agentic-arena-2026",
+      "technostics-hackerz-ember-2026"
+    ],
+    "notes": "3 staging file(s) merged"
   }
 ]
