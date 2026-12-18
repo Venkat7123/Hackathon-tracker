@@ -814,5 +814,40 @@
       "iitm-solinas-protoquest-2027"
     ],
     "notes": "3 staging file(s) merged"
+  },
+  {
+    "date": "2026-12-18",
+    "added": [
+      "ekamapps-ai-build-sprint-2026",
+      "wecodecoders-hackbeyondborders-2027",
+      "buildx-buildwithprompts-hackathon-2027",
+      "justcode-hackfortomorrow-hackathon-2027",
+      "acm-xim-university-shipfast-2026",
+      "iith-elan-nvision-blockchain-hackathon-2027",
+      "iiit-bhubaneswar-tars-buildathon-2027",
+      "nmims-mpstme-sparc-nirmaan-27-2027",
+      "iitr-esummit-build-and-break-2027",
+      "hackpulse-the-heist-2027",
+      "nith-spec-electrothon-9-2027",
+      "iitm-ecell-fedex-next-mile-challenge-2027",
+      "arunai-codefest-27-2027",
+      "kpriet-turbo-horizon-1-2027"
+    ],
+    "updated": [
+      "iith-elan-nvision-game-jam-2027",
+      "superkreatives-buildathon-2026",
+      "sece-thiran-cloudathon-2027",
+      "prathyusha-xploitx-2-ctf-2027"
+    ],
+    "closed": [
+      "ait-pune-smart-mobility-challenge-2026",
+      "aitam-gdgoc-srushtii-2026",
+      "anurag-university-code-craft-2026",
+      "echo-engineers-ai-vibeathon-1-2026",
+      "ict-mumbai-codathon-14-2026",
+      "igdtuw-protege-dunesday-2027",
+      "nsut-hackthedata-2026"
+    ],
+    "notes": "3 staging file(s) merged"
   }
 ]
