@@ -849,5 +849,41 @@
       "nsut-hackthedata-2026"
     ],
     "notes": "3 staging file(s) merged"
+  },
+  {
+    "date": "2026-12-19",
+    "added": [
+      "dtu-joystix-winter-game-jam-2026",
+      "justcode-codedreamer-hackathon-2027",
+      "wefaro-ai-creator-challenge-2027",
+      "siliconhack-medtech-innovators-challenge-2027",
+      "impulse-sharkhack-2027",
+      "svnit-acm-dotslash-10-2027",
+      "sipna-vibe-a-thon-2026",
+      "totalenergies-iitgn-energy-ideathon-2027",
+      "srm-ramapuram-ecell-startup-sengal-2027",
+      "iiit-bhubaneswar-craft-n-code-tamil-nadu-2027"
+    ],
+    "updated": [
+      "iith-elan-nvision-pulse-quest-2027",
+      "justcode-justcodeit-hackathon-2026",
+      "ppcet-mackathons-primus-2026",
+      "revat-crypto-fund-tauras-2026",
+      "gdgoc-rvce-sherlockd-ctf-2027",
+      "iimk-kochi-founders-club-garage-2027",
+      "iimk-kochi-stack-botfolio-2027",
+      "mhssce-acm-webathon-3-2027",
+      "vitb-abhinava-2k26-2026",
+      "vijaybhoomi-neural-nexus-2027"
+    ],
+    "closed": [
+      "gronex-engineering-cup-2-2026",
+      "hack4hack-cybersec-ctf-2026",
+      "klymb-ai-hackathon-2026",
+      "proton-solutions-ai-agent-development-enhancement-hackathon-2026",
+      "ryze-ryze-hacks-2026",
+      "synchrony-infosec-university-hackathon-2026"
+    ],
+    "notes": "3 staging file(s) merged"
   }
 ]
