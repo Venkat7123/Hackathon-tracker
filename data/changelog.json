@@ -935,5 +935,61 @@
       "spec-ece-tekzithon-2027"
     ],
     "notes": "4 staging file(s) merged"
+  },
+  {
+    "date": "2026-12-21",
+    "added": [
+      "jsmyn-labs-hackmas-2026",
+      "wecodecoders-hackwithus-india-2026",
+      "rit-sangli-cryptx-cyberslayer-ctf-2027",
+      "iiit-bhagalpur-enyugma-ml-open-2027",
+      "iiit-bhagalpur-enyugma-osint-sprint-cyber-gauntlet-2027",
+      "iiit-bhagalpur-enyugma-codestorm-2027",
+      "xie-technova-2027",
+      "kjsse-bloombox-bharat-ai-launchpad-2027",
+      "code-crate-innovators-hub-hackathon-2027",
+      "hansraj-ordinateur-hansinnoverse-2-2027",
+      "iitj-prometeo-gamejam-2027",
+      "vamnicom-coopathon-sangha-shakti-2027",
+      "avantika-vbt-infinity-glitch-worst-ui-2027",
+      "tkm-tim-ideathon-2027",
+      "iitkgp-coe-upd-icsuf-public-space-hackathon-2027",
+      "masoulen-27-murder-mystery-hackathon-2027",
+      "mitra-mumbai-climate-week-hackathon-2027",
+      "nith-abraxas-astrathon-2027"
+    ],
+    "updated": [
+      "iitm-road-safety-hackathon-2027",
+      "rgukt-nuzvid-aws-winter-league-2026",
+      "gyan-setu-build-setu-2026",
+      "ppcet-mackathons-primus-2026",
+      "iith-elan-nvision-pulse-quest-2027",
+      "iiit-bhubaneswar-craft-n-code-tamil-nadu-2027",
+      "nit-rourkela-algoutsav-2027",
+      "kjsse-team-vision-realms-2-2027",
+      "lnct-hackxcraft-2026",
+      "pict-techfiesta-27-2027"
+    ],
+    "closed": [
+      "accessednpo-accessed-hacks-2026",
+      "arbiter-hacks-v1-2026",
+      "cosmino-cosmothon-junior-2026",
+      "esec-nhi2e-2026",
+      "gdgoc-rvce-sherlockd-ctf-2027",
+      "iiit-bhubaneswar-ctf-arena-2027",
+      "iiita-opencode-script-wars-2026",
+      "lnct-hackxcraft-2026",
+      "mhssce-acm-webathon-3-2027",
+      "nitk-ieee-robotrix-2026",
+      "nsut-the-codesolstice-2026",
+      "panimalar-dataxscape-2-2027",
+      "revat-crypto-fund-tauras-2026",
+      "scet-nagpur-central-india-hackathon-4-2027",
+      "superkreatives-buildathon-2026",
+      "trcac-devclub-hackcrypt-2-2027",
+      "xiarch-xgen-ai-2026",
+      "rgukt-nuzvid-aws-winter-league-2026"
+    ],
+    "notes": "3 staging file(s) merged"
   }
 ]
