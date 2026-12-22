@@ -991,5 +991,44 @@
       "rgukt-nuzvid-aws-winter-league-2026"
     ],
     "notes": "3 staging file(s) merged"
+  },
+  {
+    "date": "2026-12-22",
+    "added": [
+      "invoqe-doomverse-hackathon-2026",
+      "catalyst-crew-aarambh-2027",
+      "product-space-data-analytics-hackathon-2026",
+      "hackhire-opengrid-1-2027",
+      "iiita-opencode-brand-rebrand-2026",
+      "yseccyber-beginner-ctf-2026",
+      "nism-ideathon-2026",
+      "anits-kode-kurio-2026",
+      "klef-white-hat-hackers-dead-noctis-ctf-2027",
+      "evolvers-hyderabad-season-2-2027",
+      "timscdr-national-level-hackathon-2027",
+      "hoollow-hackrift-2027",
+      "ghrcem-acm-nirmaan-2027",
+      "welingkar-bengaluru-design-heist-vice-city-2027",
+      "kgec-binary-v3-2027",
+      "iiitdm-kancheepuram-esummit-ideathon-2027"
+    ],
+    "updated": [
+      "baloon-national-hackathon-2-0-2026",
+      "kjsse-team-vision-realms-2-2027",
+      "sipna-vibe-a-thon-2026",
+      "mitwpu-avinya-vishwanova-2-2027",
+      "sathyabama-kairos-2027"
+    ],
+    "closed": [
+      "axis-itm-hackathon-codechallenges-2026",
+      "iith-elan-nvision-innov-ai-thon-2027",
+      "iitr-hires-zenigma-2027",
+      "mitra-mumbai-climate-week-hackathon-2027",
+      "pec-surampalem-bug2gold-2026",
+      "starfield-labs-dark-factory-hackathon-2026",
+      "vitb-abhinava-2k26-2026",
+      "vppcoe-quasar-5-0-2027"
+    ],
+    "notes": "3 staging file(s) merged"
   }
 ]
