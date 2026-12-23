@@ -1030,5 +1030,41 @@
       "vppcoe-quasar-5-0-2027"
     ],
     "notes": "3 staging file(s) merged"
+  },
+  {
+    "date": "2026-12-23",
+    "added": [
+      "buildx-buildandbreak-india-2027",
+      "xyron-flagfall-2027",
+      "kalinga-university-ku-hackathon-2027",
+      "jnu-soe-hackjnu-5-2027",
+      "iitr-esummit-ideastorm-chandigarh-2027",
+      "bvdu-navi-mumbai-alkemy-code-relay-2027",
+      "jm-vertex-technologies-vertex-innovate-2027"
+    ],
+    "updated": [
+      "yseccyber-beginner-ctf-2026",
+      "ibm-user-group-jalandhar-devsprint-2027",
+      "bit-patna-technika-hackathon-2027",
+      "hoollow-the-forge-2027",
+      "iimk-kochi-stack-botfolio-2027",
+      "iimk-kochi-founders-club-garage-2027",
+      "wce-acm-hackathon-2027",
+      "trcac-devclub-hackcrypt-2-2027",
+      "nit-rourkela-algoutsav-2027",
+      "sathyabama-kairos-2027",
+      "kahe-hacksprint-3-2027",
+      "panimalar-dataxscape-2-2027"
+    ],
+    "closed": [
+      "anits-kode-kurio-2026",
+      "atlassian-codegeist-2026",
+      "ibm-user-group-jalandhar-devsprint-2027",
+      "kccemsr-singularity-2-2027",
+      "kce-robodrones-2026",
+      "nit-rourkela-algoutsav-2027",
+      "vijaybhoomi-neural-nexus-2027"
+    ],
+    "notes": "3 staging file(s) merged"
   }
 ]
