@@ -1066,5 +1066,39 @@
       "vijaybhoomi-neural-nexus-2027"
     ],
     "notes": "3 staging file(s) merged"
+  },
+  {
+    "date": "2026-12-24",
+    "added": [
+      "zetheta-zeckathon-2027",
+      "product-space-winter-data-analytics-hackathon-2026",
+      "infotechiezz-dreamspark-2026",
+      "iit-kharagpur-megalith-dataquest-2027",
+      "lnmiit-lnmhacks-9-ctf-4-2027",
+      "srmist-neuramorphix-hackforge-2-2027",
+      "devnovate-hack-with-bangalore-5-2027",
+      "nsm-ai-for-science-hackathon-2027",
+      "ashoka-mphasis-lab-redbrick-hacks-iv-2027",
+      "jiet-reckon-8-2027",
+      "saec-red-zone-ctf-2026"
+    ],
+    "updated": [
+      "hackspire-ai-dev-winter-of-creativity-2026",
+      "rait-ctf-2-2027",
+      "kjsse-agritech-hackathon-2027",
+      "spec-ece-tekzithon-2027",
+      "panimalar-dataxscape-2-2027",
+      "kpriet-turbo-horizon-1-2027"
+    ],
+    "closed": [
+      "altairx-tech-inventra-2026",
+      "bridgeye-build-with-nova-2-2026",
+      "buildx-hackthefuture-hackathon-2026",
+      "echo-engineers-echoverse-2026",
+      "pict-techfiesta-27-2027",
+      "svce-cyberhub-dsa-challenge-2026",
+      "wce-acm-hackathon-2027"
+    ],
+    "notes": "3 staging file(s) merged"
   }
 ]
