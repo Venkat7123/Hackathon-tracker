@@ -1153,5 +1153,56 @@
       "vit-chennai-defy-2027"
     ],
     "notes": "3 staging file(s) merged"
+  },
+  {
+    "date": "2026-12-26",
+    "added": [
+      "rankup-codestorm-x-2027",
+      "ssojet-hackathon-india-2027",
+      "hackindia-ai-for-lawyers-season-2-2027",
+      "hackindia-web3-hack-27-2027",
+      "hackindia-ai-agents-hackathon-27-2027",
+      "hackindia-agentverse-27-season-2-2027",
+      "uec-gdg-buildfest-2027",
+      "vnit-v3f-wellness-vault-2027",
+      "mitwpu-ignisia-agentic-ai-hackathon-2027",
+      "rait-neural-nexus-neural-vault-2027",
+      "rait-neural-nexus-neural-spark-2027",
+      "itm-dataminds-hack4insights-2027",
+      "lnmiit-plinth-pm-hackathon-2027",
+      "lnmiit-plinth-quantai-hackathon-2027",
+      "lnmiit-plinth-coding-cascade-2027",
+      "lnmiit-astronomy-brahmaand-2027",
+      "iitm-shaastra-catalyst-2027"
+    ],
+    "updated": [
+      "devharbour-asia-hackathon-2027",
+      "wecodecoders-codeofduty-hackathon-2026",
+      "jsmyn-labs-hackmas-2026",
+      "hackindia-fin-next-2027",
+      "gec-thrissur-ideator-baton-ignite-2027",
+      "iith-elan-nvision-dev-duel-2027",
+      "iitr-esummit-dataforge-2027",
+      "code-crate-innovators-hub-hackathon-2027",
+      "trcac-devclub-hackcrypt-2-2027",
+      "mitwpu-avinya-vishwanova-2-2027"
+    ],
+    "closed": [
+      "abv-iiitm-open-source-code-camp-2-2026",
+      "ait-pune-bypass-ctf-2027",
+      "cite-slayy-slay-hacks-2026",
+      "cosmicraft-labs-ai-agent-hackathon-2026",
+      "edulinkup-elu-build-2026",
+      "grab-the-tech-code-vibes-hackathon-2027",
+      "hackindia-aether-27-2027",
+      "kjsse-bloombox-bharat-ai-launchpad-2027",
+      "kjsse-team-vision-realms-2-2027",
+      "mit-india-national-level-hackathon-2027",
+      "saec-red-zone-ctf-2026",
+      "scet-surat-scetathon-2-2027",
+      "sieeds-univion-chronos-de-novo-2027",
+      "wecodecoders-codepulse-48-2026"
+    ],
+    "notes": "3 staging file(s) merged"
   }
 ]
