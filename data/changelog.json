@@ -1204,5 +1204,53 @@
       "wecodecoders-codepulse-48-2026"
     ],
     "notes": "3 staging file(s) merged"
+  },
+  {
+    "date": "2026-12-27",
+    "added": [
+      "lgtm-hack-the-new-year-2027",
+      "dotrepo-bengaluru-hacks-2027",
+      "anits-codequest-2027",
+      "dsci-cyber-security-innovation-challenge-2-2027",
+      "iec-ghaziabad-hackwarts-2027",
+      "parul-tech-fusion-hackwarts-2027",
+      "ju-instronova-byteblitz-2027",
+      "wce-mlsc-walchand-imagine-cup-2027",
+      "pccoe-owasp-questcon-ctf-2027",
+      "nsut-spacecon-ctf-2027",
+      "lnmiit-plinth-sustain-a-thon-2027",
+      "iitb-ecell-firstcheq-build-with-ai-2027",
+      "lnmiit-plinth-iupc-2027",
+      "lnmiit-plinth-cp-duels-2027",
+      "iiit-bhagalpur-enyugma-game-jam-2027",
+      "vikram-univ-soet-incursion-of-coders-2027",
+      "fiem-xplorica-hacktonix-2027",
+      "impact-bharat-lexatron-india-2027"
+    ],
+    "updated": [
+      "dtu-joystix-winter-game-jam-2026",
+      "mastermind-research-hacknexus-2026",
+      "buildx-meetandhack-hackathon-2026",
+      "genhacks-open-2026",
+      "iith-elan-nvision-game-jam-2027",
+      "iimk-kochi-founders-club-garage-2027",
+      "iitr-esummit-productathon-2027",
+      "cadd-centre-sriperumbudur-caddathon-2027",
+      "rec-titanium-ti-forge-2-2027",
+      "rec-hactivate-0xti-2-ctf-2027",
+      "rec-titanium-chem-hack-27-2027"
+    ],
+    "closed": [
+      "aitd-kanpur-promptwars-x-aith-2026",
+      "bit-patna-technika-hackathon-2027",
+      "gyan-setu-build-setu-2026",
+      "iitm-road-safety-hackathon-2027",
+      "infotechiezz-dreamspark-2026",
+      "panimalar-dataxscape-2-2027",
+      "product-space-agentic-ai-hackathon-2026",
+      "rait-acm-codesummit-3-2027",
+      "srm-ap-igniters-coding-in-christmas-2026"
+    ],
+    "notes": "3 staging file(s) merged"
   }
 ]
