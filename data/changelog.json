@@ -1252,5 +1252,49 @@
       "srm-ap-igniters-coding-in-christmas-2026"
     ],
     "notes": "3 staging file(s) merged"
+  },
+  {
+    "date": "2026-12-28",
+    "added": [
+      "iitdh-parsec-singularity-2-2027",
+      "iitdh-parsec-devhack-8-2027",
+      "iitdh-parsec-aurora-3-2027",
+      "nfsu-goa-dronics-drone-hackathon-2027",
+      "swiftscale-git-commit-push-hackathon-2027",
+      "dtu-ecell-execute-hackathon-2027",
+      "lnmiit-plinth-ideathon-2027",
+      "hdii-thub-sozo-2027",
+      "iamai-india-ai-fest-hackathon-2027",
+      "diecaste-susegad-sprint-2027",
+      "vitc-asme-mechnova-new-year-edition-2027",
+      "easwari-yrc-aakam-hackfest-27-2027",
+      "jmc-hackquest-2k27-ctf-2027",
+      "simats-ieee-embs-codevolt-2-2027",
+      "simats-qi-qtigertracex-2027",
+      "saec-securathon-26-2026",
+      "rit-harmonia-27-2027",
+      "cit-astranova-2k27-hackathon-2027"
+    ],
+    "updated": [
+      "anits-codequest-2027",
+      "bvdu-navi-mumbai-alkemy-code-relay-2027",
+      "iitg-udgam-encode-2027",
+      "iitr-esummit-dataforge-2027",
+      "iitr-esummit-productathon-2027",
+      "kjsse-agritech-hackathon-2027",
+      "vit-vellore-makeathon-2027"
+    ],
+    "closed": [
+      "bharat-academix-hacknova-2027",
+      "hackwithpune-codeatscale-2026",
+      "odoo-jg-university-hackathon-2027",
+      "product-space-agentic-product-hackathon-2026",
+      "product-space-ai-agent-sprint-hackathon-2026",
+      "product-space-ai-product-buildathon-2026",
+      "product-space-data-analytics-hackathon-2026",
+      "product-space-winter-data-analytics-hackathon-2026",
+      "trcac-devclub-hackcrypt-2-2027"
+    ],
+    "notes": "3 staging file(s) merged"
   }
 ]
