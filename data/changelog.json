@@ -1296,5 +1296,48 @@
       "trcac-devclub-hackcrypt-2-2027"
     ],
     "notes": "3 staging file(s) merged"
+  },
+  {
+    "date": "2026-12-29",
+    "added": [
+      "onewho-ignition-january-2027",
+      "autopilotmeeting-synapseforge-2026",
+      "iiit-bhopal-hackaxios-2k27-2027",
+      "skill-learners-ideathon-2027",
+      "onion-air-devsprint-india-2027",
+      "zenin-technology-enterprise-innovation-challenge-2027",
+      "starfield-labs-nyse-wired-physical-ai-hackathon-2027",
+      "hitam-hack-your-path-8-2027",
+      "admiezo-superbrain-ideathon-2027",
+      "iitdh-parsec-electroverse-2027",
+      "hackers-cult-flutter-protocol-2027",
+      "gla-synapverse-hackathon-2027",
+      "nsut-spacecon-elemental-odyssey-2027",
+      "kiot-code-a-thon-2-2027",
+      "kumaraguru-tamil-mandram-kuralcode-2027",
+      "panimalar-ieee-techdivathon-3-2027"
+    ],
+    "updated": [
+      "zetheta-zeckathon-2027",
+      "iamai-india-ai-fest-hackathon-2027",
+      "iitm-shaastra-noc-zero-2027",
+      "gdg-ksrce-hack-with-gdg-s4-2027",
+      "kahe-hacksprint-3-2027",
+      "sece-thiran-cloudathon-2027",
+      "prathyusha-xploitx-2-ctf-2027"
+    ],
+    "closed": [
+      "bharatgen-patram-innovision-hackathon-2026",
+      "buildx-buildwithbold-india-2026",
+      "ekamapps-ai-build-sprint-2026",
+      "iimk-kochi-stack-botfolio-2027",
+      "iitd-coe-bird-buildoff-2026",
+      "iitr-esummit-dataforge-2027",
+      "iitr-esummit-productathon-2027",
+      "leapon-education-constructed-2026",
+      "produck-quackathon-2026",
+      "saec-securathon-26-2026"
+    ],
+    "notes": "3 staging file(s) merged"
   }
 ]
