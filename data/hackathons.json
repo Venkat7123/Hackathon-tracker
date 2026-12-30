@@ -465,9 +465,9 @@
     "sourceUrl": "https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637",
     "source": "unstop",
     "firstSeen": "2026-12-13",
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-30",
     "lastVerified": "2026-12-13",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "aicni-goa-ai-hackathon-2027",
@@ -568,6 +568,40 @@
     "firstSeen": "2026-12-04",
     "lastUpdated": "2026-12-04",
     "lastVerified": "2026-12-04",
+    "status": "open"
+  },
+  {
+    "id": "ait-pune-codeft-7-2027",
+    "name": "Codeft 7.0",
+    "organizer": "Army Institute of Technology (AIT), Pune",
+    "type": "coding-contest",
+    "mode": "offline",
+    "state": "Maharashtra",
+    "city": "Pune",
+    "venue": "Army Institute of Technology, Pune",
+    "fee": {
+      "amount": 0,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Free. Round 1 online algorithmic contest on 23 Jan 2027 (8–10 PM IST); top 75 advance to the offline round at AIT Pune (CodeRed, Bug Off, Retracer)"
+    },
+    "teamSize": "1",
+    "eligibility": "Open to all college students; individual participation",
+    "registrationDeadline": "2027-01-22",
+    "startDate": "2027-02-27",
+    "endDate": "2027-02-27",
+    "prizes": "Prize pool of over ₹3 lakh (cash prizes and goodies)",
+    "themes": [
+      "Competitive coding",
+      "Debugging",
+      "Code tracing"
+    ],
+    "registrationUrl": "https://unstop.com/hackathons/codeft-70-army-institute-of-technology-ait-pune-1902457",
+    "sourceUrl": "https://unstop.com/hackathons/codeft-70-army-institute-of-technology-ait-pune-1902457",
+    "source": "unstop",
+    "firstSeen": "2026-12-30",
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
     "status": "open"
   },
   {
@@ -3357,6 +3391,76 @@
     "status": "closed"
   },
   {
+    "id": "cpu-kota-technovation-bug-hunt-2027",
+    "name": "Bug Hunt & Code Auditor – Technovation 2027",
+    "organizer": "Career Point University, Kota",
+    "type": "coding-contest",
+    "mode": "offline",
+    "state": "Rajasthan",
+    "city": "Kota",
+    "venue": "Computer Lab 102, Career Point University, Kota",
+    "fee": {
+      "amount": 0,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Listed as free on Unstop. Three rounds on 8 Jan 2027, 9:30 AM – 4:30 PM: Bug Hunt, Code Auditor (security), Debugging Challenge"
+    },
+    "teamSize": "4",
+    "eligibility": "UG and PG students; teams of exactly four (Unstop shows 1–4)",
+    "registrationDeadline": "2027-01-07",
+    "startDate": "2027-01-08",
+    "endDate": "2027-01-08",
+    "prizes": "₹3,100 / ₹2,100 / ₹1,100",
+    "themes": [
+      "Debugging",
+      "Secure coding",
+      "Code optimisation"
+    ],
+    "registrationUrl": "https://unstop.com/hackathons/technovation-2027-bug-hunt-code-auditor-career-point-cp-university-kota-1903120",
+    "sourceUrl": "https://unstop.com/hackathons/technovation-2027-bug-hunt-code-auditor-career-point-cp-university-kota-1903120",
+    "source": "unstop",
+    "firstSeen": "2026-12-30",
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
+    "status": "open"
+  },
+  {
+    "id": "cpu-kota-technovation-grand-hackathon-2027",
+    "name": "Grand Hackathon – Technovation 2027",
+    "organizer": "Career Point University, Kota",
+    "type": "hackathon",
+    "mode": "offline",
+    "state": "Rajasthan",
+    "city": "Kota",
+    "venue": "CP Tower, Career Point University, Kota",
+    "fee": {
+      "amount": 0,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Listed as free on Unstop. Unstop registration deadline (12 Jan 2027, 12:00 AM) falls after the stated event dates (8–9 Jan 2027); problem statements and prizes to be announced Registration deadline set to null: Unstop lists 12 Jan 2027, which is after the stated event dates (8–9 Jan 2027)."
+    },
+    "teamSize": "1–5",
+    "eligibility": "Students; part of Technovation 2027 techno-cultural fest",
+    "registrationDeadline": null,
+    "startDate": "2027-01-08",
+    "endDate": "2027-01-09",
+    "prizes": null,
+    "themes": [
+      "AI/ML",
+      "Cybersecurity",
+      "Data Science and Analytics",
+      "Applied Software Development",
+      "Secure Systems"
+    ],
+    "registrationUrl": "https://unstop.com/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873",
+    "sourceUrl": "https://unstop.com/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873",
+    "source": "unstop",
+    "firstSeen": "2026-12-30",
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
+    "status": "open"
+  },
+  {
     "id": "cs4all-build-4-all-2026",
     "name": "BUILD 4 ALL",
     "organizer": "CS4ALL",
@@ -3910,6 +4014,36 @@
     "status": "open"
   },
   {
+    "id": "dtu-bizmark-code-with-dcg-2027",
+    "name": "Code with DCG (Bizmark'27)",
+    "organizer": "DTU Consulting Group, Delhi Technological University",
+    "type": "coding-contest",
+    "mode": "offline",
+    "state": "Delhi",
+    "city": "New Delhi",
+    "venue": "Delhi Technological University",
+    "fee": {
+      "amount": 0,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Listed as free on Unstop. Online quiz round, submission round, then an offline round on campus. Dates not stated"
+    },
+    "teamSize": "1–4",
+    "eligibility": "College students from any discipline; cross-college teams allowed",
+    "registrationDeadline": "2027-01-15",
+    "startDate": null,
+    "endDate": null,
+    "prizes": "₹50,000 prize pool",
+    "themes": [],
+    "registrationUrl": "https://unstop.com/competitions/code-with-dcg-bizmark27-dtu-new-delhi-1896167",
+    "sourceUrl": "https://unstop.com/competitions/code-with-dcg-bizmark27-dtu-new-delhi-1896167",
+    "source": "unstop",
+    "firstSeen": "2026-12-30",
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
+    "status": "open"
+  },
+  {
     "id": "dtu-ecell-execute-hackathon-2027",
     "name": "Execute Hackathon",
     "organizer": "E-Cell DTU with Neural AI DTU, Delhi Technological University",
@@ -3937,6 +4071,42 @@
     "firstSeen": "2026-12-28",
     "lastUpdated": "2026-12-28",
     "lastVerified": "2026-12-28",
+    "status": "open"
+  },
+  {
+    "id": "dtu-hackverse-2027",
+    "name": "HackVerse",
+    "organizer": "Delhi Technological University (DTU), New Delhi",
+    "type": "coding-contest",
+    "mode": "offline",
+    "state": "Delhi",
+    "city": "New Delhi",
+    "venue": "Delhi Technological University",
+    "fee": {
+      "amount": 0,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Listed as free on Unstop. Round 1 online 15-question technical quiz; shortlisted teams compete in an offline coding challenge at DTU. Dates not stated"
+    },
+    "teamSize": "1–3",
+    "eligibility": "Students from all colleges",
+    "registrationDeadline": "2027-01-19",
+    "startDate": null,
+    "endDate": null,
+    "prizes": null,
+    "themes": [
+      "DSA",
+      "Machine learning",
+      "Cybersecurity",
+      "Operating systems",
+      "Software development"
+    ],
+    "registrationUrl": "https://unstop.com/competitions/hackverse-dtu-new-delhi-1899833",
+    "sourceUrl": "https://unstop.com/competitions/hackverse-dtu-new-delhi-1899833",
+    "source": "unstop",
+    "firstSeen": "2026-12-30",
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
     "status": "open"
   },
   {
@@ -4829,6 +4999,36 @@
     "firstSeen": "2026-12-03",
     "lastUpdated": "2026-12-29",
     "lastVerified": "2026-12-29",
+    "status": "open"
+  },
+  {
+    "id": "gdg-sage-university-devwars-2027",
+    "name": "DEVWARS",
+    "organizer": "Google Developer Groups – Sage University Indore (GDG SUI)",
+    "type": "hackathon",
+    "mode": "offline",
+    "state": "Madhya Pradesh",
+    "city": "Indore",
+    "venue": "M Block, Sage University, Indore",
+    "fee": {
+      "amount": 0,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Free (₹0). Online assessment on 18 Jan 2027; top 32 teams invited to the offline 'mini entrepreneur hackathon' (build, battle and surprise-feature rounds)"
+    },
+    "teamSize": "1–3",
+    "eligibility": "College students from all colleges/universities; inter-college teams allowed. Shortlist announced 19 Jan 2027",
+    "registrationDeadline": "2027-01-17",
+    "startDate": "2027-01-23",
+    "endDate": "2027-01-23",
+    "prizes": "₹35,000 (₹20,000 / ₹10,000 / ₹5,000)",
+    "themes": [],
+    "registrationUrl": "https://unstop.com/hackathons/devwars-google-developer-groups-sui-1899284",
+    "sourceUrl": "https://unstop.com/hackathons/devwars-google-developer-groups-sui-1899284",
+    "source": "unstop",
+    "firstSeen": "2026-12-30",
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
     "status": "open"
   },
   {
@@ -6153,9 +6353,9 @@
     },
     "teamSize": "2–4",
     "eligibility": null,
-    "registrationDeadline": "2027-01-05",
-    "startDate": "2027-01-22",
-    "endDate": "2027-01-23",
+    "registrationDeadline": "2026-12-29",
+    "startDate": "2027-01-29",
+    "endDate": "2027-01-30",
     "prizes": "40K Sharp Tokens",
     "themes": [
       "Open Innovation",
@@ -6170,9 +6370,9 @@
     "sourceUrl": "https://hackindia.org/2027/afterhoursexe-2027",
     "source": "other",
     "firstSeen": "2026-12-01",
-    "lastUpdated": "2026-12-01",
-    "lastVerified": "2026-12-01",
-    "status": "open"
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
+    "status": "closed"
   },
   {
     "id": "hackindia-agentverse-27-season-2-2027",
@@ -6745,9 +6945,9 @@
     "sourceUrl": "https://unstop.com/competitions/hansinnoverse-20-ordinateur-1803411",
     "source": "unstop",
     "firstSeen": "2026-12-21",
-    "lastUpdated": "2026-12-21",
+    "lastUpdated": "2026-12-30",
     "lastVerified": "2026-12-21",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "hartford-thub-india-talent-challenge-2027",
@@ -6801,8 +7001,8 @@
       "notes": "Unstop lists registration as free, but the Round 2 stage says \"Fees: yet to be announced\""
     },
     "teamSize": "1–3",
-    "eligibility": "Open to all (online, worldwide). Round 1 idea submission and builder-profile shortlisting; shortlist on 31 Dec 2026, then a 72-hour clone build 3–6 Jan 2027.",
-    "registrationDeadline": "2026-12-29",
+    "eligibility": "Open to all (online, worldwide). Round 1 idea submission and builder-profile shortlisting (deadline extended to 30 Dec 2026, 11:59 PM IST); shortlist on 31 Dec 2026, then a 72-hour clone build 3–6 Jan 2027.",
+    "registrationDeadline": "2026-12-30",
     "startDate": "2027-01-03",
     "endDate": "2027-01-06",
     "prizes": "₹1,80,000 total: ₹80,000 / ₹50,000 / ₹30,000 / ₹15,000 / ₹5,000",
@@ -6815,8 +7015,8 @@
     "sourceUrl": "https://unstop.com/hackathons/clone-hackathon-hax-baby-1838869",
     "source": "unstop",
     "firstSeen": "2026-12-04",
-    "lastUpdated": "2026-12-04",
-    "lastVerified": "2026-12-04",
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
     "status": "open"
   },
   {
@@ -8426,11 +8626,11 @@
       "amount": 0,
       "currency": "INR",
       "perTeam": null,
-      "notes": "Listed as free on Unstop; registration deadline extended to 3 Jan 2027, 01:30 AM IST"
+      "notes": "Listed as free on Unstop; Unstop now shows registration deadline 30 Dec 2026, 11:59 PM IST (earlier extension to 3 Jan no longer shown)"
     },
     "teamSize": "3–4",
     "eligibility": "Currently enrolled students of recognised colleges/universities across India, any discipline; no technical background required. Online quiz and deck rounds, then a 24-hour on-campus final (dates not stated).",
-    "registrationDeadline": "2027-01-03",
+    "registrationDeadline": "2026-12-30",
     "startDate": null,
     "endDate": null,
     "prizes": "Prize pool ₹50,000 (includes vouchers) + certificates",
@@ -8442,8 +8642,8 @@
     "sourceUrl": "https://unstop.com/competitions/garage-indian-institute-of-management-iim-kozhikode-kochi-campus-1837268",
     "source": "unstop",
     "firstSeen": "2026-12-07",
-    "lastUpdated": "2026-12-27",
-    "lastVerified": "2026-12-27",
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
     "status": "open"
   },
   {
@@ -9072,21 +9272,23 @@
       "amount": 400,
       "currency": "INR",
       "perTeam": null,
-      "notes": "₹400 registration fee as listed on Unstop. Online round (GitHub repo + 3–5 min video) due 29 Dec 2026, 10 PM; shortlisted teams attend the offline Grand Finale on campus. Finale dates not yet announced"
+      "notes": "₹400 registration fee as listed on Unstop. Unstop now lists registration deadline 1 Jan 2027, 11:59 PM IST (Round 1 submission deadline still shown as 29 Dec 2026, 10 PM). Shortlisted teams attend the offline Grand Finale on campus; finale dates not yet announced"
     },
     "teamSize": "1–4",
     "eligibility": "Open to all individuals",
-    "registrationDeadline": "2026-12-29",
+    "registrationDeadline": "2027-01-01",
     "startDate": null,
     "endDate": null,
     "prizes": "₹40,000 (₹20,000 / ₹12,000 / ₹8,000)",
-    "themes": [],
+    "themes": [
+      "Beyond the Group Chat: replacing campus workflows that run on WhatsApp groups and Google Forms"
+    ],
     "registrationUrl": "https://unstop.com/hackathons/dev-duel-elan-nvision-2027-iit-hyderabad-1845920",
     "sourceUrl": "https://unstop.com/hackathons/dev-duel-elan-nvision-2027-iit-hyderabad-1845920",
     "source": "unstop",
     "firstSeen": "2026-12-17",
-    "lastUpdated": "2026-12-26",
-    "lastVerified": "2026-12-26",
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
     "status": "open"
   },
   {
@@ -9139,7 +9341,7 @@
     },
     "teamSize": "1–5",
     "eligibility": "Open to students and professionals across India; online round (game report + gameplay video)",
-    "registrationDeadline": "2026-12-29",
+    "registrationDeadline": "2026-12-31",
     "startDate": null,
     "endDate": null,
     "prizes": "₹20,000 pool (₹10,000 / ₹6,000 / ₹4,000); certificates; complimentary access to Elan & nVision concerts/events",
@@ -9150,8 +9352,8 @@
     "sourceUrl": "https://unstop.com/hackathons/game-jam-elan-nvision-2027-iit-hyderabad-1845918",
     "source": "unstop",
     "firstSeen": "2026-12-16",
-    "lastUpdated": "2026-12-27",
-    "lastVerified": "2026-12-27",
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
     "status": "open"
   },
   {
@@ -11249,9 +11451,9 @@
     "sourceUrl": "https://www.hacksprint.tech/",
     "source": "devfolio",
     "firstSeen": "2026-12-01",
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "lastVerified": "2026-12-29",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "kairos-creative-kalpa-2026",
@@ -11578,6 +11780,40 @@
     "firstSeen": "2026-12-22",
     "lastUpdated": "2026-12-22",
     "lastVerified": "2026-12-22",
+    "status": "open"
+  },
+  {
+    "id": "kiet-dataverse-2-2027",
+    "name": "DataVerse 2.0",
+    "organizer": "KIET Deemed to be University, Ghaziabad",
+    "type": "hackathon",
+    "mode": "hybrid",
+    "state": "Uttar Pradesh",
+    "city": "Ghaziabad",
+    "venue": "KIET Deemed to be University, Delhi-NCR, Meerut Road, Ghaziabad",
+    "fee": {
+      "amount": 0,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Free. Round 1 online screening; shortlisted teams attend the onsite hackathon (11 Feb) and grand finale (12 Feb) at KIET"
+    },
+    "teamSize": "3–4",
+    "eligibility": "UG and PG students from recognised institutions across India; inter-college and inter-specialisation teams allowed",
+    "registrationDeadline": "2027-01-23",
+    "startDate": "2027-02-11",
+    "endDate": "2027-02-12",
+    "prizes": "₹1 lakh+ prize pool",
+    "themes": [
+      "Data Science",
+      "Artificial Intelligence",
+      "Machine Learning"
+    ],
+    "registrationUrl": "https://unstop.com/hackathons/dataverse-20-kiet-deemed-to-univeristy-1875905",
+    "sourceUrl": "https://unstop.com/hackathons/dataverse-20-kiet-deemed-to-univeristy-1875905",
+    "source": "unstop",
+    "firstSeen": "2026-12-30",
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
     "status": "open"
   },
   {
@@ -12220,8 +12456,8 @@
       "notes": "Unstop lists no registration fee"
     },
     "teamSize": "1–5",
-    "eligibility": "Open to UG/PG students of all streams (Unstop filters). Three-day online hackathon with Nebius and Tavily as technology partners; rounds 30 Dec (ideation), 31 Dec (development & elimination), 1 Jan (final submission & presentation)",
-    "registrationDeadline": "2026-12-29",
+    "eligibility": "Open to UG/PG students of all streams (Unstop filters). Three-day online hackathon with Nebius and Tavily as technology partners; rounds 30 Dec (ideation), 31 Dec (development & elimination), 1 Jan (final submission & presentation). Registration extended to 30 Dec 2026, 10:00 AM IST",
+    "registrationDeadline": "2026-12-30",
     "startDate": "2026-12-30",
     "endDate": "2027-01-01",
     "prizes": "5,000+ Nebius AI credits for winners; top team gets entry to an offline Builders & Brews experience; certificates",
@@ -12230,8 +12466,8 @@
     "sourceUrl": "https://unstop.com/hackathons/hack-the-new-year-2027-lgtm-1887611",
     "source": "unstop",
     "firstSeen": "2026-12-27",
-    "lastUpdated": "2026-12-27",
-    "lastVerified": "2026-12-27",
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
     "status": "open"
   },
   {
@@ -12896,9 +13132,9 @@
     "sourceUrl": "https://www.knowafest.com/event/a-six-hours-hackathon",
     "source": "other",
     "firstSeen": "2026-12-16",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-30",
     "lastVerified": "2026-12-16",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "meko-contextcon-2027",
@@ -14451,6 +14687,36 @@
     "status": "open"
   },
   {
+    "id": "nsut-spacecon-hack-pulse-2027",
+    "name": "Hack Pulse (Spacecon'27)",
+    "organizer": "Netaji Subhas University of Technology (NSUT), Delhi",
+    "type": "hackathon",
+    "mode": "hybrid",
+    "state": "Delhi",
+    "city": "New Delhi",
+    "venue": "NSUT, Delhi",
+    "fee": {
+      "amount": 0,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Listed as free on Unstop. Round 1 online PPT submission; shortlisted teams attend a 24-hour offline build round. Event dates not stated"
+    },
+    "teamSize": "2–4",
+    "eligibility": "UG/PG students (engineering, management, arts/commerce/sciences)",
+    "registrationDeadline": "2027-01-22",
+    "startDate": null,
+    "endDate": null,
+    "prizes": null,
+    "themes": [],
+    "registrationUrl": "https://unstop.com/competitions/hack-pulse-hackathon-spacecon-2027-netaji-subhas-university-of-technology-nsut-delhi-1901800",
+    "sourceUrl": "https://unstop.com/competitions/hack-pulse-hackathon-spacecon-2027-netaji-subhas-university-of-technology-nsut-delhi-1901800",
+    "source": "unstop",
+    "firstSeen": "2026-12-30",
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
+    "status": "open"
+  },
+  {
     "id": "nsut-the-codesolstice-2026",
     "name": "The CodeSolstice",
     "organizer": "Netaji Subhas University of Technology (NSUT), Delhi",
@@ -15426,6 +15692,38 @@
     "status": "closed"
   },
   {
+    "id": "product-space-build-with-ai-hackathon-2027",
+    "name": "Build with AI Hackathon",
+    "organizer": "Product Space",
+    "type": "hackathon",
+    "mode": "online",
+    "state": null,
+    "city": null,
+    "venue": null,
+    "fee": {
+      "amount": 0,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Free registration (Unstop)"
+    },
+    "teamSize": "1–2",
+    "eligibility": "Undergraduate and postgraduate students (all disciplines). Online build-first agentic AI hackathon; kickoff session listed as 1 January; submission is a demo video/live product plus code",
+    "registrationDeadline": "2027-01-03",
+    "startDate": null,
+    "endDate": null,
+    "prizes": "₹25,000 / ₹15,000 / ₹10,000 plus ₹50,000 in-kind (as listed on Unstop)",
+    "themes": [
+      "Agentic AI"
+    ],
+    "registrationUrl": "https://unstop.com/hackathons/build-with-ai-hackahton-product-space-1901533",
+    "sourceUrl": "https://unstop.com/hackathons/build-with-ai-hackahton-product-space-1901533",
+    "source": "unstop",
+    "firstSeen": "2026-12-30",
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
+    "status": "open"
+  },
+  {
     "id": "product-space-data-analytics-hackathon-2026",
     "name": "Data Analytics Hackathon",
     "organizer": "Product Space",
@@ -15457,6 +15755,38 @@
     "lastUpdated": "2026-12-28",
     "lastVerified": "2026-12-22",
     "status": "closed"
+  },
+  {
+    "id": "product-space-prompt-to-prototype-hackathon-2027",
+    "name": "Prompt to Prototype Hackathon",
+    "organizer": "Product Space",
+    "type": "hackathon",
+    "mode": "online",
+    "state": null,
+    "city": null,
+    "venue": null,
+    "fee": {
+      "amount": 0,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Free registration (Unstop)"
+    },
+    "teamSize": "1–2",
+    "eligibility": "Undergraduate and postgraduate students (all disciplines). Online 3-day AI build: problem statement released at kickoff, daily LinkedIn updates, 3-minute prototype video submission",
+    "registrationDeadline": "2027-01-03",
+    "startDate": null,
+    "endDate": null,
+    "prizes": "Cash prizes for winners (amounts not stated); certificates",
+    "themes": [
+      "AI prototyping"
+    ],
+    "registrationUrl": "https://unstop.com/hackathons/prompt-to-prototype-hackathon-product-space-1901539",
+    "sourceUrl": "https://unstop.com/hackathons/prompt-to-prototype-hackathon-product-space-1901539",
+    "source": "unstop",
+    "firstSeen": "2026-12-30",
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
+    "status": "open"
   },
   {
     "id": "product-space-winter-data-analytics-hackathon-2026",
@@ -16040,11 +16370,11 @@
       "amount": 0,
       "currency": "INR",
       "perTeam": null,
-      "notes": "Free on Unstop. Round 1: 24-hour online CTF prelims, 9–10 Jan 2027; top 50 teams go to the 24-hour offline finals at REC Chennai, 30–31 Jan 2027. Unstop registration box closes 1 Jan 2027, though the description gives a later date."
+      "notes": "Free on Unstop. Round 1: 24-hour online CTF prelims, 9–10 Jan 2027; top 50 teams go to the 24-hour offline finals at REC Chennai, 30–31 Jan 2027. Unstop registration extended to 7 Jan 2027, 11:59 PM IST."
     },
     "teamSize": "3–4",
     "eligibility": "College and university students; inter-college teams allowed",
-    "registrationDeadline": "2027-01-01",
+    "registrationDeadline": "2027-01-07",
     "startDate": "2027-01-30",
     "endDate": "2027-01-31",
     "prizes": "₹3,00,000 pool (₹1,00,000 / ₹80,000 / ₹60,000 / ₹40,000 / ₹20,000)",
@@ -16060,8 +16390,8 @@
     "sourceUrl": "https://unstop.com/hackathons/0xti-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888373",
     "source": "unstop",
     "firstSeen": "2026-12-25",
-    "lastUpdated": "2026-12-27",
-    "lastVerified": "2026-12-27",
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
     "status": "open"
   },
   {
@@ -17384,9 +17714,9 @@
     "sourceUrl": "https://unstop.com/hackathons/vibe-a-thon-2026-the-18-hour-ai-build-a-thon-sipna-college-of-engineering-and-technology-scet-amravati-1862660",
     "source": "unstop",
     "firstSeen": "2026-12-19",
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-30",
     "lastVerified": "2026-12-22",
-    "status": "open"
+    "status": "closed"
   },
   {
     "id": "skill-learners-ideathon-2027",
@@ -17493,6 +17823,44 @@
     "status": "closed"
   },
   {
+    "id": "skillinf-open-challenge-2027",
+    "name": "Skillinf Open Challenge 2027",
+    "organizer": "Skillinf",
+    "type": "ideathon",
+    "mode": "online",
+    "state": null,
+    "city": null,
+    "venue": null,
+    "fee": {
+      "amount": 0,
+      "currency": "INR",
+      "perTeam": false,
+      "notes": "Free registration (Unstop)"
+    },
+    "teamSize": "1",
+    "eligibility": "Open to anyone in India: school and college students, graduates, freshers and working professionals; individual participation only. Single online round: submit a 5–10 page PDF proposing a solution to a real-world problem of your choice",
+    "registrationDeadline": "2027-01-04",
+    "startDate": null,
+    "endDate": null,
+    "prizes": "₹10,000 (plus internship at Skillinf) / ₹5,000 / ₹2,000; certificates",
+    "themes": [
+      "Education",
+      "Healthcare",
+      "Environment & Sustainability",
+      "Technology",
+      "Agriculture & Rural Development",
+      "Business & Entrepreneurship",
+      "Social Impact"
+    ],
+    "registrationUrl": "https://unstop.com/hackathons/skillinf-open-challenge-2027-skillinf-1902420",
+    "sourceUrl": "https://unstop.com/hackathons/skillinf-open-challenge-2027-skillinf-1902420",
+    "source": "unstop",
+    "firstSeen": "2026-12-30",
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
+    "status": "open"
+  },
+  {
     "id": "sliet-internwell-coderave-2-2027",
     "name": "CODERAVE 2.0",
     "organizer": "Internwell SLIET Club, Sant Longowal Institute of Engineering and Technology",
@@ -17554,6 +17922,38 @@
     "lastUpdated": "2026-12-25",
     "lastVerified": "2026-12-17",
     "status": "closed"
+  },
+  {
+    "id": "spcoe-otur-aronex-1-2027",
+    "name": "ARONEX 1.0 – 24 Hours National Level Hackathon",
+    "organizer": "Sharadchandra Pawar College of Engineering, Otur (Pune)",
+    "type": "hackathon",
+    "mode": "offline",
+    "state": "Maharashtra",
+    "city": "Otur, Pune",
+    "venue": "Sharadchandra Pawar College of Engineering, Otur, Pune",
+    "fee": {
+      "amount": 100,
+      "currency": "INR",
+      "perTeam": true,
+      "notes": "Round 1 (registration + PPT): ₹100 per team; final 24-hour buildathon: ₹500 per shortlisted team. Register on Unstop, then complete the organiser's Google Form. Shortlist announced 25 Jan 2027"
+    },
+    "teamSize": "2–4",
+    "eligibility": "Diploma, UG and PG students from all streams across India",
+    "registrationDeadline": "2027-01-14",
+    "startDate": "2027-02-05",
+    "endDate": "2027-02-06",
+    "prizes": "₹25,000+ prize pool, trophies and certificates",
+    "themes": [
+      "Innovation for a Smarter and Sustainable Future"
+    ],
+    "registrationUrl": "https://unstop.com/hackathons/aronex-10-24-hours-national-level-hackathon-sharadchandra-pawar-colloge-of-engineering-dumbareadi-1876231",
+    "sourceUrl": "https://unstop.com/hackathons/aronex-10-24-hours-national-level-hackathon-sharadchandra-pawar-colloge-of-engineering-dumbareadi-1876231",
+    "source": "unstop",
+    "firstSeen": "2026-12-30",
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
+    "status": "open"
   },
   {
     "id": "spec-ece-tekzithon-2027",
@@ -18634,10 +19034,10 @@
       "notes": null
     },
     "teamSize": null,
-    "eligibility": "Open to all: students, early professionals (0–3 yrs), working professionals and tech enthusiasts",
-    "registrationDeadline": "2026-12-30",
+    "eligibility": "Open to all: students, early professionals (0–3 yrs), working professionals and tech enthusiasts. TechGig page (updated 28 Dec 2026) now shows registration and all three rounds open until 30 Dec 2027, 11:59 PM",
+    "registrationDeadline": "2027-12-30",
     "startDate": "2026-12-08",
-    "endDate": "2026-12-30",
+    "endDate": "2027-12-30",
     "prizes": "Recognition, leaderboard visibility and rewards for top performers",
     "themes": [
       "AgriTech",
@@ -18648,8 +19048,8 @@
     "sourceUrl": "https://www.techgig.com/hackathons/AgriNovaAIBuildathon",
     "source": "corporate",
     "firstSeen": "2026-12-17",
-    "lastUpdated": "2026-12-17",
-    "lastVerified": "2026-12-17",
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
     "status": "open"
   },
   {
@@ -18736,10 +19136,10 @@
       "notes": null
     },
     "teamSize": null,
-    "eligibility": "Open to all: students, early professionals (0–3 yrs), working professionals and tech enthusiasts",
-    "registrationDeadline": "2026-12-30",
+    "eligibility": "Open to all: students, early professionals (0–3 yrs), working professionals and tech enthusiasts. TechGig page (updated 28 Dec 2026) now shows registration and all three rounds open until 30 Dec 2027, 11:59 PM",
+    "registrationDeadline": "2027-12-30",
     "startDate": "2026-12-10",
-    "endDate": "2026-12-30",
+    "endDate": "2027-12-30",
     "prizes": "Recognition, leaderboard visibility and rewards for top performers",
     "themes": [
       "FinTech",
@@ -18750,8 +19150,8 @@
     "sourceUrl": "https://www.techgig.com/hackathons/finaibuildathon",
     "source": "corporate",
     "firstSeen": "2026-12-17",
-    "lastUpdated": "2026-12-17",
-    "lastVerified": "2026-12-17",
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
     "status": "open"
   },
   {
@@ -18907,10 +19307,10 @@
       "notes": null
     },
     "teamSize": null,
-    "eligibility": "Open to all: students, early professionals (0–3 yrs), working professionals and tech enthusiasts",
-    "registrationDeadline": "2026-12-30",
+    "eligibility": "Open to all: students, early professionals (0–3 yrs), working professionals and tech enthusiasts. TechGig page (updated 28 Dec 2026) now shows registration and all three rounds open until 30 Dec 2027, 11:59 PM",
+    "registrationDeadline": "2027-12-30",
     "startDate": "2026-12-08",
-    "endDate": "2026-12-30",
+    "endDate": "2027-12-30",
     "prizes": "Recognition, leaderboard visibility and rewards for top performers",
     "themes": [
       "Smart Cities",
@@ -18921,8 +19321,8 @@
     "sourceUrl": "https://www.techgig.com/hackathons/UrbanSyncAIBuildathon",
     "source": "corporate",
     "firstSeen": "2026-12-17",
-    "lastUpdated": "2026-12-17",
-    "lastVerified": "2026-12-17",
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
     "status": "open"
   },
   {
@@ -19390,6 +19790,41 @@
     "lastUpdated": "2026-12-12",
     "lastVerified": "2026-12-05",
     "status": "closed"
+  },
+  {
+    "id": "tsec-hacksync-2027",
+    "name": "HackSync 2027 – 24-Hour Hackathon",
+    "organizer": "Thadomal Shahani Engineering College, Mumbai",
+    "type": "hackathon",
+    "mode": "offline",
+    "state": "Maharashtra",
+    "city": "Mumbai",
+    "venue": "Thadomal Shahani Engineering College, Bandra West, Mumbai",
+    "fee": {
+      "amount": 0,
+      "currency": "INR",
+      "perTeam": null,
+      "notes": "Listed as free on Unstop"
+    },
+    "teamSize": "2–4",
+    "eligibility": "Engineering UG/PG students (2027–2030 batches per Unstop); inter-college teams not allowed, cross-branch teams allowed. Page gives event window 20–22 Jan; 24-hour round 21 Jan 7 PM – 22 Jan 7 PM, second round 23 Jan 10 AM",
+    "registrationDeadline": "2027-01-14",
+    "startDate": "2027-01-21",
+    "endDate": "2027-01-23",
+    "prizes": null,
+    "themes": [
+      "Doomsday",
+      "Web/App",
+      "AI-ML",
+      "Social Cause"
+    ],
+    "registrationUrl": "https://unstop.com/hackathons/hacksync-2027-24-hour-hackathon-thadomal-sahani-engineering-college-1899209",
+    "sourceUrl": "https://unstop.com/hackathons/hacksync-2027-24-hour-hackathon-thadomal-sahani-engineering-college-1899209",
+    "source": "unstop",
+    "firstSeen": "2026-12-30",
+    "lastUpdated": "2026-12-30",
+    "lastVerified": "2026-12-30",
+    "status": "open"
   },
   {
     "id": "twilio-voice-ai-hackathon-2027",
