@@ -1507,5 +1507,47 @@
       "zyrelyx-global-ai-hackathon-2026"
     ],
     "notes": "3 staging file(s) merged"
+  },
+  {
+    "date": "2027-01-02",
+    "added": [
+      "mockagent-ai-hackathon-2027",
+      "quillaudits-quillctf-january-2027",
+      "dragonx-systems-global-silicon-challenge-2027",
+      "viabig-ai-ideathon-1-2027",
+      "neuraviz-ai-challenge-2027",
+      "iitdh-parsec-build-a-bot-4-2027",
+      "gpc-attingal-vekto-27-hack-60-2027",
+      "svnit-acm-echelon-2-2027",
+      "nsut-devcomm-innovatensut-27-2027",
+      "bit-durg-astro-club-obscura-27-2027",
+      "mes-imcc-navonmesh-2027",
+      "nit-silchar-ml-club-neurathon-2027",
+      "iitg-udgam-tih-aqua-venture-2027"
+    ],
+    "updated": [
+      "datanovathon-beyond-tomorrow-summit-chapter-2-2027",
+      "iith-elan-nvision-enigma-ctf-2027",
+      "iim-sambalpur-hack-a-thon-7-2027",
+      "together-we-solve-aethos-day-zero-2027",
+      "gla-university-dsa-war-2027",
+      "the-code-vibes-hackathon-2-2027",
+      "iitdh-parsec-electroverse-2027",
+      "iitdh-parsec-aurora-3-2027",
+      "mits-gwalior-acm-codenite-2027",
+      "mlsc-tiet-makeathon-9-2027",
+      "hackpulse-the-heist-2027",
+      "goa-buildathon-27-2027",
+      "srm-ramapuram-hackcelerate-2027",
+      "sece-thiran-cloudathon-2027"
+    ],
+    "closed": [
+      "hits-protothon-2k26-2027",
+      "iith-elan-nvision-dev-duel-2027",
+      "kpriet-turbo-horizon-1-2027",
+      "rec-titanium-chem-hack-27-2027",
+      "vnit-v3f-wellness-vault-2027"
+    ],
+    "notes": "3 staging file(s) merged"
   }
 ]
